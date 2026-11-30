@@ -422,8 +422,10 @@ No se sincroniza con Lemuroid: el código es propio y va por su cuenta.
   textos sin uso, descargas de cores atómicas y verificadas con `CoreChecksums.kt`, Zip Slip en ROM y en archivos
   de PSP, enlaces externos inválidos, BIOS de SwanStation, carátulas por HTTPS, firma fuera del código en
   `keystore.properties`). Al cambiar `CORES_VERSION` hay que regenerar `CoreChecksums.kt` con `git ls-tree -r <tag>`.
-  La clave de firma existe desde 2026-11-01: `release.jks` (alias `playretro`) y `keystore.properties` en la raíz
-  del proyecto, ignorados por git; nunca leer ni mostrar las contraseñas. En *release* R8 está activo: las reglas de
+  La clave de firma existe desde 2026-11-01: `release.jks` (alias `playretro`) y `keystore.properties` (en la raíz del
+  proyecto). Desde el 2026-11-30 la clave está fuera del repositorio, en
+  `D:\Descargas\Proyectos\PlayRetro\Keystore\PlayRetro Release.jks` (`storeFile=../Keystore/PlayRetro Release.jks`,
+  relativo a la raíz). Ambos ignorados por git; nunca leer ni mostrar las contraseñas. En *release* R8 está activo: las reglas de
   `lemuroid-app/proguard-rules.pro` conservan entero el cliente SMB (`com.hierynomus`, `net.engio.mbassy`,
   `org.bouncycastle`), que busca clases en tiempo de ejecución.
 - Ronda 2 (2026-10-22): corregidos todos los hallazgos. La limpieza de la biblioteca solo se hace si el escaneo
