@@ -265,4 +265,14 @@
     <string name="send_report_no_app">没有可用于分享报告的应用</string>
     <string name="send_report_limit">每 48 小时最多可发送 2 份报告。可在 %1$s 再次发送</string>
     <string name="game_loader_error_app_not_from_play">无法安装模拟核心，因为此设备上的 PlayRetro 不是从 Google Play 安装的。请卸载 PlayRetro，然后从 Google Play 商店重新安装。</string>
+    <string name="settings_category_news">新功能</string>
+    <string name="settings_description_category_roms">游戏文件夹、自动保存和同步</string>
+    <string name="settings_description_category_display">HD 模式、画面对齐和屏幕方向</string>
+    <string name="settings_description_category_sound">游戏低延迟音频</string>
+    <string name="settings_description_category_input">手柄、振动和触屏控制</string>
+    <string name="settings_description_category_misc">BIOS、核心、重置和发送报告</string>
+    <string name="settings_description_category_news">了解每个版本带来的新内容</string>
+    <string name="settings_description_category_about">PlayRetro 简介、帮助和许可证</string>
+    <string name="news_card_expanded">已展开</string>
+    <string name="news_card_collapsed">已收起</string>
 </resources>

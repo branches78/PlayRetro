@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="news_1_2_0">
+        <item>New Settings design: the logo and version at the top, and each section with its icon and description</item>
+        <item>What\'s new and About are now part of Settings</item>
+        <item>On the phone, the options of each section are shown as cards</item>
+        <item>What\'s new shows a card for each version that expands and collapses; the newest one opens expanded</item>
+        <item>On TV, the back arrow of the settings screens stays still while they slide in</item>
+        <item>On TV Home, going down after pressing Back starts again from the first row</item>
+    </string-array>
+    <string-array name="news_1_1_3">
+        <item>Clearer message when Google Play can\'t install the emulation cores</item>
+        <item>Game details on TV fade in and out smoothly</item>
+        <item>Cleaner in-game menu (L3 + R3): it opens at once and its screens no longer overlap</item>
+    </string-array>
+    <string-array name="news_1_1_2">
+        <item>New \"Send report\" option in Settings to help fix problems, like a game that doesn\'t start</item>
+        <item>\"Continue playing\" goes back to the start after playing a game</item>
+    </string-array>
+    <string-array name="news_1_1_1">
+        <item>Covers from GitHub when the libretro server doesn\'t answer</item>
+        <item>Covers for multi-disc games grouped with an .m3u file</item>
+        <item>Descriptions for more games, like the Pokémon titles</item>
+        <item>Descriptions no longer fail when browsing quickly</item>
+        <item>Faster library rescans, especially on network folders</item>
+        <item>Screens change instantly, without a fade</item>
+    </string-array>
+    <string-array name="news_1_1_0">
+        <item>New Settings layout: each section opens its own screen</item>
+        <item>Settings on Android TV in two panes, with a preview of the options</item>
+        <item>New TV tab bar with larger text and icons</item>
+        <item>The \"ROMs\" section is now called \"Games\"</item>
+        <item>Updated emulator cores; PPSSPP no longer crashes with save states</item>
+        <item>Emulator and cores ready for devices with 16 KB memory pages</item>
+        <item>The network folder form on TV no longer shakes</item>
+    </string-array>
+    <string-array name="news_1_0_1">
+        <item>Removing a game also removes the core and options chosen only for it</item>
+    </string-array>
+    <string-array name="news_1_0_0">
+        <item>First release of PlayRetro, based on Lemuroid</item>
+        <item>New Android TV interface made for the remote</item>
+        <item>Immersive TV home with a screenshot, logo and description of the game</item>
+        <item>New home rows: Because you played, Play again, Classics of… and More from…</item>
+        <item>Discover row that changes every day</item>
+        <item>Game details page on phone and TV</item>
+        <item>Game descriptions from Wikipedia in your language</item>
+        <item>Game logos instead of plain titles</item>
+        <item>Covers with their real shape and better game matching</item>
+        <item>Play from a network folder (SMB/NAS) without copying the games</item>
+        <item>Sync saves, favorites and \"Continue playing\" between your devices</item>
+        <item>Choose the core for each game</item>
+        <item>Core options for each game or for a whole console</item>
+        <item>SwanStation as a second PlayStation core</item>
+        <item>Aspect ratio and widescreen options for Nintendo 64 and PlayStation</item>
+        <item>Auto Low Latency Mode (ALLM) for low-lag play</item>
+        <item>Moved or renamed games keep their saves and history</item>
+        <item>Alphabet bar to jump between games on TV</item>
+        <item>Grid or list view for consoles on the phone</item>
+        <item>Redesigned in-game menu, the same on phone and TV</item>
+        <item>Screen orientation setting for games on the phone</item>
+        <item>Smooth gameplay on 90 and 120 Hz screens</item>
+        <item>Library loading progress</item>
+        <item>Improved \"Continue playing\" channel on the Android TV home screen</item>
+        <item>Navigation sounds on TV</item>
+    </string-array>
+</resources>

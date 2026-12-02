@@ -54,12 +54,14 @@ fun LemuroidSettingsPage(
     modifier: Modifier = Modifier,
     content: @Composable ColumnScope.() -> Unit,
 ) {
+    // On TV the options shown as cards start at the top, like the ones of the settings sections.
+    val top = if (LocalSettingsFocusMemory.current != null && LocalSettingsItemCards.current) 0.dp else 16.dp
     Column(
         modifier =
             modifier
                 .fillMaxWidth()
                 .verticalScroll(rememberScrollState())
-                .padding(top = 16.dp, bottom = 16.dp),
+                .padding(top = top, bottom = 16.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp),
     ) {
         content()
@@ -201,7 +203,7 @@ fun LemuroidCardSettingsGroup(
                     .fillMaxWidth()
                     .padding(start = 16.dp, end = 16.dp),
         ) {
-            // The background of the "About" cards, so both tabs look the same.
+            // The fill of the option cards of the settings sections (see settingsItemCardModifier).
             OutlinedCard(
                 colors = CardDefaults.outlinedCardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
             ) {
@@ -211,20 +213,6 @@ fun LemuroidCardSettingsGroup(
                 content()
             }
         }
-    }
-}
-
-/** A section of the main settings screen on mobile: a card with a single option, which opens the section. */
-@Composable
-fun LemuroidSettingsSection(
-    modifier: Modifier = Modifier,
-    content: @Composable ColumnScope.() -> Unit,
-) {
-    OutlinedCard(
-        modifier = modifier.fillMaxWidth().padding(horizontal = 16.dp),
-        colors = CardDefaults.outlinedCardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
-    ) {
-        content()
     }
 }
 

@@ -359,6 +359,15 @@ class TVHomeFragment : RowsSupportFragment() {
         gameToRefocus = rowKey to game.id
     }
 
+    /**
+     * Goes back to the first game of the first row, scrolling quickly: going down from the tabs bar after Back starts
+     * from the top instead of the row that was left (see TVMainTabsFragment).
+     */
+    fun scrollToStart() {
+        if ((adapter?.size() ?: 0) == 0) return
+        setSelectedPosition(0, true, ListRowPresenter.SelectItemViewHolderTask(0))
+    }
+
     /** Selects and focuses the game opened before, once the rows are back. Done only once, found or not. */
     private fun refocusGame(rows: List<HomeRow>) {
         val (rowKey, gameId) = gameToRefocus ?: return

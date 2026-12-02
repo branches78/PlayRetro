@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="news_1_2_0">
+        <item>Nouveau design des Paramètres : le logo et la version en haut, et chaque section avec son icône et sa description</item>
+        <item>Nouveautés et À propos font désormais partie des Paramètres</item>
+        <item>Sur le téléphone, les options de chaque section s\'affichent sous forme de cartes</item>
+        <item>Nouveautés affiche une carte par version qui se déplie et se replie ; la plus récente s\'ouvre dépliée</item>
+        <item>Sur la TV, la flèche de retour des écrans des Paramètres reste fixe pendant qu\'ils glissent</item>
+        <item>Sur l\'accueil de la TV, descendre après avoir appuyé sur Retour repart de la première rangée</item>
+    </string-array>
+    <string-array name="news_1_1_3">
+        <item>Message plus clair quand Google Play ne peut pas installer les cœurs d\'émulation</item>
+        <item>La fiche du jeu sur la TV apparaît et disparaît avec un fondu doux</item>
+        <item>Menu du jeu (L3 + R3) plus net : il s\'ouvre aussitôt et ses écrans ne se chevauchent plus</item>
+    </string-array>
+    <string-array name="news_1_1_2">
+        <item>Nouvelle option « Envoyer un rapport » dans les Paramètres pour aider à résoudre les problèmes, comme un jeu qui ne démarre pas</item>
+        <item>« Continuer à jouer » revient au début après avoir joué à un jeu</item>
+    </string-array>
+    <string-array name="news_1_1_1">
+        <item>Jaquettes depuis GitHub quand le serveur de libretro ne répond pas</item>
+        <item>Jaquettes pour les jeux multi-disques regroupés avec un fichier .m3u</item>
+        <item>Descriptions pour plus de jeux, comme les Pokémon</item>
+        <item>Les descriptions n\'échouent plus en naviguant rapidement</item>
+        <item>Analyses de la bibliothèque plus rapides, surtout sur les dossiers réseau</item>
+        <item>Les écrans changent instantanément, sans fondu</item>
+    </string-array>
+    <string-array name="news_1_1_0">
+        <item>Nouvelle présentation des Paramètres : chaque section ouvre son propre écran</item>
+        <item>Paramètres sur Android TV en deux volets, avec un aperçu des options</item>
+        <item>Nouvelle barre d\'onglets sur la TV, avec un texte plus grand et des icônes</item>
+        <item>La section « ROMs » s\'appelle désormais « Jeux »</item>
+        <item>Cœurs d\'émulation mis à jour ; PPSSPP ne plante plus avec les sauvegardes d\'état</item>
+        <item>Émulateur et cœurs prêts pour les appareils avec des pages mémoire de 16 Ko</item>
+        <item>Le formulaire du dossier réseau sur la TV ne tremble plus</item>
+    </string-array>
+    <string-array name="news_1_0_1">
+        <item>Supprimer un jeu supprime aussi le cœur et les options choisis uniquement pour lui</item>
+    </string-array>
+    <string-array name="news_1_0_0">
+        <item>Première version de PlayRetro, basée sur Lemuroid</item>
+        <item>Nouvelle interface Android TV conçue pour la télécommande</item>
+        <item>Accueil immersif sur la TV avec capture, logo et description du jeu</item>
+        <item>Nouvelles rangées d\'accueil : Parce que vous avez joué, Rejouer, Classiques de… et Plus de…</item>
+        <item>Rangée Découvrez qui change chaque jour</item>
+        <item>Fiche du jeu sur le téléphone et la TV</item>
+        <item>Descriptions des jeux depuis Wikipédia dans votre langue</item>
+        <item>Logos des jeux à la place des titres en texte</item>
+        <item>Jaquettes avec leur vraie forme et meilleure reconnaissance des jeux</item>
+        <item>Jouez depuis un dossier réseau (SMB/NAS) sans copier les jeux</item>
+        <item>Synchronisez sauvegardes, favoris et « Continuer à jouer » entre vos appareils</item>
+        <item>Choisissez le cœur de chaque jeu</item>
+        <item>Options du cœur pour chaque jeu ou pour toute une console</item>
+        <item>SwanStation comme second cœur PlayStation</item>
+        <item>Format d\'image et écran large pour Nintendo 64 et PlayStation</item>
+        <item>Mode faible latence automatique (ALLM) pour jouer sans retard</item>
+        <item>Les jeux déplacés ou renommés gardent leurs sauvegardes et leur historique</item>
+        <item>Barre alphabétique pour passer d\'un jeu à l\'autre sur la TV</item>
+        <item>Vue en grille ou en liste des consoles sur le téléphone</item>
+        <item>Menu du jeu repensé, le même sur le téléphone et la TV</item>
+        <item>Réglage de l\'orientation de l\'écran pour les jeux sur le téléphone</item>
+        <item>Jeu fluide sur les écrans 90 et 120 Hz</item>
+        <item>Progression du chargement de la bibliothèque</item>
+        <item>Chaîne « Continuer à jouer » améliorée sur l\'écran d\'accueil d\'Android TV</item>
+        <item>Sons de navigation sur la TV</item>
+    </string-array>
+</resources>

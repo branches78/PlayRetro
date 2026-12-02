@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="news_1_2_0">
+        <item>設定の新しいデザイン：上部にロゴとバージョン、各セクションにアイコンと説明</item>
+        <item>新機能とこのアプリについてが設定の中に移動しました</item>
+        <item>スマートフォンでは各セクションのオプションをカードで表示</item>
+        <item>新機能ではバージョンごとに開閉できるカードを表示し、最新のバージョンは開いた状態で表示</item>
+        <item>テレビでは、設定画面がスライドして表示される間、戻る矢印が動かなくなりました</item>
+        <item>テレビのホームでは、戻るを押した後に下へ移動すると最初の行からやり直します</item>
+    </string-array>
+    <string-array name="news_1_1_3">
+        <item>Google Playがエミュレーションコアをインストールできないときのメッセージをわかりやすく</item>
+        <item>テレビのゲーム詳細がなめらかにフェードイン・フェードアウト</item>
+        <item>ゲーム内メニュー（L3 + R3）をすっきり：すぐに開き、画面が重ならなくなりました</item>
+    </string-array>
+    <string-array name="news_1_1_2">
+        <item>設定に新しい「レポートを送信」を追加。ゲームが起動しないなどの問題の解決に役立ちます</item>
+        <item>ゲームをプレイした後、「プレイを続ける」が先頭に戻ります</item>
+    </string-array>
+    <string-array name="news_1_1_1">
+        <item>libretroのサーバーが応答しないときはGitHubからカバーを取得</item>
+        <item>.m3uファイルでまとめた複数ディスクのゲームにもカバーを表示</item>
+        <item>ポケモンなど、より多くのゲームに説明を表示</item>
+        <item>すばやく移動しても説明の取得に失敗しなくなりました</item>
+        <item>ライブラリの再スキャンを高速化（特にネットワークフォルダ）</item>
+        <item>画面がフェードなしですぐに切り替わります</item>
+    </string-array>
+    <string-array name="news_1_1_0">
+        <item>設定の新しいレイアウト：各セクションが専用の画面で開きます</item>
+        <item>Android TVの設定を2ペイン化し、オプションのプレビューを表示</item>
+        <item>テレビの新しいタブバー：大きな文字とアイコン</item>
+        <item>「ROMs」セクションの名前が「ゲーム」になりました</item>
+        <item>エミュレーションコアを更新。PPSSPPがステートセーブで終了しなくなりました</item>
+        <item>エミュレーターとコアが16 KBメモリページのデバイスに対応</item>
+        <item>テレビのネットワークフォルダのフォームが揺れなくなりました</item>
+    </string-array>
+    <string-array name="news_1_0_1">
+        <item>ゲームを削除すると、そのゲーム専用に選んだコアとオプションも削除されます</item>
+    </string-array>
+    <string-array name="news_1_0_0">
+        <item>LemuroidをベースにしたPlayRetroの最初のバージョン</item>
+        <item>リモコン向けに作られた新しいAndroid TVインターフェース</item>
+        <item>ゲームのスクリーンショット、ロゴ、説明を表示する没入型のテレビホーム</item>
+        <item>ホームの新しい行：プレイしたゲームから、もう一度プレイ、…の名作、…の他の作品</item>
+        <item>毎日変わる「Discover」行</item>
+        <item>スマートフォンとテレビのゲーム詳細ページ</item>
+        <item>お使いの言語のWikipediaからゲームの説明を表示</item>
+        <item>テキストのタイトルの代わりにゲームのロゴ</item>
+        <item>本来の形のカバーと、より正確なゲームの認識</item>
+        <item>ゲームをコピーせずにネットワークフォルダ（SMB/NAS）からプレイ</item>
+        <item>セーブデータ、お気に入り、「プレイを続ける」をデバイス間で同期</item>
+        <item>ゲームごとにコアを選択</item>
+        <item>ゲームごと、またはコンソール全体のコアオプション</item>
+        <item>PlayStationの2つ目のコアとしてSwanStation</item>
+        <item>Nintendo 64とPlayStationのアスペクト比とワイド画面</item>
+        <item>遅延のないプレイのための自動低遅延モード（ALLM）</item>
+        <item>移動または名前を変更したゲームもセーブデータと履歴を保持</item>
+        <item>テレビでゲーム間を移動するアルファベットバー</item>
+        <item>スマートフォンでのコンソールのグリッド表示またはリスト表示</item>
+        <item>スマートフォンとテレビで共通の、新しくなったゲーム内メニュー</item>
+        <item>スマートフォンでのゲームの画面の向きの設定</item>
+        <item>90 Hzと120 Hzの画面でなめらかなプレイ</item>
+        <item>ライブラリの読み込みの進行状況</item>
+        <item>Android TVホーム画面の「プレイを続ける」チャンネルを改善</item>
+        <item>テレビのナビゲーション音</item>
+    </string-array>
+</resources>

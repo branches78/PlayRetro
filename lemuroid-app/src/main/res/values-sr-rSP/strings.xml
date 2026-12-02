@@ -265,4 +265,14 @@
     <string name="send_report_no_app">Нема апликације за дељење извештаја</string>
     <string name="send_report_limit">Можеш послати највише 2 извештаја на сваких 48 сати. Следећи можеш послати %1$s</string>
     <string name="game_loader_error_app_not_from_play">Језгро за емулацију није могло да се инсталира јер PlayRetro на овом уређају није инсталиран са Google Play-а. Деинсталирај PlayRetro и поново га инсталирај из Google Play продавнице.</string>
+    <string name="settings_category_news">Новости</string>
+    <string name="settings_description_category_roms">Фасцикла игара, аутоматско чување и синхронизација</string>
+    <string name="settings_description_category_display">HD режим, поравнање слике и оријентација</string>
+    <string name="settings_description_category_sound">Звук са малим кашњењем за игре</string>
+    <string name="settings_description_category_input">Контролери, вибрација и контроле на додир</string>
+    <string name="settings_description_category_misc">BIOS, језгра, ресетовање и слање извештаја</string>
+    <string name="settings_description_category_news">Сазнајте шта доноси свака верзија</string>
+    <string name="settings_description_category_about">Шта је PlayRetro, помоћ и лиценца</string>
+    <string name="news_card_expanded">Проширено</string>
+    <string name="news_card_collapsed">Скупљено</string>
 </resources>

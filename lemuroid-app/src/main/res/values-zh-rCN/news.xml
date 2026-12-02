@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="news_1_2_0">
+        <item>全新设置设计：顶部显示标志和版本，每个分区都有图标和说明</item>
+        <item>新功能和关于现已移至设置中</item>
+        <item>在手机上，每个分区的选项以卡片显示</item>
+        <item>新功能为每个版本显示一张可展开和收起的卡片，最新版本默认展开</item>
+        <item>在电视上，设置界面滑入时返回箭头保持不动</item>
+        <item>在电视主页上，按返回后再向下移动会重新从第一行开始</item>
+    </string-array>
+    <string-array name="news_1_1_3">
+        <item>当 Google Play 无法安装模拟核心时显示更清晰的提示</item>
+        <item>电视上的游戏详情平滑淡入淡出</item>
+        <item>更简洁的游戏内菜单（L3 + R3）：立即打开，界面不再重叠</item>
+    </string-array>
+    <string-array name="news_1_1_2">
+        <item>设置中新增“发送报告”选项，帮助解决问题，例如游戏无法启动</item>
+        <item>玩过游戏后，“继续游戏”会回到开头</item>
+    </string-array>
+    <string-array name="news_1_1_1">
+        <item>libretro 服务器无响应时从 GitHub 获取封面</item>
+        <item>为用 .m3u 文件归组的多光盘游戏显示封面</item>
+        <item>为更多游戏提供简介，例如宝可梦系列</item>
+        <item>快速浏览时简介不再加载失败</item>
+        <item>更快地重新扫描游戏库，尤其是网络文件夹</item>
+        <item>界面即时切换，不再淡入淡出</item>
+    </string-array>
+    <string-array name="news_1_1_0">
+        <item>全新设置布局：每个分区打开自己的界面</item>
+        <item>Android TV 上的设置采用双栏，并可预览选项</item>
+        <item>电视上的新标签栏，文字更大并带图标</item>
+        <item>“ROMs”分区现已更名为“游戏”</item>
+        <item>更新了模拟核心；PPSSPP 使用即时存档时不再崩溃</item>
+        <item>模拟器和核心已支持 16 KB 内存页的设备</item>
+        <item>电视上的网络文件夹表单不再抖动</item>
+    </string-array>
+    <string-array name="news_1_0_1">
+        <item>移除游戏时，也会移除仅为它选择的核心和选项</item>
+    </string-array>
+    <string-array name="news_1_0_0">
+        <item>PlayRetro 首个版本，基于 Lemuroid</item>
+        <item>专为遥控器打造的全新 Android TV 界面</item>
+        <item>沉浸式电视主页，显示游戏截图、标志和简介</item>
+        <item>新的主页行：因为你玩过、再玩一次、…的经典和更多来自…</item>
+        <item>每天都会变化的“发现”行</item>
+        <item>手机和电视上的游戏详情页</item>
+        <item>以你的语言显示来自维基百科的游戏简介</item>
+        <item>用游戏标志代替纯文字标题</item>
+        <item>封面按真实比例显示，游戏识别更准确</item>
+        <item>无需复制游戏即可从网络文件夹（SMB/NAS）游玩</item>
+        <item>在设备之间同步存档、收藏和“继续游戏”</item>
+        <item>为每个游戏选择核心</item>
+        <item>可为每个游戏或整个主机设置核心选项</item>
+        <item>SwanStation 作为第二个 PlayStation 核心</item>
+        <item>Nintendo 64 和 PlayStation 的画面比例与宽屏选项</item>
+        <item>自动低延迟模式（ALLM），游玩无延迟</item>
+        <item>移动或重命名的游戏保留存档和记录</item>
+        <item>电视上用于在游戏间跳转的字母栏</item>
+        <item>手机上主机的网格或列表视图</item>
+        <item>重新设计的游戏内菜单，手机和电视上一致</item>
+        <item>手机上游戏的屏幕方向设置</item>
+        <item>在 90 Hz 和 120 Hz 屏幕上流畅游玩</item>
+        <item>游戏库加载进度</item>
+        <item>改进了 Android TV 主屏幕上的“继续游戏”频道</item>
+        <item>电视上的导航音效</item>
+    </string-array>
+</resources>

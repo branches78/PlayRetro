@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="news_1_2_0">
+        <item>Nový vzhled Nastavení: logo a verze nahoře a každá sekce s ikonou a popisem</item>
+        <item>Novinky a O aplikaci jsou nyní součástí Nastavení</item>
+        <item>V telefonu se volby každé sekce zobrazují jako karty</item>
+        <item>Novinky zobrazují kartu pro každou verzi, kterou lze rozbalit a sbalit; nejnovější je rozbalená</item>
+        <item>Na televizi zůstává šipka zpět na obrazovkách Nastavení na místě, zatímco se obrazovky vysouvají</item>
+        <item>Na domovské obrazovce televize začnete po stisknutí Zpět při posunu dolů znovu od první řady</item>
+    </string-array>
+    <string-array name="news_1_1_3">
+        <item>Srozumitelnější zpráva, když Google Play nemůže nainstalovat emulační jádra</item>
+        <item>Podrobnosti hry na televizi se plynule objevují a mizí</item>
+        <item>Přehlednější herní nabídka (L3 + R3): otevře se hned a její obrazovky se už nepřekrývají</item>
+    </string-array>
+    <string-array name="news_1_1_2">
+        <item>Nová volba „Odeslat hlášení“ v Nastavení pomáhá řešit problémy, třeba hru, která se nespustí</item>
+        <item>„Pokračovat ve hraní“ se po zahrání hry vrátí na začátek</item>
+    </string-array>
+    <string-array name="news_1_1_1">
+        <item>Obaly z GitHubu, když server libretro neodpovídá</item>
+        <item>Obaly pro hry na více discích seskupené souborem .m3u</item>
+        <item>Popisy pro více her, například tituly Pokémon</item>
+        <item>Popisy už neselhávají při rychlém procházení</item>
+        <item>Rychlejší opětovné prohledávání knihovny, hlavně ve složkách v síti</item>
+        <item>Obrazovky se mění okamžitě, bez prolínání</item>
+    </string-array>
+    <string-array name="news_1_1_0">
+        <item>Nové rozložení Nastavení: každá sekce otevírá vlastní obrazovku</item>
+        <item>Nastavení na Android TV ve dvou panelech s náhledem voleb</item>
+        <item>Nový panel karet na televizi s větším textem a ikonami</item>
+        <item>Sekce „ROMs“ se nyní jmenuje „Hry“</item>
+        <item>Aktualizovaná emulační jádra; PPSSPP už nepadá při uložených stavech</item>
+        <item>Emulátor a jádra připravené pro zařízení se stránkami paměti 16 kB</item>
+        <item>Formulář síťové složky na televizi se už netřese</item>
+    </string-array>
+    <string-array name="news_1_0_1">
+        <item>Odebráním hry se odeberou i jádro a volby vybrané jen pro ni</item>
+    </string-array>
+    <string-array name="news_1_0_0">
+        <item>První verze PlayRetro, založená na Lemuroidu</item>
+        <item>Nové rozhraní pro Android TV navržené pro dálkový ovladač</item>
+        <item>Pohlcující domovská obrazovka na televizi se snímkem, logem a popisem hry</item>
+        <item>Nové řady na domovské obrazovce: Protože jste hráli, Hrát znovu, Klasika… a Další od…</item>
+        <item>Řada Objevit, která se mění každý den</item>
+        <item>Stránka podrobností hry v telefonu i na televizi</item>
+        <item>Popisy her z Wikipedie ve vašem jazyce</item>
+        <item>Loga her místo prostých názvů</item>
+        <item>Obaly ve skutečném tvaru a lepší rozpoznávání her</item>
+        <item>Hrajte ze síťové složky (SMB/NAS) bez kopírování her</item>
+        <item>Synchronizujte uložené hry, oblíbené a „Pokračovat ve hraní“ mezi zařízeními</item>
+        <item>Zvolte jádro pro každou hru</item>
+        <item>Volby jádra pro každou hru nebo celou konzoli</item>
+        <item>SwanStation jako druhé jádro pro PlayStation</item>
+        <item>Poměr stran a širokoúhlý obraz pro Nintendo 64 a PlayStation</item>
+        <item>Automatický režim nízké latence (ALLM) pro hraní bez zpoždění</item>
+        <item>Přesunuté nebo přejmenované hry si ponechají uložené pozice a historii</item>
+        <item>Abecední lišta pro přeskakování mezi hrami na televizi</item>
+        <item>Zobrazení konzolí v mřížce nebo seznamu v telefonu</item>
+        <item>Přepracovaná herní nabídka, stejná v telefonu i na televizi</item>
+        <item>Nastavení orientace obrazovky pro hry v telefonu</item>
+        <item>Plynulé hraní na obrazovkách 90 a 120 Hz</item>
+        <item>Průběh načítání knihovny</item>
+        <item>Vylepšený kanál „Pokračovat ve hraní“ na domovské obrazovce Android TV</item>
+        <item>Zvuky navigace na televizi</item>
+    </string-array>
+</resources>

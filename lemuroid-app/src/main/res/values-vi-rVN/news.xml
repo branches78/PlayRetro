@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="news_1_2_0">
+        <item>Thiết kế mới cho Cài đặt: logo và phiên bản ở trên cùng, mỗi mục có biểu tượng và mô tả</item>
+        <item>Có gì mới và Giới thiệu giờ nằm trong Cài đặt</item>
+        <item>Trên điện thoại, các tùy chọn của mỗi mục được hiển thị dạng thẻ</item>
+        <item>Có gì mới hiển thị một thẻ cho mỗi phiên bản có thể mở rộng và thu gọn; bản mới nhất được mở sẵn</item>
+        <item>Trên TV, mũi tên quay lại của các màn hình Cài đặt đứng yên trong khi chúng trượt vào</item>
+        <item>Trên màn hình chính TV, khi đi xuống sau khi nhấn Quay lại, bạn bắt đầu lại từ hàng đầu tiên</item>
+    </string-array>
+    <string-array name="news_1_1_3">
+        <item>Thông báo rõ ràng hơn khi Google Play không thể cài đặt lõi giả lập</item>
+        <item>Thông tin trò chơi trên TV hiện ra và biến mất mượt mà</item>
+        <item>Menu trong trò chơi (L3 + R3) gọn gàng hơn: mở ngay và các màn hình không còn chồng lên nhau</item>
+    </string-array>
+    <string-array name="news_1_1_2">
+        <item>Tùy chọn mới \"Gửi báo cáo\" trong Cài đặt giúp khắc phục sự cố, như trò chơi không khởi động</item>
+        <item>\"Tiếp tục chơi\" quay về đầu sau khi chơi một trò chơi</item>
+    </string-array>
+    <string-array name="news_1_1_1">
+        <item>Ảnh bìa từ GitHub khi máy chủ libretro không phản hồi</item>
+        <item>Ảnh bìa cho trò chơi nhiều đĩa được nhóm bằng tệp .m3u</item>
+        <item>Mô tả cho nhiều trò chơi hơn, như các tựa Pokémon</item>
+        <item>Mô tả không còn lỗi khi duyệt nhanh</item>
+        <item>Quét lại thư viện nhanh hơn, nhất là trong thư mục mạng</item>
+        <item>Màn hình chuyển ngay lập tức, không còn hiệu ứng mờ</item>
+    </string-array>
+    <string-array name="news_1_1_0">
+        <item>Bố cục Cài đặt mới: mỗi mục mở màn hình riêng</item>
+        <item>Cài đặt trên Android TV với hai khung, có xem trước các tùy chọn</item>
+        <item>Thanh thẻ mới trên TV với chữ lớn hơn và biểu tượng</item>
+        <item>Mục \"ROMs\" giờ có tên là \"Trò chơi\"</item>
+        <item>Cập nhật lõi giả lập; PPSSPP không còn bị đóng khi dùng trạng thái lưu</item>
+        <item>Trình giả lập và lõi sẵn sàng cho thiết bị có trang bộ nhớ 16 KB</item>
+        <item>Biểu mẫu thư mục mạng trên TV không còn bị rung</item>
+    </string-array>
+    <string-array name="news_1_0_1">
+        <item>Xóa một trò chơi cũng xóa lõi và tùy chọn chỉ được chọn cho trò chơi đó</item>
+    </string-array>
+    <string-array name="news_1_0_0">
+        <item>Phiên bản đầu tiên của PlayRetro, dựa trên Lemuroid</item>
+        <item>Giao diện Android TV mới dành cho điều khiển từ xa</item>
+        <item>Màn hình chính sống động trên TV với ảnh chụp, logo và mô tả trò chơi</item>
+        <item>Hàng mới trên màn hình chính: Vì bạn đã chơi, Chơi lại, Kinh điển của… và Thêm từ…</item>
+        <item>Hàng Khám phá thay đổi mỗi ngày</item>
+        <item>Trang thông tin trò chơi trên điện thoại và TV</item>
+        <item>Mô tả trò chơi từ Wikipedia bằng ngôn ngữ của bạn</item>
+        <item>Logo trò chơi thay cho tiêu đề thường</item>
+        <item>Ảnh bìa đúng hình dạng thật và nhận diện trò chơi tốt hơn</item>
+        <item>Chơi từ thư mục mạng (SMB/NAS) mà không cần sao chép trò chơi</item>
+        <item>Đồng bộ bản lưu, mục yêu thích và \"Tiếp tục chơi\" giữa các thiết bị</item>
+        <item>Chọn lõi cho từng trò chơi</item>
+        <item>Tùy chọn lõi cho từng trò chơi hoặc cho cả hệ máy</item>
+        <item>SwanStation là lõi PlayStation thứ hai</item>
+        <item>Tỷ lệ khung hình và màn hình rộng cho Nintendo 64 và PlayStation</item>
+        <item>Chế độ độ trễ thấp tự động (ALLM) để chơi không trễ</item>
+        <item>Trò chơi đã di chuyển hoặc đổi tên vẫn giữ bản lưu và lịch sử</item>
+        <item>Thanh chữ cái để chuyển nhanh giữa các trò chơi trên TV</item>
+        <item>Chế độ lưới hoặc danh sách cho hệ máy trên điện thoại</item>
+        <item>Menu trong trò chơi được thiết kế lại, giống nhau trên điện thoại và TV</item>
+        <item>Cài đặt hướng màn hình cho trò chơi trên điện thoại</item>
+        <item>Chơi mượt trên màn hình 90 và 120 Hz</item>
+        <item>Tiến trình tải thư viện</item>
+        <item>Kênh \"Tiếp tục chơi\" được cải thiện trên màn hình chính Android TV</item>
+        <item>Âm thanh điều hướng trên TV</item>
+    </string-array>
+</resources>

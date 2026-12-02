@@ -100,11 +100,6 @@
                     android:drawableStart="@drawable/ic_tv_tab_settings"
                     android:text="@string/title_settings" />
 
-                <TextView
-                    android:id="@+id/tv_tab_about"
-                    style="@style/GameStationTVTab"
-                    android:drawableStart="@drawable/ic_tv_tab_about"
-                    android:text="@string/title_about" />
 
             </LinearLayout>
 

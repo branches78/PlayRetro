@@ -84,7 +84,12 @@ internal fun SettingsFocusItem(
 ) {
     val memory = LocalSettingsFocusMemory.current
     if (memory == null) {
-        content { }
+        // Touch screen: no focus to track, only the card (if the screen shows its options as cards).
+        if (LocalSettingsItemCards.current) {
+            Box(modifier = settingsItemCardModifier(focused = false)) { content { } }
+        } else {
+            content { }
+        }
         return
     }
 
@@ -103,22 +108,12 @@ internal fun SettingsFocusItem(
     }
     val currentOnRightKey = rememberUpdatedState(onRightKey)
     // With a remote the focused item only gets a white border (no lighter fill: see TVSettingsTabFragment).
-    val shape = MaterialTheme.shapes.medium
     val cardModifier =
         if (LocalSettingsItemCards.current) {
-            val colors = MaterialTheme.colorScheme
-            Modifier
-                .fillMaxWidth()
-                .clip(shape)
-                .background(colors.surfaceContainer)
-                .border(
-                    width = if (item.hasFocus) ITEM_CARD_FOCUS_BORDER else ITEM_CARD_BORDER,
-                    color = if (item.hasFocus) Color.White else colors.outlineVariant,
-                    shape = shape,
-                )
+            settingsItemCardModifier(focused = item.hasFocus)
         } else {
             val borderColor = if (item.hasFocus && focusBorder) Color.White else Color.Transparent
-            Modifier.border(ITEM_CARD_FOCUS_BORDER, borderColor, shape)
+            Modifier.border(ITEM_CARD_FOCUS_BORDER, borderColor, MaterialTheme.shapes.medium)
         }
     Box(
         modifier =
@@ -145,5 +140,18 @@ internal fun SettingsFocusItem(
     }
 }
 
-private val ITEM_CARD_BORDER = 1.dp
+/**
+ * Card of an option shown on its own ([LocalSettingsItemCards]): only the fill of the settings cards, without border;
+ * with a remote the [focused] one gets a white border.
+ */
+@Composable
+internal fun settingsItemCardModifier(focused: Boolean): Modifier {
+    val shape = MaterialTheme.shapes.medium
+    return Modifier
+        .fillMaxWidth()
+        .clip(shape)
+        .background(MaterialTheme.colorScheme.surfaceContainer)
+        .border(ITEM_CARD_FOCUS_BORDER, if (focused) Color.White else Color.Transparent, shape)
+}
+
 private val ITEM_CARD_FOCUS_BORDER = 2.dp

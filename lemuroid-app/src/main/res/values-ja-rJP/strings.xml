@@ -266,4 +266,14 @@
     <string name="send_report_no_app">レポートを共有できるアプリがありません</string>
     <string name="send_report_limit">レポートは 48 時間ごとに 2 件まで送信できます。次は %1$s に送信できます</string>
     <string name="game_loader_error_app_not_from_play">このデバイスでは PlayRetro が Google Play からインストールされていないため、エミュレーション コアをインストールできませんでした。PlayRetro をアンインストールし、Google Play ストアから再度インストールしてください。</string>
+    <string name="settings_category_news">新機能</string>
+    <string name="settings_description_category_roms">ゲームフォルダ、自動保存、同期</string>
+    <string name="settings_description_category_display">HDモード、画像の配置、画面の向き</string>
+    <string name="settings_description_category_sound">ゲーム用の低遅延オーディオ</string>
+    <string name="settings_description_category_input">コントローラー、振動、タッチ操作</string>
+    <string name="settings_description_category_misc">BIOS、コア、リセット、レポート送信</string>
+    <string name="settings_description_category_news">各バージョンの新機能を確認</string>
+    <string name="settings_description_category_about">PlayRetroについて、ヘルプ、ライセンス</string>
+    <string name="news_card_expanded">展開済み</string>
+    <string name="news_card_collapsed">折りたたみ済み</string>
 </resources>

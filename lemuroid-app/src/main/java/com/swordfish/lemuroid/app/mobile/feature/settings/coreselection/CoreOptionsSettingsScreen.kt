@@ -29,6 +29,8 @@ import com.swordfish.lemuroid.app.utils.android.settings.LemuroidCardSettingsGro
 import com.swordfish.lemuroid.app.utils.android.settings.LemuroidSettingsList
 import com.swordfish.lemuroid.app.utils.android.settings.LemuroidSettingsMenuLink
 import com.swordfish.lemuroid.app.utils.android.settings.LemuroidSettingsPage
+import com.swordfish.lemuroid.app.utils.android.settings.LocalSettingsItemCards
+import com.swordfish.lemuroid.app.utils.android.settings.settingsItemCardModifier
 import com.swordfish.lemuroid.lib.library.GameSystem
 import com.swordfish.lemuroid.lib.library.SystemCoreConfig
 import com.swordfish.lemuroid.lib.library.db.entity.Game
@@ -73,6 +75,8 @@ fun CoreOptionsSettingsScreen(
     val definitions = remember(selectedCore.coreID) { viewModel.getCachedOptions(selectedCore) }
     var resetCount by remember { mutableIntStateOf(0) }
 
+    // As cards, the options already take the whole width without side margins: the tabs too.
+    val itemCards = LocalSettingsItemCards.current
     LemuroidSettingsPage(modifier = modifier.fillMaxWidth()) {
         if (game != null) {
             Column(modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp)) {
@@ -89,7 +93,7 @@ fun CoreOptionsSettingsScreen(
                 )
             }
             CoreOptionsScopeSelector(
-                modifier = Modifier.padding(horizontal = 16.dp),
+                modifier = if (itemCards) Modifier else Modifier.padding(horizontal = 16.dp),
                 systemName = systemName,
                 gameScope = gameScope,
                 onGameScopeChange = { gameScope = it },
@@ -257,8 +261,10 @@ private fun DisplayOptions(
                     },
                     onClick = { },
                 )
+                // As cards, the space between them already separates the note from the next group.
+                val bottom = if (LocalSettingsItemCards.current) 0.dp else 16.dp
                 Text(
-                    modifier = Modifier.padding(start = 16.dp, end = 16.dp, bottom = 16.dp),
+                    modifier = Modifier.padding(start = 16.dp, end = 16.dp, bottom = bottom),
                     text =
                         stringResource(
                             R.string.core_options_aspect_ratio_unavailable,
@@ -276,8 +282,10 @@ private fun DisplayOptions(
 @Composable
 private fun CoreOptionsMessage(message: String) {
     LemuroidCardSettingsGroup(title = { Text(text = stringResource(R.string.core_options_category_options)) }) {
+        // As cards, the message gets the fill of the option cards: alone it would float between them.
+        val card = if (LocalSettingsItemCards.current) settingsItemCardModifier(focused = false) else Modifier
         Text(
-            modifier = Modifier.padding(16.dp),
+            modifier = card.padding(16.dp),
             text = message,
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,

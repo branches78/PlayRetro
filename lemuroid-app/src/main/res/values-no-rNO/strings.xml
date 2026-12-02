@@ -265,4 +265,14 @@
     <string name="send_report_no_app">Det finnes ingen app for å dele rapporten</string>
     <string name="send_report_limit">Du kan sende opptil 2 rapporter hver 48. time. Du kan sende en ny %1$s</string>
     <string name="game_loader_error_app_not_from_play">Emuleringskjernen kunne ikke installeres fordi PlayRetro ikke ble installert fra Google Play på denne enheten. Avinstaller PlayRetro og installer den på nytt fra Google Play-butikken.</string>
+    <string name="settings_category_news">Nyheter</string>
+    <string name="settings_description_category_roms">Spillmappe, automatisk lagring og synkronisering</string>
+    <string name="settings_description_category_display">HD-modus, bildejustering og retning</string>
+    <string name="settings_description_category_sound">Lyd med lav forsinkelse for spill</string>
+    <string name="settings_description_category_input">Kontrollere, vibrasjon og berøringskontroller</string>
+    <string name="settings_description_category_misc">BIOS, kjerner, tilbakestilling og send rapport</string>
+    <string name="settings_description_category_news">Se hva hver versjon bringer</string>
+    <string name="settings_description_category_about">Hva PlayRetro er, hjelp og lisens</string>
+    <string name="news_card_expanded">Utvidet</string>
+    <string name="news_card_collapsed">Skjult</string>
 </resources>

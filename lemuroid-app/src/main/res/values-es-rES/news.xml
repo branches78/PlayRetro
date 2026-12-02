@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="news_1_2_0">
+        <item>Nuevo diseño de Ajustes: el logo y la versión arriba, y cada sección con su icono y descripción</item>
+        <item>Novedades y Acerca de ahora están dentro de Ajustes</item>
+        <item>En el teléfono, las opciones de cada sección se muestran en tarjetas</item>
+        <item>Novedades muestra una tarjeta por versión que se despliega y se pliega; la más nueva aparece desplegada</item>
+        <item>En la TV, la flecha para volver de las pantallas de Ajustes queda fija mientras entran deslizándose</item>
+        <item>En Inicio de la TV, al bajar después de pulsar Atrás vuelves a empezar desde la primera fila</item>
+    </string-array>
+    <string-array name="news_1_1_3">
+        <item>Mensaje más claro cuando Google Play no puede instalar los cores de emulación</item>
+        <item>La ficha del juego en la TV aparece y desaparece con un fundido suave</item>
+        <item>Menú del juego (L3 + R3) más limpio: se abre de inmediato y sus pantallas ya no se superponen</item>
+    </string-array>
+    <string-array name="news_1_1_2">
+        <item>Nueva opción \"Enviar reporte\" en Ajustes para ayudar a resolver problemas, como un juego que no arranca</item>
+        <item>\"Continuar jugando\" vuelve al inicio después de jugar un juego</item>
+    </string-array>
+    <string-array name="news_1_1_1">
+        <item>Carátulas desde GitHub cuando el servidor de libretro no responde</item>
+        <item>Carátulas para juegos de varios discos agrupados con un archivo .m3u</item>
+        <item>Descripciones para más juegos, como los de Pokémon</item>
+        <item>Las descripciones ya no fallan al navegar rápido</item>
+        <item>Reescaneos de la biblioteca más rápidos, sobre todo en carpetas de red</item>
+        <item>Las pantallas cambian al instante, sin fundido</item>
+    </string-array>
+    <string-array name="news_1_1_0">
+        <item>Nuevo diseño de Ajustes: cada sección abre su propia pantalla</item>
+        <item>Ajustes en Android TV en dos paneles, con una vista previa de las opciones</item>
+        <item>Nueva barra de pestañas en la TV, con texto más grande e iconos</item>
+        <item>La sección \"ROMs\" ahora se llama \"Juegos\"</item>
+        <item>Cores de emulación actualizados; PPSSPP ya no se cierra con los estados guardados</item>
+        <item>Emulador y cores preparados para dispositivos con páginas de memoria de 16 KB</item>
+        <item>El formulario de la carpeta de red en la TV ya no tiembla</item>
+    </string-array>
+    <string-array name="news_1_0_1">
+        <item>Al quitar un juego también se quitan el core y las opciones elegidos solo para él</item>
+    </string-array>
+    <string-array name="news_1_0_0">
+        <item>Primera versión de PlayRetro, basada en Lemuroid</item>
+        <item>Nueva interfaz para Android TV pensada para el control remoto</item>
+        <item>Inicio inmersivo en la TV con captura, logo y descripción del juego</item>
+        <item>Nuevas filas de inicio: Porque jugaste, Vuelve a jugar, Clásicos de… y Más de…</item>
+        <item>Fila Descubrir que cambia cada día</item>
+        <item>Ficha del juego en el teléfono y en la TV</item>
+        <item>Descripciones de los juegos desde Wikipedia en tu idioma</item>
+        <item>Logos de los juegos en lugar de títulos en texto</item>
+        <item>Carátulas con su forma real y mejor reconocimiento de los juegos</item>
+        <item>Juega desde una carpeta de red (SMB/NAS) sin copiar los juegos</item>
+        <item>Sincroniza partidas, favoritos y \"Continuar jugando\" entre tus dispositivos</item>
+        <item>Elige el core de cada juego</item>
+        <item>Opciones del core para cada juego o para toda una consola</item>
+        <item>SwanStation como segundo core de PlayStation</item>
+        <item>Relación de aspecto y pantalla ancha para Nintendo 64 y PlayStation</item>
+        <item>Modo automático de baja latencia (ALLM) para jugar sin retraso</item>
+        <item>Los juegos movidos o renombrados conservan sus partidas e historial</item>
+        <item>Barra del abecedario para saltar entre juegos en la TV</item>
+        <item>Vista de cuadrícula o lista para las consolas en el teléfono</item>
+        <item>Menú del juego rediseñado, igual en el teléfono y en la TV</item>
+        <item>Ajuste de orientación de pantalla para los juegos en el teléfono</item>
+        <item>Juego fluido en pantallas de 90 y 120 Hz</item>
+        <item>Progreso de carga de la biblioteca</item>
+        <item>Canal \"Continuar jugando\" mejorado en la pantalla de inicio de Android TV</item>
+        <item>Sonidos de navegación en la TV</item>
+    </string-array>
+</resources>

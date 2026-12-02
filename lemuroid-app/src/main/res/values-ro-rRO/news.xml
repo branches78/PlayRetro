@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="news_1_2_0">
+        <item>Design nou pentru Setări: logo-ul și versiunea sus, iar fiecare secțiune cu pictograma și descrierea ei</item>
+        <item>Noutăți și Despre fac acum parte din Setări</item>
+        <item>Pe telefon, opțiunile fiecărei secțiuni sunt afișate ca carduri</item>
+        <item>Noutăți afișează câte un card pentru fiecare versiune care se extinde și se restrânge; cea mai nouă apare extinsă</item>
+        <item>Pe TV, săgeata de revenire a ecranelor din Setări rămâne fixă cât timp acestea alunecă</item>
+        <item>Pe ecranul de pornire al TV-ului, coborând după ce apeși Înapoi pornești din nou de la primul rând</item>
+    </string-array>
+    <string-array name="news_1_1_3">
+        <item>Mesaj mai clar când Google Play nu poate instala nucleele de emulare</item>
+        <item>Detaliile jocului pe TV apar și dispar cu o estompare lină</item>
+        <item>Meniu de joc (L3 + R3) mai curat: se deschide imediat și ecranele sale nu se mai suprapun</item>
+    </string-array>
+    <string-array name="news_1_1_2">
+        <item>Opțiune nouă „Trimite raport” în Setări pentru a rezolva probleme, cum ar fi un joc care nu pornește</item>
+        <item>„Continuă jocul” revine la început după ce ai jucat un joc</item>
+    </string-array>
+    <string-array name="news_1_1_1">
+        <item>Coperți de pe GitHub când serverul libretro nu răspunde</item>
+        <item>Coperți pentru jocurile pe mai multe discuri grupate cu un fișier .m3u</item>
+        <item>Descrieri pentru mai multe jocuri, cum ar fi titlurile Pokémon</item>
+        <item>Descrierile nu mai eșuează la navigarea rapidă</item>
+        <item>Rescanări mai rapide ale bibliotecii, mai ales în dosarele din rețea</item>
+        <item>Ecranele se schimbă instantaneu, fără estompare</item>
+    </string-array>
+    <string-array name="news_1_1_0">
+        <item>Aspect nou al Setărilor: fiecare secțiune își deschide propriul ecran</item>
+        <item>Setări pe Android TV în două panouri, cu o previzualizare a opțiunilor</item>
+        <item>Bară nouă de file pe TV, cu text mai mare și pictograme</item>
+        <item>Secțiunea „ROMs” se numește acum „Jocuri”</item>
+        <item>Nuclee de emulare actualizate; PPSSPP nu se mai închide cu stările salvate</item>
+        <item>Emulator și nuclee pregătite pentru dispozitive cu pagini de memorie de 16 KB</item>
+        <item>Formularul dosarului din rețea pe TV nu mai tremură</item>
+    </string-array>
+    <string-array name="news_1_0_1">
+        <item>La eliminarea unui joc se elimină și nucleul și opțiunile alese doar pentru el</item>
+    </string-array>
+    <string-array name="news_1_0_0">
+        <item>Prima versiune PlayRetro, bazată pe Lemuroid</item>
+        <item>Interfață nouă pentru Android TV gândită pentru telecomandă</item>
+        <item>Ecran de pornire imersiv pe TV cu captură, logo și descrierea jocului</item>
+        <item>Rânduri noi pe ecranul de pornire: Pentru că ai jucat, Joacă din nou, Clasice de la… și Mai multe de la…</item>
+        <item>Rândul Descoperă, care se schimbă în fiecare zi</item>
+        <item>Pagina de detalii a jocului pe telefon și TV</item>
+        <item>Descrierile jocurilor de pe Wikipedia în limba ta</item>
+        <item>Logourile jocurilor în locul titlurilor simple</item>
+        <item>Coperți cu forma lor reală și recunoaștere mai bună a jocurilor</item>
+        <item>Joacă dintr-un dosar din rețea (SMB/NAS) fără a copia jocurile</item>
+        <item>Sincronizează salvările, favoritele și „Continuă jocul” între dispozitivele tale</item>
+        <item>Alege nucleul pentru fiecare joc</item>
+        <item>Opțiunile nucleului pentru fiecare joc sau pentru o consolă întreagă</item>
+        <item>SwanStation ca al doilea nucleu PlayStation</item>
+        <item>Raport de aspect și ecran lat pentru Nintendo 64 și PlayStation</item>
+        <item>Mod automat cu latență redusă (ALLM) pentru joc fără întârziere</item>
+        <item>Jocurile mutate sau redenumite își păstrează salvările și istoricul</item>
+        <item>Bară alfabetică pentru a sări între jocuri pe TV</item>
+        <item>Vizualizare în grilă sau listă a consolelor pe telefon</item>
+        <item>Meniu de joc reproiectat, același pe telefon și TV</item>
+        <item>Setare pentru orientarea ecranului în jocuri pe telefon</item>
+        <item>Joc fluid pe ecrane de 90 și 120 Hz</item>
+        <item>Progresul încărcării bibliotecii</item>
+        <item>Canalul „Continuă jocul” îmbunătățit pe ecranul de pornire Android TV</item>
+        <item>Sunete de navigare pe TV</item>
+    </string-array>
+</resources>

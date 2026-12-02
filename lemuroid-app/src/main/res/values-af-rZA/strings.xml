@@ -78,4 +78,14 @@
     <string name="send_report_no_app">Daar is geen app om die verslag te deel nie</string>
     <string name="send_report_limit">Jy kan tot 2 verslae elke 48 uur stuur. Jy kan nog een stuur op %1$s</string>
     <string name="game_loader_error_app_not_from_play">Die emulasiekern kon nie geïnstalleer word nie omdat PlayRetro nie vanaf Google Play op hierdie toestel geïnstalleer is nie. Deïnstalleer PlayRetro en installeer dit weer vanaf die Google Play Store.</string>
+    <string name="settings_category_news">Wat\'s nuut</string>
+    <string name="settings_description_category_roms">Speletjiesvouer, outostoor en sinchronisering</string>
+    <string name="settings_description_category_display">HD-modus, beeldbelyning en oriëntasie</string>
+    <string name="settings_description_category_sound">Lae-latensie-oudio vir speletjies</string>
+    <string name="settings_description_category_input">Beheerders, vibrasie en raakkontroles</string>
+    <string name="settings_description_category_misc">BIOS, kerne, herstel en stuur verslag</string>
+    <string name="settings_description_category_news">Vind uit wat elke weergawe bring</string>
+    <string name="settings_description_category_about">Wat PlayRetro is, hulp en lisensie</string>
+    <string name="news_card_expanded">Uitgevou</string>
+    <string name="news_card_collapsed">Ingevou</string>
 </resources>

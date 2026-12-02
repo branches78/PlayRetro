@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="news_1_2_0">
+        <item>Nuwe ontwerp van Instellings: die logo en weergawe bo-aan, en elke afdeling met sy ikoon en beskrywing</item>
+        <item>Wat\'s nuut en Oor is nou deel van Instellings</item>
+        <item>Op die foon word die opsies van elke afdeling as kaarte gewys</item>
+        <item>Wat\'s nuut wys \'n kaart vir elke weergawe wat oop- en toevou; die nuutste een is oopgevou</item>
+        <item>Op die TV bly die terugpyl van die instellingskerms stil terwyl hulle inskuif</item>
+        <item>Op die TV-tuisskerm begin jy weer by die eerste ry as jy afbeweeg nadat jy Terug gedruk het</item>
+    </string-array>
+    <string-array name="news_1_1_3">
+        <item>Duideliker boodskap wanneer Google Play nie die emulasiekerne kan installeer nie</item>
+        <item>Speletjiebesonderhede op die TV verskyn en verdwyn met \'n sagte oorgang</item>
+        <item>Netter speletjiekieslys (L3 + R3): dit maak dadelik oop en sy skerms oorvleuel nie meer nie</item>
+    </string-array>
+    <string-array name="news_1_1_2">
+        <item>Nuwe opsie \"Stuur verslag\" in Instellings om probleme op te los, soos \'n speletjie wat nie begin nie</item>
+        <item>\"Speel verder\" gaan terug na die begin nadat jy \'n speletjie gespeel het</item>
+    </string-array>
+    <string-array name="news_1_1_1">
+        <item>Omslae van GitHub wanneer die libretro-bediener nie antwoord nie</item>
+        <item>Omslae vir speletjies met verskeie skywe wat met \'n .m3u-lêer gegroepeer is</item>
+        <item>Beskrywings vir meer speletjies, soos die Pokémon-titels</item>
+        <item>Beskrywings misluk nie meer wanneer jy vinnig blaai nie</item>
+        <item>Vinniger herskanderings van die biblioteek, veral in netwerkvouers</item>
+        <item>Skerms verander dadelik, sonder \'n oorgang</item>
+    </string-array>
+    <string-array name="news_1_1_0">
+        <item>Nuwe uitleg van Instellings: elke afdeling maak sy eie skerm oop</item>
+        <item>Instellings op Android TV in twee panele, met \'n voorskou van die opsies</item>
+        <item>Nuwe oortjiebalk op die TV met groter teks en ikone</item>
+        <item>Die afdeling \"ROMs\" heet nou \"Speletjies\"</item>
+        <item>Bygewerkte emulasiekerne; PPSSPP val nie meer uit met gestoorde toestande nie</item>
+        <item>Emulator en kerne gereed vir toestelle met geheuebladsye van 16 KB</item>
+        <item>Die vorm vir die netwerkvouer op die TV bewe nie meer nie</item>
+    </string-array>
+    <string-array name="news_1_0_1">
+        <item>As jy \'n speletjie verwyder, word die kern en opsies wat net daarvoor gekies is ook verwyder</item>
+    </string-array>
+    <string-array name="news_1_0_0">
+        <item>Eerste weergawe van PlayRetro, gebaseer op Lemuroid</item>
+        <item>Nuwe Android TV-koppelvlak gemaak vir die afstandbeheer</item>
+        <item>Meesleurende TV-tuisskerm met \'n skermskoot, logo en beskrywing van die speletjie</item>
+        <item>Nuwe tuisrye: Omdat jy gespeel het, Speel weer, Klassieke van… en Meer van…</item>
+        <item>Ontdek-ry wat elke dag verander</item>
+        <item>Speletjiebesonderhede op foon en TV</item>
+        <item>Speletjiebeskrywings van Wikipedia in jou taal</item>
+        <item>Speletjielogo\'s in plaas van gewone titels</item>
+        <item>Omslae in hul ware vorm en beter herkenning van speletjies</item>
+        <item>Speel vanaf \'n netwerkvouer (SMB/NAS) sonder om die speletjies te kopieer</item>
+        <item>Sinchroniseer stoorlêers, gunstelinge en \"Speel verder\" tussen jou toestelle</item>
+        <item>Kies die kern vir elke speletjie</item>
+        <item>Kernopsies vir elke speletjie of vir \'n hele konsole</item>
+        <item>SwanStation as \'n tweede PlayStation-kern</item>
+        <item>Aspekverhouding en wyeskerm vir Nintendo 64 en PlayStation</item>
+        <item>Outomatiese lae-latensie-modus (ALLM) om sonder vertraging te speel</item>
+        <item>Geskuifde of hernoemde speletjies behou hul stoorlêers en geskiedenis</item>
+        <item>Alfabetbalk om tussen speletjies op die TV te spring</item>
+        <item>Rooster- of lysaansig vir konsoles op die foon</item>
+        <item>Herontwerpte speletjiekieslys, dieselfde op foon en TV</item>
+        <item>Skermoriëntasie-instelling vir speletjies op die foon</item>
+        <item>Gladde spel op skerms van 90 en 120 Hz</item>
+        <item>Laaivordering van die biblioteek</item>
+        <item>Verbeterde \"Speel verder\"-kanaal op die Android TV-tuisskerm</item>
+        <item>Navigasieklanke op die TV</item>
+    </string-array>
+</resources>

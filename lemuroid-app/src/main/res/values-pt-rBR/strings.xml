@@ -265,4 +265,14 @@
     <string name="send_report_no_app">Nenhum app para compartilhar o relatório</string>
     <string name="send_report_limit">Você pode enviar até 2 relatórios a cada 48 horas. Poderá enviar outro em %1$s</string>
     <string name="game_loader_error_app_not_from_play">Não foi possível instalar o núcleo de emulação porque o PlayRetro não foi instalado pelo Google Play neste dispositivo. Desinstale o PlayRetro e instale-o novamente pela Google Play Store.</string>
+    <string name="settings_category_news">Novidades</string>
+    <string name="settings_description_category_roms">Pasta de jogos, salvamento automático e sincronização</string>
+    <string name="settings_description_category_display">Modo HD, alinhamento da imagem e orientação</string>
+    <string name="settings_description_category_sound">Áudio de baixa latência para os jogos</string>
+    <string name="settings_description_category_input">Controles, vibração e controles de toque</string>
+    <string name="settings_description_category_misc">BIOS, núcleos, redefinir e enviar relatório</string>
+    <string name="settings_description_category_news">Descubra o que cada versão traz</string>
+    <string name="settings_description_category_about">O que é o PlayRetro, ajuda e licença</string>
+    <string name="news_card_expanded">Expandida</string>
+    <string name="news_card_collapsed">Recolhida</string>
 </resources>

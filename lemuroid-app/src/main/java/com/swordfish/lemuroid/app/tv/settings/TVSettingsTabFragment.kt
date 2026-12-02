@@ -16,6 +16,7 @@ import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
@@ -23,6 +24,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.ComposeView
 import androidx.compose.ui.platform.ViewCompositionStrategy
@@ -32,6 +34,7 @@ import androidx.fragment.app.Fragment
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import com.fredporciuncula.flow.preferences.FlowSharedPreferences
 import com.swordfish.lemuroid.R
@@ -139,145 +142,164 @@ class TVSettingsTabFragment : Fragment() {
                                 remember(navController) {
                                     SettingsChoiceHost { navController.navigateToRoute(MainRoute.SETTINGS_CHOICE) }
                                 }
+                            // On the screens opened from the sections, the arrow on the left: fixed, over the screens.
+                            val currentRoute = navController.currentBackStackEntryAsState().value?.destination?.route
+                            val sideMargin = dimensionResource(R.dimen.tv_content_side_margin)
                             CompositionLocalProvider(LocalSettingsChoiceHost provides choiceHost) {
-                                NavHost(
-                                    // The same side margins as the other tabs.
-                                    modifier =
-                                        Modifier
-                                            .fillMaxSize()
-                                            .padding(horizontal = dimensionResource(R.dimen.tv_content_side_margin)),
-                                    navController = navController,
-                                    startDestination = MainRoute.SETTINGS.route,
-                                    // The screens slide in from the side, like in the settings of Google TV.
-                                    enterTransition = { slideInHorizontally(tween(SLIDE_MS)) { it } },
-                                    exitTransition = { slideOutHorizontally(tween(SLIDE_MS)) { -it } },
-                                    popEnterTransition = { slideInHorizontally(tween(SLIDE_MS)) { -it } },
-                                    popExitTransition = { slideOutHorizontally(tween(SLIDE_MS)) { it } },
-                                ) {
-                                    composable(MainRoute.SETTINGS_CHOICE) {
-                                        TVSettingsSubScreen(onBack = { navController.popBackStack() }) {
-                                            SettingsChoiceScreen(
-                                                host = choiceHost,
-                                                onClose = { navController.popBackStack() },
-                                                focusSelected = true,
-                                            )
-                                        }
-                                    }
-                                    composable(MainRoute.SETTINGS) {
-                                        // The first screen is shown with the tab: the focus stays on the tabs bar.
-                                        SettingsFocusDestination(focusFirstItem = false) {
-                                            TVSettingsHome(
-                                                onOpenSection = { navController.navigateToRoute(it.route) },
-                                            ) { section ->
-                                                SectionOptions(section, settingsViewModel, navController)
+                                Box(modifier = Modifier.fillMaxSize()) {
+                                    NavHost(
+                                        // The same side margins as the other tabs.
+                                        modifier =
+                                            Modifier
+                                                .fillMaxSize()
+                                                .padding(horizontal = dimensionResource(R.dimen.tv_content_side_margin)),
+                                        navController = navController,
+                                        startDestination = MainRoute.SETTINGS.route,
+                                        // The screens slide in from the side, like in the settings of Google TV.
+                                        enterTransition = { slideInHorizontally(tween(SLIDE_MS)) { it } },
+                                        exitTransition = { slideOutHorizontally(tween(SLIDE_MS)) { -it } },
+                                        popEnterTransition = { slideInHorizontally(tween(SLIDE_MS)) { -it } },
+                                        popExitTransition = { slideOutHorizontally(tween(SLIDE_MS)) { it } },
+                                    ) {
+                                        composable(MainRoute.SETTINGS_CHOICE) {
+                                            TVSettingsSubScreen(onBack = { navController.popBackStack() }) {
+                                                SettingsChoiceScreen(
+                                                    host = choiceHost,
+                                                    onClose = { navController.popBackStack() },
+                                                    focusSelected = true,
+                                                )
                                             }
                                         }
-                                    }
-                                    // The options of a section, opened from the list on the left.
-                                    for (section in SettingsSection.entries) {
-                                        composable(section.route) {
-                                            TVSettingsSubScreen(onBack = { navController.popBackStack() }) {
-                                                SettingsFocusDestination {
+                                        composable(MainRoute.SETTINGS) {
+                                            // The first screen is shown with the tab: the focus stays on the tabs bar.
+                                            SettingsFocusDestination(focusFirstItem = false) {
+                                                TVSettingsHome(
+                                                    onOpenSection = { navController.navigateToRoute(it.route) },
+                                                ) { section ->
                                                     SectionOptions(section, settingsViewModel, navController)
                                                 }
                                             }
                                         }
-                                    }
-                                    composable(MainRoute.SETTINGS_BIOS) {
-                                        TVSettingsSubScreen(onBack = { navController.popBackStack() }) {
-                                            SettingsFocusDestination {
-                                                BiosScreen(
-                                                    viewModel = viewModel(factory = BiosSettingsViewModel.Factory(biosManager)),
-                                                )
+                                        // The options of a section, opened from the list on the left.
+                                        for (section in SettingsSection.entries) {
+                                            composable(section.route) {
+                                                TVSettingsSubScreen(onBack = { navController.popBackStack() }) {
+                                                    SettingsFocusDestination {
+                                                        SectionOptions(section, settingsViewModel, navController)
+                                                    }
+                                                }
                                             }
                                         }
-                                    }
-                                    composable(MainRoute.SETTINGS_CORES_SELECTION) {
-                                        TVSettingsSubScreen(onBack = { navController.popBackStack() }) {
-                                            SettingsFocusDestination {
-                                                CoresSelectionScreen(
-                                                    viewModel =
-                                                        viewModel(
-                                                            factory = CoresSelectionViewModel.Factory(appContext, coresSelection),
-                                                        ),
-                                                    navController = navController,
-                                                )
+                                        composable(MainRoute.SETTINGS_BIOS) {
+                                            TVSettingsSubScreen(onBack = { navController.popBackStack() }) {
+                                                SettingsFocusDestination {
+                                                    CompositionLocalProvider(LocalSettingsItemCards provides true) {
+                                                        BiosScreen(
+                                                            viewModel = viewModel(factory = BiosSettingsViewModel.Factory(biosManager)),
+                                                        )
+                                                    }
+                                                }
                                             }
                                         }
-                                    }
-                                    composable(MainRoute.SETTINGS_CORE_OPTIONS) { entry ->
-                                        TVSettingsSubScreen(onBack = { navController.popBackStack() }) {
-                                            SettingsFocusDestination {
-                                                CoreOptionsSettingsScreen(
-                                                    viewModel =
-                                                        viewModel(
-                                                            factory = CoresSelectionViewModel.Factory(appContext, coresSelection),
-                                                        ),
-                                                    systemId = entry.arguments?.getString("systemId")!!,
-                                                    showTitle = false,
-                                                )
+                                        composable(MainRoute.SETTINGS_CORES_SELECTION) {
+                                            TVSettingsSubScreen(onBack = { navController.popBackStack() }) {
+                                                SettingsFocusDestination {
+                                                    CompositionLocalProvider(LocalSettingsItemCards provides true) {
+                                                        CoresSelectionScreen(
+                                                            viewModel =
+                                                                viewModel(
+                                                                    factory = CoresSelectionViewModel.Factory(appContext, coresSelection),
+                                                                ),
+                                                            navController = navController,
+                                                        )
+                                                    }
+                                                }
                                             }
                                         }
-                                    }
-                                    composable(MainRoute.SETTINGS_INPUT_DEVICES) {
-                                        TVSettingsSubScreen(onBack = { navController.popBackStack() }) {
-                                            SettingsFocusDestination {
-                                                InputDevicesSettingsScreen(
-                                                    viewModel =
-                                                        viewModel(
-                                                            factory = InputDevicesSettingsViewModel.Factory(appContext, inputDeviceManager),
-                                                        ),
-                                                )
+                                        composable(MainRoute.SETTINGS_CORE_OPTIONS) { entry ->
+                                            TVSettingsSubScreen(onBack = { navController.popBackStack() }) {
+                                                SettingsFocusDestination {
+                                                    CompositionLocalProvider(LocalSettingsItemCards provides true) {
+                                                        CoreOptionsSettingsScreen(
+                                                            viewModel =
+                                                                viewModel(
+                                                                    factory = CoresSelectionViewModel.Factory(appContext, coresSelection),
+                                                                ),
+                                                            systemId = entry.arguments?.getString("systemId")!!,
+                                                            showTitle = false,
+                                                        )
+                                                    }
+                                                }
                                             }
                                         }
-                                    }
-                                    composable(MainRoute.SETTINGS_SMB) {
-                                        TVSettingsSubScreen(onBack = { navController.popBackStack() }) {
-                                            SettingsFocusDestination {
-                                                // Text fields scroll themselves into view: with the TV way of keeping the focus at a fixed
-                                                // place they fought with it and the form shook.
-                                                CompositionLocalProvider(LocalBringIntoViewSpec provides rememberEdgeBringIntoViewSpec()) {
-                                                    SmbSettingsScreen(
-                                                        viewModel = viewModel(factory = SmbSettingsViewModel.Factory(appContext)),
-                                                        isTV = true,
-                                                        showTitle = false,
-                                                        onClose = { navController.popBackStack() },
-                                                    )
+                                        composable(MainRoute.SETTINGS_INPUT_DEVICES) {
+                                            TVSettingsSubScreen(onBack = { navController.popBackStack() }) {
+                                                SettingsFocusDestination {
+                                                    CompositionLocalProvider(LocalSettingsItemCards provides true) {
+                                                        InputDevicesSettingsScreen(
+                                                            viewModel =
+                                                                viewModel(
+                                                                    factory = InputDevicesSettingsViewModel.Factory(appContext, inputDeviceManager),
+                                                                ),
+                                                        )
+                                                    }
+                                                }
+                                            }
+                                        }
+                                        composable(MainRoute.SETTINGS_SMB) {
+                                            TVSettingsSubScreen(onBack = { navController.popBackStack() }) {
+                                                SettingsFocusDestination {
+                                                    // Text fields scroll themselves into view: with the TV way of keeping the focus at a fixed
+                                                    // place they fought with it and the form shook.
+                                                    CompositionLocalProvider(LocalBringIntoViewSpec provides rememberEdgeBringIntoViewSpec()) {
+                                                        SmbSettingsScreen(
+                                                            viewModel = viewModel(factory = SmbSettingsViewModel.Factory(appContext)),
+                                                            isTV = true,
+                                                            showTitle = false,
+                                                            onClose = { navController.popBackStack() },
+                                                        )
+                                                    }
+                                                }
+                                            }
+                                        }
+                                        composable(MainRoute.SETTINGS_SMB_SYNC) {
+                                            TVSettingsSubScreen(onBack = { navController.popBackStack() }) {
+                                                SettingsFocusDestination {
+                                                    // Text fields scroll themselves into view: with the TV way of keeping the focus at a fixed
+                                                    // place they fought with it and the form shook.
+                                                    CompositionLocalProvider(LocalBringIntoViewSpec provides rememberEdgeBringIntoViewSpec()) {
+                                                        SmbSettingsScreen(
+                                                            viewModel = viewModel(factory = SmbSettingsViewModel.syncFolderFactory(appContext)),
+                                                            isTV = true,
+                                                            showTitle = false,
+                                                            onClose = { navController.popBackStack() },
+                                                        )
+                                                    }
+                                                }
+                                            }
+                                        }
+                                        composable(MainRoute.SETTINGS_SAVE_SYNC) {
+                                            TVSettingsSubScreen(onBack = { navController.popBackStack() }) {
+                                                SettingsFocusDestination {
+                                                    CompositionLocalProvider(LocalSettingsItemCards provides true) {
+                                                        SaveSyncSettingsScreen(
+                                                            viewModel =
+                                                                viewModel(
+                                                                    factory = SaveSyncSettingsViewModel.Factory(application, saveSyncManager),
+                                                                ),
+                                                            onConfigureNetworkFolder = {
+                                                                navController.navigateToRoute(MainRoute.SETTINGS_SMB_SYNC)
+                                                            },
+                                                        )
+                                                    }
                                                 }
                                             }
                                         }
                                     }
-                                    composable(MainRoute.SETTINGS_SMB_SYNC) {
-                                        TVSettingsSubScreen(onBack = { navController.popBackStack() }) {
-                                            SettingsFocusDestination {
-                                                // Text fields scroll themselves into view: with the TV way of keeping the focus at a fixed
-                                                // place they fought with it and the form shook.
-                                                CompositionLocalProvider(LocalBringIntoViewSpec provides rememberEdgeBringIntoViewSpec()) {
-                                                    SmbSettingsScreen(
-                                                        viewModel = viewModel(factory = SmbSettingsViewModel.syncFolderFactory(appContext)),
-                                                        isTV = true,
-                                                        showTitle = false,
-                                                        onClose = { navController.popBackStack() },
-                                                    )
-                                                }
-                                            }
-                                        }
-                                    }
-                                    composable(MainRoute.SETTINGS_SAVE_SYNC) {
-                                        TVSettingsSubScreen(onBack = { navController.popBackStack() }) {
-                                            SettingsFocusDestination {
-                                                SaveSyncSettingsScreen(
-                                                    viewModel =
-                                                        viewModel(
-                                                            factory = SaveSyncSettingsViewModel.Factory(application, saveSyncManager),
-                                                        ),
-                                                    onConfigureNetworkFolder = {
-                                                        navController.navigateToRoute(MainRoute.SETTINGS_SMB_SYNC)
-                                                    },
-                                                )
-                                            }
-                                        }
-                                    }
+                                    TVSettingsBackArrow(
+                                        visible = currentRoute != null && currentRoute != MainRoute.SETTINGS.route,
+                                        modifier = Modifier.align(Alignment.CenterStart).padding(start = sideMargin),
+                                    )
                                 }
                             }
                         }

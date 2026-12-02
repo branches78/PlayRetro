@@ -96,8 +96,9 @@ fun LemuroidTopAppBar(
                     onUpdateQueryString = onUpdateQueryString,
                 )
             } else if (!route.hasBackButton) {
-                // Top-level tabs show the logo of the app instead of the tab name.
-                PlayRetroLogo(height = TOP_BAR_LOGO_HEIGHT)
+                // Top-level tabs show the logo of the app instead of the tab name, but the settings, which show it
+                // big at the top with the version.
+                if (route != MainRoute.SETTINGS) PlayRetroLogo(height = TOP_BAR_LOGO_HEIGHT)
             } else if (titleOverride != null) {
                 titleOverride()
             } else {

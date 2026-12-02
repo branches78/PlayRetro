@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="news_1_2_0">
+        <item>Nou disseny de Configuració: el logotip i la versió a dalt, i cada secció amb la seva icona i descripció</item>
+        <item>Novetats i Quant a ara formen part de Configuració</item>
+        <item>Al telèfon, les opcions de cada secció es mostren en targetes</item>
+        <item>Novetats mostra una targeta per versió que es desplega i es plega; la més nova apareix desplegada</item>
+        <item>A la TV, la fletxa per tornar de les pantalles de Configuració queda fixa mentre entren lliscant</item>
+        <item>A l\'Inici de la TV, en baixar després de prémer Enrere tornes a començar des de la primera fila</item>
+    </string-array>
+    <string-array name="news_1_1_3">
+        <item>Missatge més clar quan Google Play no pot instal·lar els nuclis d\'emulació</item>
+        <item>La fitxa del joc a la TV apareix i desapareix amb una fosa suau</item>
+        <item>Menú del joc (L3 + R3) més net: s\'obre de seguida i les seves pantalles ja no se superposen</item>
+    </string-array>
+    <string-array name="news_1_1_2">
+        <item>Nova opció \"Envia un informe\" a Configuració per ajudar a resoldre problemes, com un joc que no s\'inicia</item>
+        <item>\"Continua jugant\" torna al principi després de jugar a un joc</item>
+    </string-array>
+    <string-array name="news_1_1_1">
+        <item>Caràtules des de GitHub quan el servidor de libretro no respon</item>
+        <item>Caràtules per a jocs de diversos discs agrupats amb un fitxer .m3u</item>
+        <item>Descripcions per a més jocs, com els de Pokémon</item>
+        <item>Les descripcions ja no fallen en navegar ràpid</item>
+        <item>Reescanejos de la biblioteca més ràpids, sobretot en carpetes de xarxa</item>
+        <item>Les pantalles canvien a l\'instant, sense fosa</item>
+    </string-array>
+    <string-array name="news_1_1_0">
+        <item>Nou disseny de Configuració: cada secció obre la seva pròpia pantalla</item>
+        <item>Configuració a Android TV en dos panells, amb una vista prèvia de les opcions</item>
+        <item>Nova barra de pestanyes a la TV, amb text més gran i icones</item>
+        <item>La secció \"ROMs\" ara es diu \"Jocs\"</item>
+        <item>Nuclis d\'emulació actualitzats; PPSSPP ja no es tanca amb els estats desats</item>
+        <item>Emulador i nuclis preparats per a dispositius amb pàgines de memòria de 16 KB</item>
+        <item>El formulari de la carpeta de xarxa a la TV ja no tremola</item>
+    </string-array>
+    <string-array name="news_1_0_1">
+        <item>En treure un joc també es treuen el nucli i les opcions triats només per a ell</item>
+    </string-array>
+    <string-array name="news_1_0_0">
+        <item>Primera versió de PlayRetro, basada en Lemuroid</item>
+        <item>Nova interfície per a Android TV pensada per al comandament a distància</item>
+        <item>Inici immersiu a la TV amb captura, logotip i descripció del joc</item>
+        <item>Noves files d\'inici: Perquè vas jugar, Torna a jugar, Clàssics de… i Més de…</item>
+        <item>Fila Descobreix que canvia cada dia</item>
+        <item>Fitxa del joc al telèfon i a la TV</item>
+        <item>Descripcions dels jocs des de la Viquipèdia en el teu idioma</item>
+        <item>Logotips dels jocs en lloc de títols en text</item>
+        <item>Caràtules amb la seva forma real i millor reconeixement dels jocs</item>
+        <item>Juga des d\'una carpeta de xarxa (SMB/NAS) sense copiar els jocs</item>
+        <item>Sincronitza partides, preferits i \"Continua jugant\" entre els teus dispositius</item>
+        <item>Tria el nucli de cada joc</item>
+        <item>Opcions del nucli per a cada joc o per a tota una consola</item>
+        <item>SwanStation com a segon nucli de PlayStation</item>
+        <item>Relació d\'aspecte i pantalla panoràmica per a Nintendo 64 i PlayStation</item>
+        <item>Mode automàtic de baixa latència (ALLM) per jugar sense retard</item>
+        <item>Els jocs moguts o reanomenats conserven les partides i l\'historial</item>
+        <item>Barra de l\'abecedari per saltar entre jocs a la TV</item>
+        <item>Vista de quadrícula o llista per a les consoles al telèfon</item>
+        <item>Menú del joc redissenyat, igual al telèfon i a la TV</item>
+        <item>Opció d\'orientació de pantalla per als jocs al telèfon</item>
+        <item>Joc fluid en pantalles de 90 i 120 Hz</item>
+        <item>Progrés de càrrega de la biblioteca</item>
+        <item>Canal \"Continua jugant\" millorat a la pantalla d\'inici d\'Android TV</item>
+        <item>Sons de navegació a la TV</item>
+    </string-array>
+</resources>

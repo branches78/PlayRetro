@@ -265,4 +265,14 @@
     <string name="send_report_no_app">Brak aplikacji do udostępnienia raportu</string>
     <string name="send_report_limit">Możesz wysłać maksymalnie 2 raporty co 48 godzin. Kolejny możesz wysłać %1$s</string>
     <string name="game_loader_error_app_not_from_play">Nie udało się zainstalować rdzenia emulacji, ponieważ PlayRetro nie zostało zainstalowane z Google Play na tym urządzeniu. Odinstaluj PlayRetro i zainstaluj je ponownie ze Sklepu Google Play.</string>
+    <string name="settings_category_news">Nowości</string>
+    <string name="settings_description_category_roms">Folder gier, autozapis i synchronizacja</string>
+    <string name="settings_description_category_display">Tryb HD, wyrównanie obrazu i orientacja</string>
+    <string name="settings_description_category_sound">Dźwięk o niskim opóźnieniu w grach</string>
+    <string name="settings_description_category_input">Kontrolery, wibracje i sterowanie dotykowe</string>
+    <string name="settings_description_category_misc">BIOS, rdzenie, reset i wysłanie raportu</string>
+    <string name="settings_description_category_news">Zobacz, co przynosi każda wersja</string>
+    <string name="settings_description_category_about">Czym jest PlayRetro, pomoc i licencja</string>
+    <string name="news_card_expanded">Rozwinięta</string>
+    <string name="news_card_collapsed">Zwinięta</string>
 </resources>

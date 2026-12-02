@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="news_1_2_0">
+        <item>Asetusten uusi ulkoasu: logo ja versio ylhäällä, ja jokaisella osiolla kuvake ja kuvaus</item>
+        <item>Uutta ja Tietoja ovat nyt osa Asetuksia</item>
+        <item>Puhelimessa jokaisen osion valinnat näkyvät kortteina</item>
+        <item>Uutta näyttää jokaisesta versiosta kortin, joka avautuu ja sulkeutuu; uusin on auki</item>
+        <item>Televisiossa asetusnäkymien paluunuoli pysyy paikallaan, kun ne liukuvat esiin</item>
+        <item>Television aloitusnäkymässä alaspäin siirtyminen Takaisin-painalluksen jälkeen alkaa taas ensimmäiseltä riviltä</item>
+    </string-array>
+    <string-array name="news_1_1_3">
+        <item>Selkeämpi viesti, kun Google Play ei voi asentaa emulointiytimiä</item>
+        <item>Pelin tiedot televisiossa tulevat esiin ja häviävät pehmeästi</item>
+        <item>Selkeämpi pelivalikko (L3 + R3): se aukeaa heti, eivätkä sen näkymät enää mene päällekkäin</item>
+    </string-array>
+    <string-array name="news_1_1_2">
+        <item>Uusi \"Lähetä raportti\" -valinta Asetuksissa ongelmien korjaamiseen, kuten peliin, joka ei käynnisty</item>
+        <item>\"Jatka pelaamista\" palaa alkuun pelin pelaamisen jälkeen</item>
+    </string-array>
+    <string-array name="news_1_1_1">
+        <item>Kansikuvat GitHubista, kun libretron palvelin ei vastaa</item>
+        <item>Kansikuvat usean levyn peleille, jotka on ryhmitelty .m3u-tiedostolla</item>
+        <item>Kuvaukset useammille peleille, kuten Pokémon-peleille</item>
+        <item>Kuvaukset eivät enää epäonnistu nopeasti selatessa</item>
+        <item>Nopeammat kirjaston uudelleenskannaukset, etenkin verkkokansioissa</item>
+        <item>Näkymät vaihtuvat heti, ilman häivytystä</item>
+    </string-array>
+    <string-array name="news_1_1_0">
+        <item>Asetusten uusi asettelu: jokainen osio avaa oman näkymänsä</item>
+        <item>Asetukset Android TV:ssä kahdessa ruudussa, valintojen esikatselun kanssa</item>
+        <item>Uusi välilehtipalkki televisiossa, suurempi teksti ja kuvakkeet</item>
+        <item>Osion \"ROMs\" nimi on nyt \"Pelit\"</item>
+        <item>Päivitetyt emulointiytimet; PPSSPP ei enää kaadu tallennustilojen kanssa</item>
+        <item>Emulaattori ja ytimet valmiina laitteille, joissa on 16 kt:n muistisivut</item>
+        <item>Verkkokansion lomake televisiossa ei enää täri</item>
+    </string-array>
+    <string-array name="news_1_0_1">
+        <item>Pelin poistaminen poistaa myös ytimen ja valinnat, jotka valittiin vain sille</item>
+    </string-array>
+    <string-array name="news_1_0_0">
+        <item>PlayRetron ensimmäinen versio, perustuu Lemuroidiin</item>
+        <item>Uusi kaukosäätimelle tehty Android TV -käyttöliittymä</item>
+        <item>Mukaansatempaava aloitusnäkymä televisiossa: pelin kuvakaappaus, logo ja kuvaus</item>
+        <item>Uudet rivit aloitusnäkymään: Koska pelasit, Pelaa uudelleen, Klassikoita… ja Lisää tekijältä…</item>
+        <item>Löydä-rivi, joka vaihtuu joka päivä</item>
+        <item>Pelin tietosivu puhelimessa ja televisiossa</item>
+        <item>Pelien kuvaukset Wikipediasta omalla kielelläsi</item>
+        <item>Pelien logot pelkkien nimien sijaan</item>
+        <item>Kansikuvat oikeassa muodossaan ja parempi pelien tunnistus</item>
+        <item>Pelaa verkkokansiosta (SMB/NAS) kopioimatta pelejä</item>
+        <item>Synkronoi tallennukset, suosikit ja \"Jatka pelaamista\" laitteidesi välillä</item>
+        <item>Valitse ydin jokaiselle pelille</item>
+        <item>Ytimen asetukset pelikohtaisesti tai koko konsolille</item>
+        <item>SwanStation toisena PlayStation-ytimenä</item>
+        <item>Kuvasuhde ja laajakuva Nintendo 64:lle ja PlayStationille</item>
+        <item>Automaattinen pienen viiveen tila (ALLM) viiveettömään pelaamiseen</item>
+        <item>Siirretyt tai uudelleennimetyt pelit säilyttävät tallennuksensa ja historiansa</item>
+        <item>Aakkospalkki pelien välillä hyppimiseen televisiossa</item>
+        <item>Konsolien ruudukko- tai luettelonäkymä puhelimessa</item>
+        <item>Uudistettu pelivalikko, sama puhelimessa ja televisiossa</item>
+        <item>Näytön suunnan asetus peleille puhelimessa</item>
+        <item>Sujuva pelaaminen 90 ja 120 Hz:n näytöillä</item>
+        <item>Kirjaston latauksen edistyminen</item>
+        <item>Parannettu \"Jatka pelaamista\" -kanava Android TV:n aloitusnäytössä</item>
+        <item>Navigointiäänet televisiossa</item>
+    </string-array>
+</resources>

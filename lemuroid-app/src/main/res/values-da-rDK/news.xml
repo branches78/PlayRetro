@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="news_1_2_0">
+        <item>Nyt design af Indstillinger: logo og version øverst, og hver sektion med ikon og beskrivelse</item>
+        <item>Nyheder og Om er nu en del af Indstillinger</item>
+        <item>På telefonen vises indstillingerne i hver sektion som kort</item>
+        <item>Nyheder viser et kort for hver version, der kan foldes ud og sammen; den nyeste er foldet ud</item>
+        <item>På tv\'et står tilbage-pilen på indstillingsskærmene stille, mens de glider ind</item>
+        <item>På tv\'ets startskærm starter du forfra fra første række, når du går ned efter at have trykket Tilbage</item>
+    </string-array>
+    <string-array name="news_1_1_3">
+        <item>Tydeligere besked, når Google Play ikke kan installere emuleringskernerne</item>
+        <item>Spildetaljer på tv\'et toner blødt ind og ud</item>
+        <item>Mere overskuelig spilmenu (L3 + R3): den åbner med det samme, og dens skærme overlapper ikke længere</item>
+    </string-array>
+    <string-array name="news_1_1_2">
+        <item>Ny mulighed \"Send rapport\" i Indstillinger til at løse problemer, f.eks. et spil, der ikke starter</item>
+        <item>\"Fortsæt med at spille\" går tilbage til starten efter at have spillet et spil</item>
+    </string-array>
+    <string-array name="news_1_1_1">
+        <item>Covers fra GitHub, når libretro-serveren ikke svarer</item>
+        <item>Covers til spil på flere diske samlet med en .m3u-fil</item>
+        <item>Beskrivelser af flere spil, f.eks. Pokémon-titlerne</item>
+        <item>Beskrivelser fejler ikke længere, når du bladrer hurtigt</item>
+        <item>Hurtigere genscanning af biblioteket, især i netværksmapper</item>
+        <item>Skærme skifter med det samme, uden overtoning</item>
+    </string-array>
+    <string-array name="news_1_1_0">
+        <item>Nyt layout i Indstillinger: hver sektion åbner sin egen skærm</item>
+        <item>Indstillinger på Android TV i to ruder med en forhåndsvisning af mulighederne</item>
+        <item>Ny fanelinje på tv\'et med større tekst og ikoner</item>
+        <item>Sektionen \"ROMs\" hedder nu \"Spil\"</item>
+        <item>Opdaterede emuleringskerner; PPSSPP går ikke længere ned med gemte tilstande</item>
+        <item>Emulator og kerner klar til enheder med hukommelsessider på 16 KB</item>
+        <item>Formularen til netværksmappen på tv\'et ryster ikke længere</item>
+    </string-array>
+    <string-array name="news_1_0_1">
+        <item>Når du fjerner et spil, fjernes også den kerne og de indstillinger, der kun var valgt til det</item>
+    </string-array>
+    <string-array name="news_1_0_0">
+        <item>Første version af PlayRetro, baseret på Lemuroid</item>
+        <item>Ny Android TV-brugerflade lavet til fjernbetjeningen</item>
+        <item>Medrivende tv-startskærm med skærmbillede, logo og beskrivelse af spillet</item>
+        <item>Nye rækker på startskærmen: Fordi du spillede, Spil igen, Klassikere fra… og Mere fra…</item>
+        <item>Rækken Opdag, der skifter hver dag</item>
+        <item>Spildetaljer på telefon og tv</item>
+        <item>Spilbeskrivelser fra Wikipedia på dit sprog</item>
+        <item>Spillogoer i stedet for almindelige titler</item>
+        <item>Covers i deres rigtige form og bedre genkendelse af spil</item>
+        <item>Spil fra en netværksmappe (SMB/NAS) uden at kopiere spillene</item>
+        <item>Synkroniser gemte spil, favoritter og \"Fortsæt med at spille\" mellem dine enheder</item>
+        <item>Vælg kernen til hvert spil</item>
+        <item>Kerneindstillinger for hvert spil eller for en hel konsol</item>
+        <item>SwanStation som anden PlayStation-kerne</item>
+        <item>Billedformat og widescreen til Nintendo 64 og PlayStation</item>
+        <item>Automatisk tilstand med lav latens (ALLM) til spil uden forsinkelse</item>
+        <item>Flyttede eller omdøbte spil beholder deres gemte spil og historik</item>
+        <item>Alfabetlinje til at springe mellem spil på tv\'et</item>
+        <item>Gitter- eller listevisning af konsoller på telefonen</item>
+        <item>Nyt design af spilmenuen, ens på telefon og tv</item>
+        <item>Indstilling af skærmretning for spil på telefonen</item>
+        <item>Flydende spil på skærme med 90 og 120 Hz</item>
+        <item>Indlæsningsforløb for biblioteket</item>
+        <item>Forbedret kanal \"Fortsæt med at spille\" på Android TV-startskærmen</item>
+        <item>Navigationslyde på tv\'et</item>
+    </string-array>
+</resources>

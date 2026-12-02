@@ -217,4 +217,14 @@
     <string name="send_report_no_app">אין אפליקציה לשיתוף הדוח</string>
     <string name="send_report_limit">אפשר לשלוח עד 2 דוחות כל 48 שעות. אפשר יהיה לשלוח דוח נוסף ב-%1$s</string>
     <string name="game_loader_error_app_not_from_play">לא ניתן היה להתקין את ליבת האמולציה כי PlayRetro לא הותקנה מ-Google Play במכשיר הזה. הסירו את PlayRetro והתקינו אותה שוב מחנות Google Play.</string>
+    <string name="settings_category_news">מה חדש</string>
+    <string name="settings_description_category_roms">תיקיית משחקים, שמירה אוטומטית וסנכרון</string>
+    <string name="settings_description_category_display">מצב HD, יישור התמונה וכיוון</string>
+    <string name="settings_description_category_sound">שמע עם השהיה נמוכה למשחקים</string>
+    <string name="settings_description_category_input">בקרים, רטט ופקדי מגע</string>
+    <string name="settings_description_category_misc">BIOS, ליבות, איפוס ושליחת דוח</string>
+    <string name="settings_description_category_news">גלו מה כל גרסה מביאה</string>
+    <string name="settings_description_category_about">מה זה PlayRetro, עזרה ורישיון</string>
+    <string name="news_card_expanded">מורחב</string>
+    <string name="news_card_collapsed">מכווץ</string>
 </resources>

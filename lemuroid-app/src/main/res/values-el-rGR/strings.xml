@@ -265,4 +265,14 @@
     <string name="send_report_no_app">Δεν υπάρχει εφαρμογή για κοινοποίηση της αναφοράς</string>
     <string name="send_report_limit">Μπορείτε να στείλετε έως 2 αναφορές κάθε 48 ώρες. Μπορείτε να στείλετε άλλη στις %1$s</string>
     <string name="game_loader_error_app_not_from_play">Δεν ήταν δυνατή η εγκατάσταση του πυρήνα εξομοίωσης επειδή το PlayRetro δεν εγκαταστάθηκε από το Google Play σε αυτή τη συσκευή. Απεγκαταστήστε το PlayRetro και εγκαταστήστε το ξανά από το Google Play Store.</string>
+    <string name="settings_category_news">Τι νέο υπάρχει</string>
+    <string name="settings_description_category_roms">Φάκελος παιχνιδιών, αυτόματη αποθήκευση και συγχρονισμός</string>
+    <string name="settings_description_category_display">Λειτουργία HD, στοίχιση εικόνας και προσανατολισμός</string>
+    <string name="settings_description_category_sound">Ήχος χαμηλής καθυστέρησης για τα παιχνίδια</string>
+    <string name="settings_description_category_input">Χειριστήρια, δόνηση και χειριστήρια αφής</string>
+    <string name="settings_description_category_misc">BIOS, πυρήνες, επαναφορά και αποστολή αναφοράς</string>
+    <string name="settings_description_category_news">Δείτε τι φέρνει κάθε έκδοση</string>
+    <string name="settings_description_category_about">Τι είναι το PlayRetro, βοήθεια και άδεια χρήσης</string>
+    <string name="news_card_expanded">Αναπτυγμένη</string>
+    <string name="news_card_collapsed">Συμπτυγμένη</string>
 </resources>

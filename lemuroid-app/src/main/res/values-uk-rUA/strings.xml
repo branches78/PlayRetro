@@ -265,4 +265,14 @@
     <string name="send_report_no_app">Немає застосунку, щоб поділитися звітом</string>
     <string name="send_report_limit">Можна надіслати не більше 2 звітів за 48 годин. Наступний можна буде надіслати %1$s</string>
     <string name="game_loader_error_app_not_from_play">Не вдалося встановити ядро емуляції, бо PlayRetro на цьому пристрої встановлено не з Google Play. Видаліть PlayRetro й установіть його знову з Google Play Маркету.</string>
+    <string name="settings_category_news">Що нового</string>
+    <string name="settings_description_category_roms">Тека ігор, автозбереження та синхронізація</string>
+    <string name="settings_description_category_display">HD-режим, вирівнювання зображення та орієнтація</string>
+    <string name="settings_description_category_sound">Звук із низькою затримкою для ігор</string>
+    <string name="settings_description_category_input">Контролери, вібрація та сенсорне керування</string>
+    <string name="settings_description_category_misc">BIOS, ядра, скидання та надсилання звіту</string>
+    <string name="settings_description_category_news">Дізнайтеся, що нового в кожній версії</string>
+    <string name="settings_description_category_about">Що таке PlayRetro, довідка та ліцензія</string>
+    <string name="news_card_expanded">Розгорнуто</string>
+    <string name="news_card_collapsed">Згорнуто</string>
 </resources>

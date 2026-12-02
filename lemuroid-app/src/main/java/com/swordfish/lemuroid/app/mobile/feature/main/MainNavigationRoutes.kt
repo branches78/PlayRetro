@@ -8,11 +8,9 @@ import androidx.compose.animation.AnimatedContentScope
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Home
-import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.VideogameAsset
 import androidx.compose.material.icons.outlined.Home
-import androidx.compose.material.icons.outlined.Info
 import androidx.compose.material.icons.outlined.Settings
 import androidx.compose.material.icons.outlined.VideogameAsset
 import androidx.compose.runtime.Composable
@@ -162,6 +160,16 @@ enum class MainRoute(
         titleId = R.string.settings_category_misc,
         parent = SETTINGS,
     ),
+    SETTINGS_NEWS(
+        route = "settings/news",
+        titleId = R.string.settings_category_news,
+        parent = SETTINGS,
+    ),
+    SETTINGS_ABOUT(
+        route = "settings/about",
+        titleId = R.string.title_about,
+        parent = SETTINGS,
+    ),
     // The values of an option, instead of a dialog (see SettingsChoiceHost): the top bar shows the option.
     SETTINGS_CHOICE(
         route = "settings/choice",
@@ -212,10 +220,6 @@ enum class MainRoute(
         titleId = R.string.smb_title,
         parent = SETTINGS,
     ),
-    ABOUT(
-        route = "about",
-        titleId = R.string.title_about,
-    ),
     // Not a tab: opened when a game is chosen (see navigateToGameDetails). The top bar shows the name of the system
     // of the game, and the bottom navigation the tab it was opened from.
     GAME_DETAILS(
@@ -262,5 +266,4 @@ enum class MainNavigationRoutes(
     HOME(MainRoute.HOME, R.string.title_home, Icons.Filled.Home, Icons.Outlined.Home),
     SYSTEMS(MainRoute.SYSTEMS, R.string.title_consoles, Icons.Filled.VideogameAsset, Icons.Outlined.VideogameAsset),
     SETTINGS(MainRoute.SETTINGS, R.string.title_settings, Icons.Filled.Settings, Icons.Outlined.Settings),
-    ABOUT(MainRoute.ABOUT, R.string.title_about, Icons.Filled.Info, Icons.Outlined.Info),
 }

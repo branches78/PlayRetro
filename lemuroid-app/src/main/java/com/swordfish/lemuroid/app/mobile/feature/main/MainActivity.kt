@@ -15,7 +15,6 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Scaffold
@@ -34,7 +33,6 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import com.fredporciuncula.flow.preferences.FlowSharedPreferences
-import com.swordfish.lemuroid.R
 import com.swordfish.lemuroid.app.mobile.feature.details.GameDetailsScreen
 import com.swordfish.lemuroid.app.mobile.feature.favorites.FavoritesScreen
 import com.swordfish.lemuroid.app.mobile.feature.favorites.FavoritesViewModel
@@ -65,7 +63,6 @@ import com.swordfish.lemuroid.app.mobile.feature.systems.MetaSystemsScreen
 import com.swordfish.lemuroid.app.mobile.feature.systems.MetaSystemsViewModel
 import com.swordfish.lemuroid.app.mobile.shared.compose.ui.AppTheme
 import com.swordfish.lemuroid.app.shared.GameInteractor
-import com.swordfish.lemuroid.app.shared.about.AboutContent
 import com.swordfish.lemuroid.app.shared.details.GameDescriptionProvider
 import com.swordfish.lemuroid.app.shared.details.GameDetailsViewModel
 import com.swordfish.lemuroid.app.shared.game.BaseGameActivity
@@ -77,6 +74,7 @@ import com.swordfish.lemuroid.app.shared.savesync.SaveSyncBanner
 import com.swordfish.lemuroid.app.shared.savesync.SaveSyncChanges
 import com.swordfish.lemuroid.app.shared.savesync.SaveSyncWork
 import com.swordfish.lemuroid.app.shared.settings.SettingsInteractor
+import com.swordfish.lemuroid.app.utils.android.settings.LocalSettingsItemCards
 import com.swordfish.lemuroid.common.coroutines.safeLaunch
 import com.swordfish.lemuroid.ext.feature.review.ReviewManager
 import com.swordfish.lemuroid.lib.android.RetrogradeComponentActivity
@@ -376,27 +374,31 @@ class MainActivity : RetrogradeComponentActivity(), BusyActivity {
                             }
                         }
                         composable(MainRoute.SETTINGS_BIOS) {
-                            BiosScreen(
-                                modifier = Modifier.padding(padding),
-                                viewModel =
-                                    viewModel(
-                                        factory = BiosSettingsViewModel.Factory(biosManager),
-                                    ),
-                            )
+                            CompositionLocalProvider(LocalSettingsItemCards provides true) {
+                                BiosScreen(
+                                    modifier = Modifier.padding(padding).padding(horizontal = 16.dp),
+                                    viewModel =
+                                        viewModel(
+                                            factory = BiosSettingsViewModel.Factory(biosManager),
+                                        ),
+                                )
+                            }
                         }
                         composable(MainRoute.SETTINGS_CORES_SELECTION) {
-                            CoresSelectionScreen(
-                                modifier = Modifier.padding(padding),
-                                viewModel =
-                                    viewModel(
-                                        factory =
-                                            CoresSelectionViewModel.Factory(
-                                                applicationContext,
-                                                coresSelection,
-                                            ),
-                                    ),
-                                navController = navController,
-                            )
+                            CompositionLocalProvider(LocalSettingsItemCards provides true) {
+                                CoresSelectionScreen(
+                                    modifier = Modifier.padding(padding).padding(horizontal = 16.dp),
+                                    viewModel =
+                                        viewModel(
+                                            factory =
+                                                CoresSelectionViewModel.Factory(
+                                                    applicationContext,
+                                                    coresSelection,
+                                                ),
+                                        ),
+                                    navController = navController,
+                                )
+                            }
                         }
                         composable(MainRoute.SETTINGS_CORE_OPTIONS) { entry ->
                             // Opened from "Configure core" of a game: its options can also be saved only for it.
@@ -405,42 +407,36 @@ class MainActivity : RetrogradeComponentActivity(), BusyActivity {
                                 value = if (gameId >= 0) retrogradeDb.gameDao().selectById(gameId) else null
                             }
                             if (gameId >= 0 && game == null) return@composable
-                            CoreOptionsSettingsScreen(
-                                modifier = Modifier.padding(padding),
-                                viewModel =
-                                    viewModel(
-                                        factory =
-                                            CoresSelectionViewModel.Factory(
-                                                applicationContext,
-                                                coresSelection,
-                                            ),
-                                    ),
-                                systemId = entry.arguments?.getString("systemId")!!,
-                                game = game,
-                            )
+                            CompositionLocalProvider(LocalSettingsItemCards provides true) {
+                                CoreOptionsSettingsScreen(
+                                    modifier = Modifier.padding(padding).padding(horizontal = 16.dp),
+                                    viewModel =
+                                        viewModel(
+                                            factory =
+                                                CoresSelectionViewModel.Factory(
+                                                    applicationContext,
+                                                    coresSelection,
+                                                ),
+                                        ),
+                                    systemId = entry.arguments?.getString("systemId")!!,
+                                    game = game,
+                                )
+                            }
                         }
                         composable(MainRoute.SETTINGS_INPUT_DEVICES) {
-                            InputDevicesSettingsScreen(
-                                modifier = Modifier.padding(padding),
-                                viewModel =
-                                    viewModel(
-                                        factory =
-                                            InputDevicesSettingsViewModel.Factory(
-                                                applicationContext,
-                                                inputDeviceManager,
-                                            ),
-                                    ),
-                            )
-                        }
-                        composable(MainRoute.ABOUT) {
-                            // Same information as the TV "About" tab.
-                            AboutContent(
-                                modifier =
-                                    Modifier
-                                        .padding(padding)
-                                        .fillMaxWidth()
-                                        .padding(horizontal = 16.dp, vertical = 8.dp),
-                            )
+                            CompositionLocalProvider(LocalSettingsItemCards provides true) {
+                                InputDevicesSettingsScreen(
+                                    modifier = Modifier.padding(padding).padding(horizontal = 16.dp),
+                                    viewModel =
+                                        viewModel(
+                                            factory =
+                                                InputDevicesSettingsViewModel.Factory(
+                                                    applicationContext,
+                                                    inputDeviceManager,
+                                                ),
+                                        ),
+                                )
+                            }
                         }
                         composable(MainRoute.SETTINGS_SMB) {
                             SmbSettingsScreen(
@@ -457,18 +453,20 @@ class MainActivity : RetrogradeComponentActivity(), BusyActivity {
                             )
                         }
                         composable(MainRoute.SETTINGS_SAVE_SYNC) {
-                            SaveSyncSettingsScreen(
-                                modifier = Modifier.padding(padding),
-                                viewModel =
-                                    viewModel(
-                                        factory =
-                                            SaveSyncSettingsViewModel.Factory(
-                                                application,
-                                                saveSyncManager,
-                                            ),
-                                    ),
-                                onConfigureNetworkFolder = { navController.navigateToRoute(MainRoute.SETTINGS_SMB_SYNC) },
-                            )
+                            CompositionLocalProvider(LocalSettingsItemCards provides true) {
+                                SaveSyncSettingsScreen(
+                                    modifier = Modifier.padding(padding).padding(horizontal = 16.dp),
+                                    viewModel =
+                                        viewModel(
+                                            factory =
+                                                SaveSyncSettingsViewModel.Factory(
+                                                    application,
+                                                    saveSyncManager,
+                                                ),
+                                        ),
+                                    onConfigureNetworkFolder = { navController.navigateToRoute(MainRoute.SETTINGS_SMB_SYNC) },
+                                )
+                            }
                         }
                     }
                 }

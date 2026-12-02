@@ -28,7 +28,6 @@ import com.swordfish.lemuroid.R
 import com.swordfish.lemuroid.app.shared.library.PendingOperationsMonitor
 import com.swordfish.lemuroid.app.shared.savesync.SaveSyncChanges
 import com.swordfish.lemuroid.app.shared.savesync.SaveSyncWork
-import com.swordfish.lemuroid.app.tv.about.TVAboutFragment
 import com.swordfish.lemuroid.app.tv.favorites.TVFavoritesFragment
 import com.swordfish.lemuroid.app.tv.games.TVGamesFragment
 import com.swordfish.lemuroid.app.tv.home.TVBackdropView
@@ -58,7 +57,8 @@ class TVMainTabsFragment : Fragment(R.layout.fragment_tv_main_tabs) {
         super.onViewCreated(view, savedInstanceState)
 
         if (savedInstanceState != null) {
-            selectedTab = savedInstanceState.getInt(KEY_SELECTED_TAB, TAB_HOME)
+            // Saved by an older version, the "About" tab (now in the settings) can't be restored.
+            selectedTab = savedInstanceState.getInt(KEY_SELECTED_TAB, TAB_HOME).takeIf { it <= TAB_SETTINGS } ?: TAB_HOME
         }
 
         tabs =
@@ -66,7 +66,6 @@ class TVMainTabsFragment : Fragment(R.layout.fragment_tv_main_tabs) {
                 view.findViewById(R.id.tv_tab_home),
                 view.findViewById(R.id.tv_tab_systems),
                 view.findViewById(R.id.tv_tab_settings),
-                view.findViewById(R.id.tv_tab_about),
             )
 
         tabs.forEachIndexed { index, tab ->
@@ -109,7 +108,11 @@ class TVMainTabsFragment : Fragment(R.layout.fragment_tv_main_tabs) {
         requireActivity().onBackPressedDispatcher.addCallback(viewLifecycleOwner) {
             when {
                 isShowingInnerScreen() -> closeInnerScreen()
-                getContentView()?.hasFocus() == true -> tabs[selectedTab].requestFocus()
+                getContentView()?.hasFocus() == true -> {
+                    tabs[selectedTab].requestFocus()
+                    // The rows stay where they are; going down again starts from the first row of Home.
+                    homeStartsFromTop = selectedTab == TAB_HOME
+                }
                 selectedTab != TAB_HOME -> tabs[TAB_HOME].requestFocus()
                 else -> {
                     isEnabled = false
@@ -302,7 +305,6 @@ class TVMainTabsFragment : Fragment(R.layout.fragment_tv_main_tabs) {
                 TAB_SYSTEMS -> TVSystemsFragment()
                 // The settings have their own container (see showSettings): the content of the other tab just leaves.
                 TAB_SETTINGS -> Fragment()
-                TAB_ABOUT -> TVAboutFragment()
                 else -> TVHomeFragment()
             }
         val transaction = childFragmentManager.beginTransaction()
@@ -325,7 +327,31 @@ class TVMainTabsFragment : Fragment(R.layout.fragment_tv_main_tabs) {
     private var settingsPreloadJob: Job? = null
 
     // Each move of the focus restarts the wait (see scheduleSettingsPreload).
-    private val settingsPreloadFocusListener = ViewTreeObserver.OnGlobalFocusChangeListener { _, _ -> scheduleSettingsPreload() }
+    private val settingsPreloadFocusListener =
+        ViewTreeObserver.OnGlobalFocusChangeListener { oldFocus, newFocus ->
+            scheduleSettingsPreload()
+            onFocusChangedForHome(oldFocus, newFocus)
+        }
+
+    /** Set by Back from the Home rows: the next time the focus goes down to them, they go back to the first row. */
+    private var homeStartsFromTop = false
+
+    private fun onFocusChangedForHome(
+        oldFocus: View?,
+        newFocus: View?,
+    ) {
+        if (!homeStartsFromTop || newFocus == null) return
+        val content = getContentView() ?: return
+        // Moving along the tabs bar (or to another tab) keeps waiting; any other place forgets it.
+        if (!isDescendant(content, newFocus)) {
+            if (selectedTab != TAB_HOME) homeStartsFromTop = false
+            return
+        }
+        homeStartsFromTop = false
+        if (oldFocus != null && oldFocus in tabs) {
+            (childFragmentManager.findFragmentById(R.id.tv_tab_content) as? TVHomeFragment)?.scrollToStart()
+        }
+    }
 
     /**
      * Building the settings freezes the screen for a moment: it is done once the focus has stayed still for a
@@ -594,6 +620,5 @@ class TVMainTabsFragment : Fragment(R.layout.fragment_tv_main_tabs) {
         private const val TAB_HOME = 0
         private const val TAB_SYSTEMS = 1
         private const val TAB_SETTINGS = 2
-        private const val TAB_ABOUT = 3
     }
 }

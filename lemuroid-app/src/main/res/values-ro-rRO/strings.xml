@@ -253,4 +253,14 @@
     <string name="send_report_no_app">Nicio aplicație pentru partajarea raportului</string>
     <string name="send_report_limit">Poți trimite cel mult 2 rapoarte la fiecare 48 de ore. Poți trimite altul pe %1$s</string>
     <string name="game_loader_error_app_not_from_play">Nucleul de emulare nu a putut fi instalat deoarece PlayRetro nu a fost instalat din Google Play pe acest dispozitiv. Dezinstalează PlayRetro și instalează-l din nou din Magazinul Google Play.</string>
+    <string name="settings_category_news">Noutăți</string>
+    <string name="settings_description_category_roms">Dosarul jocurilor, salvare automată și sincronizare</string>
+    <string name="settings_description_category_display">Mod HD, alinierea imaginii și orientare</string>
+    <string name="settings_description_category_sound">Audio cu latență redusă pentru jocuri</string>
+    <string name="settings_description_category_input">Controlere, vibrații și comenzi tactile</string>
+    <string name="settings_description_category_misc">BIOS, nuclee, resetare și trimitere raport</string>
+    <string name="settings_description_category_news">Descoperă ce aduce fiecare versiune</string>
+    <string name="settings_description_category_about">Ce este PlayRetro, ajutor și licență</string>
+    <string name="news_card_expanded">Extinsă</string>
+    <string name="news_card_collapsed">Restrânsă</string>
 </resources>

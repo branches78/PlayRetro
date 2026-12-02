@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="news_1_2_0">
+        <item>Neues Design der Einstellungen: Logo und Version oben, jeder Bereich mit Symbol und Beschreibung</item>
+        <item>Neuigkeiten und Über sind jetzt Teil der Einstellungen</item>
+        <item>Auf dem Handy werden die Optionen jedes Bereichs als Karten angezeigt</item>
+        <item>Neuigkeiten zeigt für jede Version eine Karte, die sich auf- und zuklappen lässt; die neueste ist aufgeklappt</item>
+        <item>Auf dem Fernseher bleibt der Zurück-Pfeil der Einstellungsseiten stehen, während sie hereingleiten</item>
+        <item>Auf dem Startbildschirm des Fernsehers beginnt man nach Zurück beim Herunterscrollen wieder in der ersten Zeile</item>
+    </string-array>
+    <string-array name="news_1_1_3">
+        <item>Klarere Meldung, wenn Google Play die Emulations-Cores nicht installieren kann</item>
+        <item>Die Spieldetails auf dem Fernseher werden sanft ein- und ausgeblendet</item>
+        <item>Aufgeräumteres Spielmenü (L3 + R3): Es öffnet sich sofort und seine Seiten überlappen nicht mehr</item>
+    </string-array>
+    <string-array name="news_1_1_2">
+        <item>Neue Option „Bericht senden“ in den Einstellungen, um Probleme zu beheben, etwa ein Spiel, das nicht startet</item>
+        <item>„Weiterspielen“ springt nach dem Spielen wieder an den Anfang</item>
+    </string-array>
+    <string-array name="news_1_1_1">
+        <item>Cover von GitHub, wenn der libretro-Server nicht antwortet</item>
+        <item>Cover für Spiele mit mehreren Discs, die mit einer .m3u-Datei gruppiert sind</item>
+        <item>Beschreibungen für mehr Spiele, etwa die Pokémon-Titel</item>
+        <item>Beschreibungen schlagen beim schnellen Blättern nicht mehr fehl</item>
+        <item>Schnelleres erneutes Scannen der Bibliothek, besonders in Netzwerkordnern</item>
+        <item>Bildschirme wechseln sofort, ohne Überblendung</item>
+    </string-array>
+    <string-array name="news_1_1_0">
+        <item>Neues Layout der Einstellungen: Jeder Bereich öffnet eine eigene Seite</item>
+        <item>Einstellungen auf Android TV in zwei Bereichen, mit einer Vorschau der Optionen</item>
+        <item>Neue Tab-Leiste auf dem Fernseher mit größerem Text und Symbolen</item>
+        <item>Der Bereich „ROMs“ heißt jetzt „Spiele“</item>
+        <item>Aktualisierte Emulations-Cores; PPSSPP stürzt bei Speicherständen nicht mehr ab</item>
+        <item>Emulator und Cores bereit für Geräte mit 16-KB-Speicherseiten</item>
+        <item>Das Formular für den Netzwerkordner auf dem Fernseher wackelt nicht mehr</item>
+    </string-array>
+    <string-array name="news_1_0_1">
+        <item>Beim Entfernen eines Spiels werden auch der Core und die nur dafür gewählten Optionen entfernt</item>
+    </string-array>
+    <string-array name="news_1_0_0">
+        <item>Erste Version von PlayRetro, basierend auf Lemuroid</item>
+        <item>Neue Android-TV-Oberfläche für die Fernbedienung</item>
+        <item>Immersiver Startbildschirm auf dem Fernseher mit Screenshot, Logo und Beschreibung des Spiels</item>
+        <item>Neue Zeilen auf dem Startbildschirm: Weil du gespielt hast, Nochmal spielen, Klassiker von… und Mehr von…</item>
+        <item>Zeile Entdecken, die sich jeden Tag ändert</item>
+        <item>Spieldetailseite auf Handy und Fernseher</item>
+        <item>Spielbeschreibungen aus Wikipedia in deiner Sprache</item>
+        <item>Spiellogos statt reiner Titel</item>
+        <item>Cover in ihrer echten Form und bessere Spielerkennung</item>
+        <item>Spiele aus einem Netzwerkordner (SMB/NAS), ohne sie zu kopieren</item>
+        <item>Synchronisiere Spielstände, Favoriten und „Weiterspielen“ zwischen deinen Geräten</item>
+        <item>Wähle den Core für jedes Spiel</item>
+        <item>Core-Optionen für jedes Spiel oder eine ganze Konsole</item>
+        <item>SwanStation als zweiter PlayStation-Core</item>
+        <item>Seitenverhältnis und Breitbild für Nintendo 64 und PlayStation</item>
+        <item>Automatischer Modus für niedrige Latenz (ALLM) für verzögerungsfreies Spielen</item>
+        <item>Verschobene oder umbenannte Spiele behalten Spielstände und Verlauf</item>
+        <item>Alphabetleiste zum Springen zwischen Spielen auf dem Fernseher</item>
+        <item>Raster- oder Listenansicht der Konsolen auf dem Handy</item>
+        <item>Neu gestaltetes Spielmenü, gleich auf Handy und Fernseher</item>
+        <item>Einstellung der Bildschirmausrichtung für Spiele auf dem Handy</item>
+        <item>Flüssiges Spielen auf 90- und 120-Hz-Bildschirmen</item>
+        <item>Ladefortschritt der Bibliothek</item>
+        <item>Verbesserter Kanal „Weiterspielen“ auf dem Startbildschirm von Android TV</item>
+        <item>Navigationstöne auf dem Fernseher</item>
+    </string-array>
+</resources>

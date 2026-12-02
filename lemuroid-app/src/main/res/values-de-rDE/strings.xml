@@ -265,4 +265,14 @@
     <string name="send_report_no_app">Keine App zum Teilen des Berichts vorhanden</string>
     <string name="send_report_limit">Du kannst alle 48 Stunden bis zu 2 Berichte senden. Den nächsten kannst du am %1$s senden</string>
     <string name="game_loader_error_app_not_from_play">Der Emulationskern konnte nicht installiert werden, weil PlayRetro auf diesem Gerät nicht über Google Play installiert wurde. Deinstalliere PlayRetro und installiere es erneut aus dem Google Play Store.</string>
+    <string name="settings_category_news">Neuigkeiten</string>
+    <string name="settings_description_category_roms">Spieleordner, automatisches Speichern und Synchronisierung</string>
+    <string name="settings_description_category_display">HD-Modus, Bildausrichtung und Ausrichtung</string>
+    <string name="settings_description_category_sound">Audio mit niedriger Latenz für Spiele</string>
+    <string name="settings_description_category_input">Controller, Vibration und Touch-Steuerung</string>
+    <string name="settings_description_category_misc">BIOS, Cores, Zurücksetzen und Bericht senden</string>
+    <string name="settings_description_category_news">Entdecke, was jede Version bringt</string>
+    <string name="settings_description_category_about">Was PlayRetro ist, Hilfe und Lizenz</string>
+    <string name="news_card_expanded">Ausgeklappt</string>
+    <string name="news_card_collapsed">Eingeklappt</string>
 </resources>

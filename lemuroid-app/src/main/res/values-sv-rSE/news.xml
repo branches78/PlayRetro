@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="news_1_2_0">
+        <item>Ny design av Inställningar: logotyp och version överst, och varje avsnitt med ikon och beskrivning</item>
+        <item>Nyheter och Om är nu en del av Inställningar</item>
+        <item>På telefonen visas alternativen i varje avsnitt som kort</item>
+        <item>Nyheter visar ett kort för varje version som kan fällas ut och ihop; den senaste är utfälld</item>
+        <item>På tv:n står tillbakapilen på inställningsskärmarna still medan de glider in</item>
+        <item>På tv:ns startsida börjar du om från första raden när du går ned efter att ha tryckt Tillbaka</item>
+    </string-array>
+    <string-array name="news_1_1_3">
+        <item>Tydligare meddelande när Google Play inte kan installera emuleringskärnorna</item>
+        <item>Speldetaljerna på tv:n tonas mjukt in och ut</item>
+        <item>Renare spelmeny (L3 + R3): den öppnas direkt och dess skärmar överlappar inte längre</item>
+    </string-array>
+    <string-array name="news_1_1_2">
+        <item>Nytt alternativ \"Skicka rapport\" i Inställningar för att lösa problem, som ett spel som inte startar</item>
+        <item>\"Fortsätt spela\" går tillbaka till början efter att du spelat ett spel</item>
+    </string-array>
+    <string-array name="news_1_1_1">
+        <item>Omslag från GitHub när libretro-servern inte svarar</item>
+        <item>Omslag för spel med flera skivor grupperade med en .m3u-fil</item>
+        <item>Beskrivningar för fler spel, som Pokémon-titlarna</item>
+        <item>Beskrivningar misslyckas inte längre när du bläddrar snabbt</item>
+        <item>Snabbare omskanningar av biblioteket, särskilt i nätverksmappar</item>
+        <item>Skärmar byts direkt, utan övertoning</item>
+    </string-array>
+    <string-array name="news_1_1_0">
+        <item>Ny layout i Inställningar: varje avsnitt öppnar en egen skärm</item>
+        <item>Inställningar på Android TV i två paneler, med en förhandsvisning av alternativen</item>
+        <item>Nytt flikfält på tv:n med större text och ikoner</item>
+        <item>Avsnittet \"ROMs\" heter nu \"Spel\"</item>
+        <item>Uppdaterade emuleringskärnor; PPSSPP kraschar inte längre med sparade lägen</item>
+        <item>Emulator och kärnor redo för enheter med minnessidor på 16 KB</item>
+        <item>Formuläret för nätverksmappen på tv:n skakar inte längre</item>
+    </string-array>
+    <string-array name="news_1_0_1">
+        <item>När ett spel tas bort tas även kärnan och alternativen som bara valts för det bort</item>
+    </string-array>
+    <string-array name="news_1_0_0">
+        <item>Första versionen av PlayRetro, baserad på Lemuroid</item>
+        <item>Nytt Android TV-gränssnitt gjort för fjärrkontrollen</item>
+        <item>Uppslukande startsida på tv:n med skärmbild, logotyp och beskrivning av spelet</item>
+        <item>Nya rader på startsidan: Eftersom du spelade, Spela igen, Klassiker från… och Mer från…</item>
+        <item>Raden Upptäck som ändras varje dag</item>
+        <item>Speldetaljer på telefon och tv</item>
+        <item>Spelbeskrivningar från Wikipedia på ditt språk</item>
+        <item>Spellogotyper i stället för vanliga titlar</item>
+        <item>Omslag i sin riktiga form och bättre igenkänning av spel</item>
+        <item>Spela från en nätverksmapp (SMB/NAS) utan att kopiera spelen</item>
+        <item>Synka sparfiler, favoriter och \"Fortsätt spela\" mellan dina enheter</item>
+        <item>Välj kärna för varje spel</item>
+        <item>Kärnalternativ för varje spel eller för en hel konsol</item>
+        <item>SwanStation som en andra PlayStation-kärna</item>
+        <item>Bildförhållande och bredbild för Nintendo 64 och PlayStation</item>
+        <item>Automatiskt läge för låg latens (ALLM) för spel utan fördröjning</item>
+        <item>Flyttade eller omdöpta spel behåller sina sparfiler och sin historik</item>
+        <item>Alfabetsfält för att hoppa mellan spel på tv:n</item>
+        <item>Rutnäts- eller listvy för konsoler på telefonen</item>
+        <item>Omgjord spelmeny, likadan på telefon och tv</item>
+        <item>Inställning för skärmorientering i spel på telefonen</item>
+        <item>Mjukt spelande på skärmar med 90 och 120 Hz</item>
+        <item>Laddningsförlopp för biblioteket</item>
+        <item>Förbättrad kanal \"Fortsätt spela\" på startskärmen i Android TV</item>
+        <item>Navigeringsljud på tv:n</item>
+    </string-array>
+</resources>

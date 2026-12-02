@@ -264,4 +264,14 @@
     <string name="send_report_no_app">Žádná aplikace nemůže hlášení sdílet</string>
     <string name="send_report_limit">Každých 48 hodin můžete odeslat nejvýše 2 hlášení. Další můžete odeslat %1$s</string>
     <string name="game_loader_error_app_not_from_play">Emulační jádro se nepodařilo nainstalovat, protože PlayRetro nebylo v tomto zařízení nainstalováno z Google Play. Odinstalujte PlayRetro a nainstalujte ho znovu z Obchodu Google Play.</string>
+    <string name="settings_category_news">Novinky</string>
+    <string name="settings_description_category_roms">Složka her, automatické ukládání a synchronizace</string>
+    <string name="settings_description_category_display">Režim HD, zarovnání obrazu a orientace</string>
+    <string name="settings_description_category_sound">Zvuk s nízkou latencí pro hry</string>
+    <string name="settings_description_category_input">Ovladače, vibrace a dotykové ovládání</string>
+    <string name="settings_description_category_misc">BIOS, jádra, obnovení a odeslání hlášení</string>
+    <string name="settings_description_category_news">Zjistěte, co přináší každá verze</string>
+    <string name="settings_description_category_about">Co je PlayRetro, nápověda a licence</string>
+    <string name="news_card_expanded">Rozbaleno</string>
+    <string name="news_card_collapsed">Sbaleno</string>
 </resources>

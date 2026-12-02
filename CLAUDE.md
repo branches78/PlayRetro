@@ -51,13 +51,13 @@ No se sincroniza con Lemuroid: el código es propio y va por su cuenta.
   **Logo:** el nombre en letras de píxeles (original en `..\Pictures\PlayRetro.jpg`), recortado en blanco sobre
   transparente en `res/drawable-nodpi/playretro_logo.png` y teñido con el verde fluorescente del icono
   (`playretro_brand_green`, #00C64E; en la barra de TV con `android:tint`, `app:tint` no se aplica). Va a la
-  derecha de la barra de pestañas de TV (`tv_app_name`), en la barra superior de las pestañas del móvil y en Acerca de
-  (`shared/about/PlayRetroLogo.kt`), y en el banner de TV, a la derecha del icono, sobre el fondo oscuro de la app.
+  derecha de la barra de pestañas de TV (`tv_app_name`), en la barra superior de las pestañas del móvil (salvo Ajustes) y arriba de
+  Ajustes del móvil (`shared/about/PlayRetroLogo.kt`, `AppLogoHeader`), y en el banner de TV, a la derecha del icono, sobre el fondo oscuro de la app.
   Imágenes para la Play Console en `D:\Descargas\Proyectos\PlayRetro\Play-Assets` (banner de TV 1280×720 y feature
   graphic 1024×500). **Icono del lanzador:** mando negro con botones blancos sobre verde #00C64E
   (`lemuroid_launcher_foreground.xml`, `lemuroid_launcher_background`, PNG de `mipmap-*` y canal de TV), el de la
   primera versión del fork.
-- `applicationId`: `com.playretro.tv` (debug: `com.playretro.tv.debug`), versión `1.1.3` (`versionCode` 14; Play ya había usado el 1 en un borrador descartado). Los launchers muestran `launcher_name` (resValue por tipo de compilación: "PlayRetro Debug" en debug, "PlayRetro" en release) como nombre de la app y de `MainActivity` y `MainTVActivity` (el launcher de Google TV toma el de la app, no el de la actividad); el resto de la app usa `lemuroid_name`.
+- `applicationId`: `com.playretro.tv` (debug: `com.playretro.tv.debug`), versión `1.2.0` (`versionCode` 15; Play ya había usado el 1 en un borrador descartado). Los launchers muestran `launcher_name` (resValue por tipo de compilación: "PlayRetro Debug" en debug, "PlayRetro" en release) como nombre de la app y de `MainActivity` y `MainTVActivity` (el launcher de Google TV toma el de la app, no el de la actividad); el resto de la app usa `lemuroid_name`.
   Antes era `com.gamestation.tv`: es una app distinta para Android, así que la antigua hay que desinstalarla aparte
   y sus datos (partidas, ajustes, biblioteca) no pasan a la nueva.
 - Variante que se compila: **freeDynamicDebug** (sin librerías de Google; los cores se descargan al usarlos).
@@ -112,9 +112,9 @@ No se sincroniza con Lemuroid: el código es propio y va por su cuenta.
   su título sin que asome el borde inferior de la fila anterior bajo la barra
   (`TVHomeFragment.updateRowsAlignment`; Leanback alinea por las tarjetas, no por el título, y la alineación se cambia
   al seleccionar fila). Tarjeta enfocada ampliada 1.1 (`ZOOM_FACTOR_SMALL`), como pide la guía.
-- **TV:** pantalla de inicio con pestañas (Inicio, Consolas, Ajustes, Acerca de) en `tv/main/TVMainTabsFragment.kt`,
+- **TV:** pantalla de inicio con pestañas (Inicio, Consolas, Ajustes; Acerca de está dentro de Ajustes) en `tv/main/TVMainTabsFragment.kt`,
   todas con márgenes laterales de 58 dp, como pide la guía (`tv_content_side_margin`; el ancho del contenido es el de la
-  pantalla menos ambos márgenes, `TVHomeFragment.contentWidth`; en Ajustes y Acerca de es el padding de Compose). La píldora de la pestaña es una vista
+  pantalla menos ambos márgenes, `TVHomeFragment.contentWidth`; en Ajustes es el padding de Compose). La píldora de la pestaña es una vista
   aparte (`tv_tab_pill`) que se desliza a la pestaña elegida (blanca con texto oscuro si la barra tiene el foco, verde si
   no) y el contenido entra desde el lado de la pestaña nueva (`res/anim/tv_tab_*`, `tv_tab_animation_duration`).
   Medidas de la guía de pestañas de Android TV escaladas a texto de 16 sp (`res/values/tv-tabs.xml`, estilo
@@ -173,14 +173,15 @@ No se sincroniza con Lemuroid: el código es propio y va por su cuenta.
   resultados en `ThumbnailFallbackInterceptor.kt`. Reconocimiento de juegos (CRC, TOSEC → No-Intro, búsqueda por título)
   en `lemuroid-metadata-libretro-db/.../LibretroDBMetadataProvider.kt`.
 - **Texto bajo las tarjetas de juegos** (`utils/games/GameCardSubtitle.kt`, móvil y TV): la consola en Inicio, Favoritos
-  y Búsqueda; el desarrollador dentro de una consola (vacío si no hay). Tarjetas de Acerca de y el cuadro de la
-  biblioteca vacía con el borde fino de las de Ajustes (`outlineVariant`, #424940).
+  y Búsqueda; el desarrollador dentro de una consola (vacío si no hay). El cuadro de la biblioteca vacía lleva el
+  borde fino de las tarjetas de Ajustes (`outlineVariant`, #424940).
 - **Orientación de pantalla (móvil):** Ajustes → Pantalla, debajo de "Alineación de la imagen"
   (`pref_key_game_orientation`: Automática por defecto, horizontal, horizontal invertida, vertical, vertical
   invertida); `GameActivity` la aplica al abrir un juego.
 - **Botones de diálogos y formularios** (`utils/android/PlayRetroButton.kt`): píldora verde oscuro con texto blanco,
-  blanca con texto oscuro al enfocar, como los de la ficha. Tarjetas de Ajustes con el fondo de las de Acerca de
-  (`surfaceContainer`, filas transparentes).
+  blanca con texto oscuro al enfocar, como los de la ficha. Tarjetas de Ajustes con fondo `surfaceContainer`
+  (filas transparentes); las opciones de las secciones, y las tarjetas de Novedades y Acerca de, son tarjetas sueltas
+  con ese relleno y sin borde, en el móvil y en la TV (`LocalSettingsItemCards`, `settingsItemCardModifier`).
 - **Frecuencia de pantalla (móvil):** mientras hay un juego abierto se pide el modo de 60 Hz
   (`GameActivity.preferGameRefreshRate`): el emulador avanza un fotograma por refresco y en pantallas de 90/120 Hz
   adaptables el juego se aceleraba al tocar la pantalla.
@@ -294,7 +295,7 @@ No se sincroniza con Lemuroid: el código es propio y va por su cuenta.
   con raíces distintas cada uno tendría su propio archivo (decisión del usuario: no se unifica por código).
   Las notificaciones de Android de escaneo, cores y sincronización solo salen si la app pasa a segundo plano
   (`utils/android/WorkManagerUtils.kt`, `withNotificationInBackground`). Nube de la TV: `ic_tv_sync_orb` (24 dp, sin
-  color fijo, la tiñe el orbe). Sonido de navegación en las pantallas Compose de TV (Ajustes, Acerca de, ficha,
+  color fijo, la tiñe el orbe). Sonido de navegación en las pantallas Compose de TV (Ajustes, ficha,
   menú contextual y menú de partida): `utils/android/TVNavigationSounds.kt`.
   **Consolas no soportadas:** el escaneo (local, SAF y SMB) no entra en carpetas como PS2, PS3, GCN/GameCube, Wii,
   WiiU, Switch, Xbox o Steam (`lib/storage/IgnoredFolders.kt`; "NGC" no, es Neo Geo Pocket Color). Además
@@ -344,8 +345,9 @@ No se sincroniza con Lemuroid: el código es propio y va por su cuenta.
   crecen, sin borde; en el móvil es `LemuroidGameGridCard` con la forma de la consola) con margen para el zoom; la ficha se mide con su alto completo (`wrapContentHeight(unbounded = true)`)
   para que esa fila no se recorte. Al volver de un juego abierto desde "Más de…", el foco va a su tarjeta y no a Jugar
   (`TVGameDetailsFragment.openedGameId`). Al volver, el foco regresa a la carátula abierta en Inicio
-  (`TVHomeFragment.gameToRefocus`; `TVMainTabsFragment` devuelve el foco al contenido si lo tenía en `onPause`).
-  En la TV el borde de foco es blanco (tarjetas `tv_card_focus_foreground.xml`, botones y Acerca de). La parte de abajo
+  (`TVHomeFragment.gameToRefocus`; Atrás desde las filas de Inicio sube a la pestaña sin mover las filas, y al bajar de
+  nuevo vuelven rápido al primer juego de Descubrir: `homeStartsFromTop` en `TVMainTabsFragment`, `scrollToStart`; `TVMainTabsFragment` devuelve el foco al contenido si lo tenía en `onPause`).
+  En la TV el borde de foco es blanco (tarjetas `tv_card_focus_foreground.xml`, botones y tarjetas de Ajustes). La parte de abajo
   de las tarjetas de juegos (nombre y subtítulo) usa el tono claro del fondo de las imágenes de las consolas
   (`surfaceContainerHigh`, #2C2F2A): TV `tv_card_info_background`, móvil `LemuroidGameGridCard`.
   Tamaños: títulos de fila 16 sp Medium en TV (`RowHeader` en `leanback-themes.xml`, como las pestañas) y `titleMedium` (16 sp Medium) en móvil, siempre mayores que los nombres de los juegos.
@@ -376,17 +378,23 @@ No se sincroniza con Lemuroid: el código es propio y va por su cuenta.
   Reiniciar, Guardar, Cargar, Silenciar audio, Avance rápido, Editar controles y Sensor de inclinación (no en la TV),
   Cambiar disco y Opciones (`GameMenuHomeScreen.kt`). Cada pantalla enfoca su primera opción al abrirse
   (`SettingsFocusDestination`, compartido con Ajustes de TV).
-- **Acerca de:** misma información en la pestaña "Acerca de" de la TV (`tv/about/TVAboutFragment.kt`) y en la del
-  móvil, junto a Ajustes (`MainRoute.ABOUT`): `shared/about/AboutContent.kt` (nombre y versión centrados, sin icono;
-  qué es PlayRetro, ayuda y licencia/créditos).
+- **Acerca de y Novedades:** ya no son pestañas: son las dos últimas entradas de Ajustes (`SettingsSection.NEWS` y
+  `ABOUT`, rutas `settings/news` y `settings/about`), en el móvil y en la TV. `shared/about/AboutContent.kt` (qué es
+  PlayRetro, ayuda y licencia/créditos; `AppLogoHeader`: logo y versión, arriba de Ajustes) y `NewsContent.kt` (una
+  tarjeta plegable por versión, de la más nueva a la más vieja; al abrir solo está desplegada la más nueva y tocarla, u OK
+  en la TV, la abre o cierra; en la TV las versiones largas se parten en tarjetas de 6 puntos para poder leerlas con el
+  mando). Las notas van en `res/values*/news.xml` (`news_<versión>`): **cada versión nueva
+  se añade arriba en `NEWS_VERSIONS` y en el `news.xml` de todos los idiomas**. En la TV las tarjetas son elementos
+  enfocables de Ajustes (`InfoCard`, con `SettingsFocusItem`).
 - **Búsqueda (móvil):** ya no es pestaña; se abre con la lupa de la barra superior (donde estaba el botón de ayuda,
   que se quitó) y tiene flecha para volver (`MainRoute.hasBackButton`).
 - **Favoritos (móvil):** ya no es pestaña. Con más de 10 favoritos, la fila de Inicio termina en una tarjeta
   "Mostrar todo" que abre `mobile/feature/favorites/FavoritesScreen.kt` (ruta `MainRoute.FAVORITES`), igual que en la TV.
   Cómo volver a hacerla pestaña: `saved-code/favorites-tab/RESTORE.md`.
 
-- **Ajustes (móvil):** `mobile/feature/settings/general/SettingsScreen.kt`. La pantalla principal es una tarjeta por
-  sección (`SettingsSection`: Juegos (`ROMS`, texto `roms`), Pantalla, Sonido, Entrada, Otros) con su nombre y una flecha; cada una abre su
+- **Ajustes (móvil):** `mobile/feature/settings/general/SettingsScreen.kt`. La pantalla principal tiene arriba el logo y la
+  versión (la barra superior no muestra el logo en esta pestaña) y una fila por sección con icono, nombre y descripción
+  (`SettingsSection`: Juegos (`ROMS`, texto `roms`), Pantalla, Sonido, Entrada, Otros, Novedades, Acerca de); cada una abre su
   subpantalla (rutas `settings/roms`, `settings/display`… en `MainNavigationRoutes.kt`, `SettingsSectionScreen`).
   Las opciones de lista que antes abrían un diálogo abren una subpantalla de elección
   (`utils/android/settings/SettingsChoice.kt`: `SettingsChoiceHost`, ruta `settings/choice`; el título va en la barra
@@ -396,11 +404,13 @@ No se sincroniza con Lemuroid: el código es propio y va por su cuenta.
   los resultados de la búsqueda tampoco se funden) y los destinos de Ajustes ocupan
   todo el alto (`Box(fillMaxSize)` en `composable()`), porque el cambio de tamaño de `AnimatedContent` parecía
   expandirse. "Directorio" abre la elección carpeta del dispositivo / carpeta de red con su descripción.
-- **Ajustes (TV):** `tv/settings/TVSettingsHome.kt` y `TVSettingsTabFragment.kt`. Dos paneles: a la izquierda las
-  secciones (píldora blanca con foco, verde suave la elegida), a la derecha una vista previa no enfocable de sus
+- **Ajustes (TV):** `tv/settings/TVSettingsHome.kt` y `TVSettingsTabFragment.kt`. Dos paneles: a la izquierda las secciones con su
+  icono, centradas en el alto y con icono y nombre centrados en su píldora (blanca con foco, verde suave la elegida), y
+  debajo la versión (`AppVersionText`; el logo ya está en la barra de pestañas); a la derecha una vista previa no enfocable de sus
   opciones. OK o → abren la sección como pantalla que entra deslizándose (`NavHost` con `slideInHorizontally`,
   280 ms, como la Play Store de TV), bajo la barra de pestañas. Las subpantallas (`TVSettingsSubScreen`) muestran una
-  flecha ← a la izquierda; ← (si el foco no puede ir más a la izquierda) o Atrás vuelven al nivel anterior
+  flecha ← a la izquierda, dibujada fija encima del `NavHost` y no dentro de la pantalla (`TVSettingsBackArrow`): aparece
+  con un fundido cuando termina el deslizamiento, como en la Play Store, en lugar de moverse con la pantalla; ← (si el foco no puede ir más a la izquierda) o Atrás vuelven al nivel anterior
   (`LocalSettingsBack`); ↑ nunca sale a la barra de pestañas dentro de un nivel, solo desde el panel izquierdo. Las
   filas de las subpantallas son tarjetas (`LocalSettingsItemCards`) y con foco solo cambia el borde a blanco: sin
   relleno gris ni ripple (`utils/android/NoFocusFill.kt`). → sobre una fila con flecha la abre (`onRightKey`). Las

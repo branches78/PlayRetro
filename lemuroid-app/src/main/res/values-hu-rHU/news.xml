@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="news_1_2_0">
+        <item>A Beállítások új megjelenése: fent a logó és a verzió, minden szakasz ikonnal és leírással</item>
+        <item>Az Újdonságok és a Névjegy mostantól a Beállítások része</item>
+        <item>Telefonon az egyes szakaszok beállításai kártyákon jelennek meg</item>
+        <item>Az Újdonságok minden verzióhoz kinyitható és becsukható kártyát mutat; a legújabb nyitva van</item>
+        <item>A tévén a Beállítások képernyőinek vissza nyila egy helyben marad, amíg a képernyők becsúsznak</item>
+        <item>A tévé kezdőképernyőjén a Vissza után lefelé lépve újra az első sortól indulsz</item>
+    </string-array>
+    <string-array name="news_1_1_3">
+        <item>Érthetőbb üzenet, ha a Google Play nem tudja telepíteni az emulációs magokat</item>
+        <item>A játék adatlapja a tévén finoman jelenik meg és tűnik el</item>
+        <item>Letisztultabb játékmenü (L3 + R3): azonnal megnyílik, és a képernyői már nem fedik egymást</item>
+    </string-array>
+    <string-array name="news_1_1_2">
+        <item>Új „Jelentés küldése” lehetőség a Beállításokban a hibák megoldásához, például ha egy játék nem indul</item>
+        <item>A „Játék folytatása” egy játék után visszaugrik az elejére</item>
+    </string-array>
+    <string-array name="news_1_1_1">
+        <item>Borítók a GitHubról, ha a libretro szervere nem válaszol</item>
+        <item>Borítók .m3u fájllal csoportosított, több lemezes játékokhoz</item>
+        <item>Leírások több játékhoz, például a Pokémon-címekhez</item>
+        <item>A leírások gyors böngészéskor sem hiúsulnak meg</item>
+        <item>Gyorsabb könyvtár-újraolvasás, főleg hálózati mappákban</item>
+        <item>A képernyők azonnal váltanak, áttűnés nélkül</item>
+    </string-array>
+    <string-array name="news_1_1_0">
+        <item>A Beállítások új elrendezése: minden szakasz saját képernyőt nyit</item>
+        <item>Beállítások Android TV-n két panelen, a lehetőségek előnézetével</item>
+        <item>Új fülsáv a tévén nagyobb szöveggel és ikonokkal</item>
+        <item>A „ROMs” szakasz neve mostantól „Játékok”</item>
+        <item>Frissített emulációs magok; a PPSSPP már nem omlik össze mentett állapotokkal</item>
+        <item>Az emulátor és a magok készen állnak a 16 KB-os memórialapokat használó eszközökre</item>
+        <item>A hálózati mappa űrlapja a tévén már nem remeg</item>
+    </string-array>
+    <string-array name="news_1_0_1">
+        <item>Egy játék eltávolításakor a csak hozzá választott mag és beállítások is törlődnek</item>
+    </string-array>
+    <string-array name="news_1_0_0">
+        <item>A PlayRetro első verziója, a Lemuroidra épül</item>
+        <item>Új, távirányítóra tervezett Android TV-felület</item>
+        <item>Magával ragadó kezdőképernyő a tévén a játék képével, logójával és leírásával</item>
+        <item>Új sorok a kezdőképernyőn: Mert ezzel játszottál, Játssz újra, Klasszikusok… és Továbbiak tőle…</item>
+        <item>Minden nap változó Felfedezés sor</item>
+        <item>Játék adatlapja telefonon és tévén</item>
+        <item>Játékleírások a Wikipédiából a saját nyelveden</item>
+        <item>Játéklogók a sima címek helyett</item>
+        <item>Valódi alakú borítók és jobb játékfelismerés</item>
+        <item>Játék hálózati mappából (SMB/NAS) a játékok másolása nélkül</item>
+        <item>Mentések, kedvencek és a „Játék folytatása” szinkronizálása az eszközeid között</item>
+        <item>Válaszd ki minden játékhoz a magot</item>
+        <item>Magbeállítások játékonként vagy egy egész konzolra</item>
+        <item>SwanStation második PlayStation-magként</item>
+        <item>Képarány és szélesvásznú mód Nintendo 64-hez és PlayStationhöz</item>
+        <item>Automatikus alacsony késleltetésű mód (ALLM) a késésmentes játékhoz</item>
+        <item>Az áthelyezett vagy átnevezett játékok megtartják mentéseiket és előzményeiket</item>
+        <item>Ábécé sáv a játékok közötti ugráshoz a tévén</item>
+        <item>Rácsos vagy listás nézet a konzolokhoz a telefonon</item>
+        <item>Újratervezett játékmenü, ugyanaz telefonon és tévén</item>
+        <item>Képernyő-tájolás beállítása a játékokhoz a telefonon</item>
+        <item>Folyamatos játék 90 és 120 Hz-es kijelzőkön</item>
+        <item>A könyvtár betöltésének állapota</item>
+        <item>Továbbfejlesztett „Játék folytatása” csatorna az Android TV kezdőképernyőjén</item>
+        <item>Navigációs hangok a tévén</item>
+    </string-array>
+</resources>

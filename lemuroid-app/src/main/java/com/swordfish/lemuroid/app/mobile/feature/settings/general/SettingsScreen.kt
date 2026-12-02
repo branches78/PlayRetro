@@ -6,9 +6,19 @@ import android.widget.Toast
 import androidx.annotation.StringRes
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.padding
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.outlined.VolumeUp
+import androidx.compose.material.icons.outlined.AutoAwesome
+import androidx.compose.material.icons.outlined.Folder
+import androidx.compose.material.icons.outlined.Info
+import androidx.compose.material.icons.outlined.SportsEsports
+import androidx.compose.material.icons.outlined.Tune
+import androidx.compose.material.icons.outlined.Tv
+import androidx.compose.material3.Icon
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.MutableState
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -16,6 +26,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
@@ -28,6 +39,9 @@ import com.swordfish.lemuroid.app.mobile.feature.settings.smb.LibrarySourceDialo
 import com.swordfish.lemuroid.app.mobile.shared.compose.ui.LibraryScanProgress
 import com.swordfish.lemuroid.app.mobile.shared.compose.ui.rememberLibraryScanProgress
 import com.swordfish.lemuroid.app.shared.GameInteractor
+import com.swordfish.lemuroid.app.shared.about.AboutContent
+import com.swordfish.lemuroid.app.shared.about.AppLogoHeader
+import com.swordfish.lemuroid.app.shared.about.NewsContent
 import com.swordfish.lemuroid.app.shared.library.LibraryIndexScheduler
 import com.swordfish.lemuroid.app.shared.report.DiagnosticReport
 import com.swordfish.lemuroid.app.tv.shared.TVHelper
@@ -36,10 +50,10 @@ import com.swordfish.lemuroid.app.utils.android.settings.LemuroidCardSettingsGro
 import com.swordfish.lemuroid.app.utils.android.settings.LemuroidSettingsList
 import com.swordfish.lemuroid.app.utils.android.settings.LemuroidSettingsMenuLink
 import com.swordfish.lemuroid.app.utils.android.settings.LemuroidSettingsPage
-import com.swordfish.lemuroid.app.utils.android.settings.LemuroidSettingsSection
 import com.swordfish.lemuroid.app.utils.android.settings.LemuroidSettingsSlider
 import com.swordfish.lemuroid.app.utils.android.settings.LemuroidSettingsSwitch
 import com.swordfish.lemuroid.app.utils.android.settings.LocalSettingsChoiceHost
+import com.swordfish.lemuroid.app.utils.android.settings.LocalSettingsItemCards
 import com.swordfish.lemuroid.app.utils.android.settings.SettingsChoiceRequest
 import com.swordfish.lemuroid.app.utils.android.settings.SettingsOpenArrow
 import com.swordfish.lemuroid.app.utils.android.settings.booleanPreferenceState
@@ -48,16 +62,48 @@ import com.swordfish.lemuroid.app.utils.android.settings.intPreferenceState
 import com.swordfish.lemuroid.app.utils.android.stringListResource
 import com.swordfish.lemuroid.lib.storage.smb.SmbConfigStore
 
-/** Sections of the settings: screens of their own on mobile, the list on the left of the TV settings. */
+/**
+ * Sections of the settings, each with an icon and a description: screens of their own on mobile, the list on the left
+ * of the TV settings.
+ */
 enum class SettingsSection(
     @StringRes val titleId: Int,
+    @StringRes val descriptionId: Int,
+    val icon: ImageVector,
     val route: MainRoute,
 ) {
-    ROMS(R.string.roms, MainRoute.SETTINGS_ROMS),
-    DISPLAY(R.string.settings_category_display, MainRoute.SETTINGS_DISPLAY),
-    SOUND(R.string.settings_category_sound, MainRoute.SETTINGS_SOUND),
-    INPUT(R.string.settings_category_input, MainRoute.SETTINGS_INPUT),
-    MISC(R.string.settings_category_misc, MainRoute.SETTINGS_MISC),
+    ROMS(R.string.roms, R.string.settings_description_category_roms, Icons.Outlined.Folder, MainRoute.SETTINGS_ROMS),
+    DISPLAY(
+        R.string.settings_category_display,
+        R.string.settings_description_category_display,
+        Icons.Outlined.Tv,
+        MainRoute.SETTINGS_DISPLAY,
+    ),
+    SOUND(
+        R.string.settings_category_sound,
+        R.string.settings_description_category_sound,
+        Icons.AutoMirrored.Outlined.VolumeUp,
+        MainRoute.SETTINGS_SOUND,
+    ),
+    INPUT(
+        R.string.settings_category_input,
+        R.string.settings_description_category_input,
+        Icons.Outlined.SportsEsports,
+        MainRoute.SETTINGS_INPUT,
+    ),
+    MISC(
+        R.string.settings_category_misc,
+        R.string.settings_description_category_misc,
+        Icons.Outlined.Tune,
+        MainRoute.SETTINGS_MISC,
+    ),
+    NEWS(
+        R.string.settings_category_news,
+        R.string.settings_description_category_news,
+        Icons.Outlined.AutoAwesome,
+        MainRoute.SETTINGS_NEWS,
+    ),
+    ABOUT(R.string.title_about, R.string.settings_description_category_about, Icons.Outlined.Info, MainRoute.SETTINGS_ABOUT),
 }
 
 /**
@@ -77,12 +123,14 @@ fun SettingsSectionContent(
         SettingsSection.SOUND -> SoundSettings()
         SettingsSection.INPUT -> InputSettings(navController = navController, isTV = isTV)
         SettingsSection.MISC -> MiscSettings(viewModel = viewModel, navController = navController, isTV = isTV)
+        SettingsSection.NEWS -> NewsContent()
+        SettingsSection.ABOUT -> AboutContent()
     }
 }
 
 /**
- * Main settings screen on mobile: a card for each section, with its name, that opens its options. The TV has its own
- * (TVSettingsHome).
+ * Main settings screen on mobile: the logo of the app with its version and, below, a row for each section with its
+ * icon, name and description, which opens its options. The TV has its own (TVSettingsHome).
  */
 @Composable
 fun SettingsScreen(
@@ -91,17 +139,21 @@ fun SettingsScreen(
     navController: NavController,
 ) {
     LemuroidSettingsPage(modifier = modifier) {
-        SettingsSection.entries.forEach { section ->
-            LemuroidSettingsSection {
+        AppLogoHeader(logoHeight = SETTINGS_LOGO_HEIGHT, modifier = Modifier.padding(top = 16.dp, bottom = 8.dp))
+        Column {
+            SettingsSection.entries.forEach { section ->
                 LemuroidSettingsMenuLink(
+                    icon = { Icon(imageVector = section.icon, contentDescription = null) },
                     title = { Text(text = stringResource(id = section.titleId)) },
-                    action = { SettingsOpenArrow() },
+                    subtitle = { Text(text = stringResource(id = section.descriptionId)) },
                     onClick = { navController.navigateToRoute(section.route) },
                 )
             }
         }
     }
 }
+
+private val SETTINGS_LOGO_HEIGHT = 40.dp
 
 /** Options of a section of the settings on mobile, opened from its card. */
 @Composable
@@ -111,9 +163,11 @@ fun SettingsSectionScreen(
     navController: NavController,
     section: SettingsSection,
 ) {
-    // The top bar shows the name of the section: the card has no title.
-    LemuroidSettingsPage(modifier = modifier) {
-        SettingsSectionContent(section, viewModel, navController, isTV = false)
+    // The top bar shows the name of the section. Each option is a card of its own, like on TV.
+    CompositionLocalProvider(LocalSettingsItemCards provides true) {
+        LemuroidSettingsPage(modifier = modifier.padding(horizontal = 16.dp)) {
+            SettingsSectionContent(section, viewModel, navController, isTV = false)
+        }
     }
 }
 

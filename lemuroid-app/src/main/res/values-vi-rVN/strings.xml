@@ -249,4 +249,14 @@
     <string name="send_report_no_app">Không có ứng dụng nào để chia sẻ báo cáo</string>
     <string name="send_report_limit">Bạn có thể gửi tối đa 2 báo cáo mỗi 48 giờ. Bạn có thể gửi báo cáo tiếp theo vào %1$s</string>
     <string name="game_loader_error_app_not_from_play">Không thể cài đặt lõi giả lập vì PlayRetro không được cài đặt từ Google Play trên thiết bị này. Hãy gỡ cài đặt PlayRetro và cài đặt lại từ Cửa hàng Google Play.</string>
+    <string name="settings_category_news">Có gì mới</string>
+    <string name="settings_description_category_roms">Thư mục trò chơi, tự động lưu và đồng bộ</string>
+    <string name="settings_description_category_display">Chế độ HD, căn chỉnh hình ảnh và hướng màn hình</string>
+    <string name="settings_description_category_sound">Âm thanh độ trễ thấp cho trò chơi</string>
+    <string name="settings_description_category_input">Tay cầm, rung và điều khiển cảm ứng</string>
+    <string name="settings_description_category_misc">BIOS, lõi, đặt lại và gửi báo cáo</string>
+    <string name="settings_description_category_news">Khám phá những gì mỗi phiên bản mang lại</string>
+    <string name="settings_description_category_about">PlayRetro là gì, trợ giúp và giấy phép</string>
+    <string name="news_card_expanded">Đã mở rộng</string>
+    <string name="news_card_collapsed">Đã thu gọn</string>
 </resources>

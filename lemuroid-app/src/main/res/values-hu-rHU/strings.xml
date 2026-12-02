@@ -141,4 +141,14 @@
     <string name="send_report_no_app">Nincs alkalmazás a jelentés megosztásához</string>
     <string name="send_report_limit">48 óránként legfeljebb 2 jelentést küldhetsz. A következőt ekkor küldheted: %1$s</string>
     <string name="game_loader_error_app_not_from_play">Az emulációs magot nem sikerült telepíteni, mert a PlayRetro nem a Google Playről lett telepítve erre az eszközre. Távolítsd el a PlayRetrót, és telepítsd újra a Google Play Áruházból.</string>
+    <string name="settings_category_news">Újdonságok</string>
+    <string name="settings_description_category_roms">Játékmappa, automatikus mentés és szinkronizálás</string>
+    <string name="settings_description_category_display">HD mód, képigazítás és tájolás</string>
+    <string name="settings_description_category_sound">Alacsony késleltetésű hang a játékokhoz</string>
+    <string name="settings_description_category_input">Kontrollerek, rezgés és érintéses vezérlők</string>
+    <string name="settings_description_category_misc">BIOS, magok, visszaállítás és jelentés küldése</string>
+    <string name="settings_description_category_news">Nézd meg, mit hoz minden verzió</string>
+    <string name="settings_description_category_about">Mi a PlayRetro, súgó és licenc</string>
+    <string name="news_card_expanded">Kibontva</string>
+    <string name="news_card_collapsed">Összecsukva</string>
 </resources>

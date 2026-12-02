@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="news_1_2_0">
+        <item>Ayarlar\'ın yeni tasarımı: üstte logo ve sürüm, her bölüm kendi simgesi ve açıklamasıyla</item>
+        <item>Yenilikler ve Hakkında artık Ayarlar\'ın bir parçası</item>
+        <item>Telefonda her bölümün seçenekleri kartlar halinde gösteriliyor</item>
+        <item>Yenilikler her sürüm için açılıp kapanan bir kart gösteriyor; en yenisi açık geliyor</item>
+        <item>TV\'de ayar ekranlarının geri oku, ekranlar kayarak gelirken yerinde duruyor</item>
+        <item>TV ana ekranında Geri\'ye bastıktan sonra aşağı inince yeniden ilk satırdan başlıyorsunuz</item>
+    </string-array>
+    <string-array name="news_1_1_3">
+        <item>Google Play emülasyon çekirdeklerini yükleyemediğinde daha net bir mesaj</item>
+        <item>TV\'de oyun ayrıntıları yumuşak bir geçişle açılıp kapanıyor</item>
+        <item>Daha sade oyun menüsü (L3 + R3): hemen açılıyor ve ekranları artık üst üste binmiyor</item>
+    </string-array>
+    <string-array name="news_1_1_2">
+        <item>Ayarlar\'da sorunları çözmeye yardımcı yeni \"Rapor gönder\" seçeneği, örneğin başlamayan bir oyun için</item>
+        <item>\"Oynamaya devam et\" bir oyun oynadıktan sonra başa dönüyor</item>
+    </string-array>
+    <string-array name="news_1_1_1">
+        <item>libretro sunucusu yanıt vermediğinde GitHub\'dan kapaklar</item>
+        <item>Bir .m3u dosyasıyla gruplanmış çok diskli oyunlar için kapaklar</item>
+        <item>Pokémon oyunları gibi daha fazla oyun için açıklamalar</item>
+        <item>Hızlı gezinirken açıklamalar artık başarısız olmuyor</item>
+        <item>Özellikle ağ klasörlerinde daha hızlı kitaplık yeniden taramaları</item>
+        <item>Ekranlar geçiş efekti olmadan anında değişiyor</item>
+    </string-array>
+    <string-array name="news_1_1_0">
+        <item>Ayarlar\'ın yeni düzeni: her bölüm kendi ekranını açıyor</item>
+        <item>Android TV\'de iki bölmeli ayarlar, seçeneklerin önizlemesiyle</item>
+        <item>TV\'de daha büyük yazı ve simgelerle yeni sekme çubuğu</item>
+        <item>\"ROMs\" bölümünün adı artık \"Oyunlar\"</item>
+        <item>Güncellenmiş emülasyon çekirdekleri; PPSSPP artık kayıtlı durumlarda çökmüyor</item>
+        <item>Emülatör ve çekirdekler 16 KB bellek sayfalı cihazlara hazır</item>
+        <item>TV\'deki ağ klasörü formu artık titremiyor</item>
+    </string-array>
+    <string-array name="news_1_0_1">
+        <item>Bir oyunu kaldırmak, yalnızca onun için seçilen çekirdeği ve seçenekleri de kaldırıyor</item>
+    </string-array>
+    <string-array name="news_1_0_0">
+        <item>Lemuroid tabanlı ilk PlayRetro sürümü</item>
+        <item>Kumanda için tasarlanmış yeni Android TV arayüzü</item>
+        <item>TV\'de oyunun ekran görüntüsü, logosu ve açıklamasıyla etkileyici ana ekran</item>
+        <item>Yeni ana ekran satırları: Oynadığın için, Tekrar oyna, Klasikleri… ve Daha fazlası…</item>
+        <item>Her gün değişen Keşfet satırı</item>
+        <item>Telefonda ve TV\'de oyun ayrıntıları sayfası</item>
+        <item>Kendi dilinizde Wikipedia\'dan oyun açıklamaları</item>
+        <item>Düz başlıklar yerine oyun logoları</item>
+        <item>Gerçek şekliyle kapaklar ve daha iyi oyun tanıma</item>
+        <item>Oyunları kopyalamadan bir ağ klasöründen (SMB/NAS) oynayın</item>
+        <item>Kayıtları, favorileri ve \"Oynamaya devam et\"i cihazlarınız arasında eşitleyin</item>
+        <item>Her oyun için çekirdeği seçin</item>
+        <item>Her oyun veya tüm bir konsol için çekirdek seçenekleri</item>
+        <item>İkinci PlayStation çekirdeği olarak SwanStation</item>
+        <item>Nintendo 64 ve PlayStation için en boy oranı ve geniş ekran</item>
+        <item>Gecikmesiz oyun için otomatik düşük gecikme modu (ALLM)</item>
+        <item>Taşınan veya yeniden adlandırılan oyunlar kayıtlarını ve geçmişlerini koruyor</item>
+        <item>TV\'de oyunlar arasında atlamak için alfabe çubuğu</item>
+        <item>Telefonda konsollar için ızgara veya liste görünümü</item>
+        <item>Yeniden tasarlanan oyun menüsü, telefonda ve TV\'de aynı</item>
+        <item>Telefonda oyunlar için ekran yönü ayarı</item>
+        <item>90 ve 120 Hz ekranlarda akıcı oynanış</item>
+        <item>Kitaplık yükleme ilerlemesi</item>
+        <item>Android TV ana ekranında iyileştirilmiş \"Oynamaya devam et\" kanalı</item>
+        <item>TV\'de gezinme sesleri</item>
+    </string-array>
+</resources>

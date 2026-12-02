@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="news_1_2_0">
+        <item>Nieuw ontwerp van Instellingen: het logo en de versie bovenaan, en elk onderdeel met een pictogram en beschrijving</item>
+        <item>Nieuw en Over horen nu bij Instellingen</item>
+        <item>Op de telefoon worden de opties van elk onderdeel als kaarten getoond</item>
+        <item>Nieuw toont per versie een kaart die in- en uitklapt; de nieuwste staat uitgeklapt</item>
+        <item>Op de tv blijft de terugpijl van de instellingenschermen stilstaan terwijl ze inschuiven</item>
+        <item>Op het tv-startscherm begin je na Terug bij het omlaaggaan weer bij de eerste rij</item>
+    </string-array>
+    <string-array name="news_1_1_3">
+        <item>Duidelijker bericht als Google Play de emulatiecores niet kan installeren</item>
+        <item>De gamedetails op de tv verschijnen en verdwijnen met een zachte overgang</item>
+        <item>Overzichtelijker gamemenu (L3 + R3): het opent meteen en de schermen overlappen niet meer</item>
+    </string-array>
+    <string-array name="news_1_1_2">
+        <item>Nieuwe optie \"Rapport versturen\" in Instellingen om problemen op te lossen, zoals een game die niet start</item>
+        <item>\"Verder spelen\" gaat terug naar het begin na het spelen van een game</item>
+    </string-array>
+    <string-array name="news_1_1_1">
+        <item>Covers van GitHub als de libretro-server niet antwoordt</item>
+        <item>Covers voor games met meerdere discs, gegroepeerd met een .m3u-bestand</item>
+        <item>Beschrijvingen voor meer games, zoals de Pokémon-titels</item>
+        <item>Beschrijvingen mislukken niet meer bij snel bladeren</item>
+        <item>Snellere herscans van de bibliotheek, vooral in netwerkmappen</item>
+        <item>Schermen wisselen direct, zonder overgang</item>
+    </string-array>
+    <string-array name="news_1_1_0">
+        <item>Nieuwe indeling van Instellingen: elk onderdeel opent een eigen scherm</item>
+        <item>Instellingen op Android TV in twee panelen, met een voorbeeld van de opties</item>
+        <item>Nieuwe tabbalk op de tv met grotere tekst en pictogrammen</item>
+        <item>Het onderdeel \"ROMs\" heet nu \"Games\"</item>
+        <item>Bijgewerkte emulatiecores; PPSSPP crasht niet meer met opgeslagen staten</item>
+        <item>Emulator en cores klaar voor apparaten met geheugenpagina\'s van 16 KB</item>
+        <item>Het formulier voor de netwerkmap op de tv trilt niet meer</item>
+    </string-array>
+    <string-array name="news_1_0_1">
+        <item>Bij het verwijderen van een game worden ook de core en opties die alleen ervoor gekozen zijn verwijderd</item>
+    </string-array>
+    <string-array name="news_1_0_0">
+        <item>Eerste versie van PlayRetro, gebaseerd op Lemuroid</item>
+        <item>Nieuwe Android TV-interface gemaakt voor de afstandsbediening</item>
+        <item>Meeslepend startscherm op de tv met screenshot, logo en beschrijving van de game</item>
+        <item>Nieuwe rijen op het startscherm: Omdat je speelde, Opnieuw spelen, Klassiekers van… en Meer van…</item>
+        <item>Rij Ontdekken die elke dag verandert</item>
+        <item>Detailpagina van de game op telefoon en tv</item>
+        <item>Gamebeschrijvingen van Wikipedia in jouw taal</item>
+        <item>Gamelogo\'s in plaats van gewone titels</item>
+        <item>Covers in hun echte vorm en betere herkenning van games</item>
+        <item>Speel vanuit een netwerkmap (SMB/NAS) zonder de games te kopiëren</item>
+        <item>Synchroniseer opslagbestanden, favorieten en \"Verder spelen\" tussen je apparaten</item>
+        <item>Kies de core voor elke game</item>
+        <item>Core-opties per game of voor een hele console</item>
+        <item>SwanStation als tweede PlayStation-core</item>
+        <item>Beeldverhouding en breedbeeld voor Nintendo 64 en PlayStation</item>
+        <item>Automatische modus met lage latentie (ALLM) voor spelen zonder vertraging</item>
+        <item>Verplaatste of hernoemde games behouden hun opslagbestanden en geschiedenis</item>
+        <item>Alfabetbalk om tussen games te springen op de tv</item>
+        <item>Raster- of lijstweergave voor consoles op de telefoon</item>
+        <item>Vernieuwd gamemenu, hetzelfde op telefoon en tv</item>
+        <item>Instelling voor schermoriëntatie van games op de telefoon</item>
+        <item>Vloeiend spelen op schermen van 90 en 120 Hz</item>
+        <item>Laadvoortgang van de bibliotheek</item>
+        <item>Verbeterd kanaal \"Verder spelen\" op het startscherm van Android TV</item>
+        <item>Navigatiegeluiden op de tv</item>
+    </string-array>
+</resources>

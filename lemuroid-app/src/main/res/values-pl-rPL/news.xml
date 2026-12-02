@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="news_1_2_0">
+        <item>Nowy wygląd Ustawień: logo i wersja u góry, a każda sekcja z ikoną i opisem</item>
+        <item>Nowości i O aplikacji są teraz częścią Ustawień</item>
+        <item>Na telefonie opcje każdej sekcji są wyświetlane jako karty</item>
+        <item>Nowości pokazują kartę dla każdej wersji, którą można rozwinąć i zwinąć; najnowsza jest rozwinięta</item>
+        <item>Na telewizorze strzałka powrotu ekranów Ustawień stoi w miejscu, gdy wsuwają się ekrany</item>
+        <item>Na ekranie głównym telewizora przejście w dół po naciśnięciu Wstecz zaczyna znowu od pierwszego rzędu</item>
+    </string-array>
+    <string-array name="news_1_1_3">
+        <item>Czytelniejszy komunikat, gdy Google Play nie może zainstalować rdzeni emulacji</item>
+        <item>Szczegóły gry na telewizorze pojawiają się i znikają płynnie</item>
+        <item>Czytelniejsze menu gry (L3 + R3): otwiera się od razu, a jego ekrany już na siebie nie nachodzą</item>
+    </string-array>
+    <string-array name="news_1_1_2">
+        <item>Nowa opcja „Wyślij raport” w Ustawieniach, pomagająca rozwiązać problemy, np. gdy gra się nie uruchamia</item>
+        <item>„Kontynuuj grę” wraca na początek po zagraniu w grę</item>
+    </string-array>
+    <string-array name="news_1_1_1">
+        <item>Okładki z GitHuba, gdy serwer libretro nie odpowiada</item>
+        <item>Okładki gier wielopłytowych zgrupowanych plikiem .m3u</item>
+        <item>Opisy dla większej liczby gier, np. tytułów Pokémon</item>
+        <item>Opisy nie zawodzą już przy szybkim przeglądaniu</item>
+        <item>Szybsze ponowne skanowanie biblioteki, zwłaszcza w folderach sieciowych</item>
+        <item>Ekrany zmieniają się od razu, bez przenikania</item>
+    </string-array>
+    <string-array name="news_1_1_0">
+        <item>Nowy układ Ustawień: każda sekcja otwiera własny ekran</item>
+        <item>Ustawienia na Android TV w dwóch panelach, z podglądem opcji</item>
+        <item>Nowy pasek kart na telewizorze z większym tekstem i ikonami</item>
+        <item>Sekcja „ROMs” nazywa się teraz „Gry”</item>
+        <item>Zaktualizowane rdzenie emulacji; PPSSPP nie zamyka się już przy stanach zapisu</item>
+        <item>Emulator i rdzenie gotowe na urządzenia ze stronami pamięci 16 KB</item>
+        <item>Formularz folderu sieciowego na telewizorze już nie drga</item>
+    </string-array>
+    <string-array name="news_1_0_1">
+        <item>Usunięcie gry usuwa też rdzeń i opcje wybrane tylko dla niej</item>
+    </string-array>
+    <string-array name="news_1_0_0">
+        <item>Pierwsza wersja PlayRetro, oparta na Lemuroid</item>
+        <item>Nowy interfejs Android TV stworzony pod pilota</item>
+        <item>Immersyjny ekran główny na telewizorze ze zrzutem, logo i opisem gry</item>
+        <item>Nowe rzędy na ekranie głównym: Bo grałeś w, Zagraj ponownie, Klasyka… i Więcej od…</item>
+        <item>Rząd Odkrywaj, który zmienia się codziennie</item>
+        <item>Strona szczegółów gry na telefonie i telewizorze</item>
+        <item>Opisy gier z Wikipedii w twoim języku</item>
+        <item>Loga gier zamiast zwykłych tytułów</item>
+        <item>Okładki w prawdziwym kształcie i lepsze rozpoznawanie gier</item>
+        <item>Graj z folderu sieciowego (SMB/NAS) bez kopiowania gier</item>
+        <item>Synchronizuj zapisy, ulubione i „Kontynuuj grę” między urządzeniami</item>
+        <item>Wybierz rdzeń dla każdej gry</item>
+        <item>Opcje rdzenia dla każdej gry lub całej konsoli</item>
+        <item>SwanStation jako drugi rdzeń PlayStation</item>
+        <item>Proporcje obrazu i panorama dla Nintendo 64 i PlayStation</item>
+        <item>Automatyczny tryb niskich opóźnień (ALLM) do gry bez opóźnień</item>
+        <item>Przeniesione lub przemianowane gry zachowują zapisy i historię</item>
+        <item>Pasek alfabetu do przeskakiwania między grami na telewizorze</item>
+        <item>Widok siatki lub listy konsol na telefonie</item>
+        <item>Odświeżone menu gry, takie samo na telefonie i telewizorze</item>
+        <item>Ustawienie orientacji ekranu dla gier na telefonie</item>
+        <item>Płynna rozgrywka na ekranach 90 i 120 Hz</item>
+        <item>Postęp wczytywania biblioteki</item>
+        <item>Ulepszony kanał „Kontynuuj grę” na ekranie głównym Android TV</item>
+        <item>Dźwięki nawigacji na telewizorze</item>
+    </string-array>
+</resources>

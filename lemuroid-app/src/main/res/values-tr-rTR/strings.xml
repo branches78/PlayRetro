@@ -266,4 +266,14 @@ $SYSTEMS.
     <string name="send_report_no_app">Raporu paylaşacak uygulama yok</string>
     <string name="send_report_limit">48 saatte en fazla 2 rapor gönderebilirsiniz. Bir sonrakini %1$s tarihinde gönderebilirsiniz</string>
     <string name="game_loader_error_app_not_from_play">PlayRetro bu cihaza Google Play\'den yüklenmediği için emülasyon çekirdeği yüklenemedi. PlayRetro\'yu kaldırıp Google Play Store\'dan yeniden yükleyin.</string>
+    <string name="settings_category_news">Yenilikler</string>
+    <string name="settings_description_category_roms">Oyun klasörü, otomatik kayıt ve eşitleme</string>
+    <string name="settings_description_category_display">HD modu, görüntü hizalama ve yönlendirme</string>
+    <string name="settings_description_category_sound">Oyunlar için düşük gecikmeli ses</string>
+    <string name="settings_description_category_input">Kumandalar, titreşim ve dokunmatik kontroller</string>
+    <string name="settings_description_category_misc">BIOS, çekirdekler, sıfırlama ve rapor gönderme</string>
+    <string name="settings_description_category_news">Her sürümün getirdiklerini keşfedin</string>
+    <string name="settings_description_category_about">PlayRetro nedir, yardım ve lisans</string>
+    <string name="news_card_expanded">Genişletildi</string>
+    <string name="news_card_collapsed">Daraltıldı</string>
 </resources>
