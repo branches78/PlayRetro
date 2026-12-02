@@ -3,7 +3,7 @@
     <string-array name="news_1_2_0">
         <item>Nouveau design des Paramètres : le logo et la version en haut, et chaque section avec son icône et sa description</item>
         <item>Nouveautés et À propos font désormais partie des Paramètres</item>
-        <item>Sur le téléphone, les options de chaque section s\'affichent sous forme de cartes</item>
+        <item>Les options de tous les écrans des Paramètres s\'affichent sous forme de cartes, sur le téléphone et sur la TV</item>
         <item>Nouveautés affiche une carte par version qui se déplie et se replie ; la plus récente s\'ouvre dépliée</item>
         <item>Sur la TV, la flèche de retour des écrans des Paramètres reste fixe pendant qu\'ils glissent</item>
         <item>Sur l\'accueil de la TV, descendre après avoir appuyé sur Retour repart de la première rangée</item>

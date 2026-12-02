@@ -3,7 +3,7 @@
     <string-array name="news_1_2_0">
         <item>Asetusten uusi ulkoasu: logo ja versio ylhäällä, ja jokaisella osiolla kuvake ja kuvaus</item>
         <item>Uutta ja Tietoja ovat nyt osa Asetuksia</item>
-        <item>Puhelimessa jokaisen osion valinnat näkyvät kortteina</item>
+        <item>Kaikkien Asetukset-näyttöjen vaihtoehdot näytetään kortteina, puhelimessa ja televisiossa</item>
         <item>Uutta näyttää jokaisesta versiosta kortin, joka avautuu ja sulkeutuu; uusin on auki</item>
         <item>Televisiossa asetusnäkymien paluunuoli pysyy paikallaan, kun ne liukuvat esiin</item>
         <item>Television aloitusnäkymässä alaspäin siirtyminen Takaisin-painalluksen jälkeen alkaa taas ensimmäiseltä riviltä</item>

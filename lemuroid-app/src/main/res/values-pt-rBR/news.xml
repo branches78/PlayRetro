@@ -3,7 +3,7 @@
     <string-array name="news_1_2_0">
         <item>Novo design das Configurações: o logo e a versão no topo, e cada seção com seu ícone e descrição</item>
         <item>Novidades e Sobre agora fazem parte das Configurações</item>
-        <item>No celular, as opções de cada seção aparecem em cartões</item>
+        <item>As opções de todas as telas de Configurações aparecem em cartões, no celular e na TV</item>
         <item>Novidades mostra um cartão por versão que expande e recolhe; a mais nova abre expandida</item>
         <item>Na TV, a seta para voltar das telas de Configurações fica parada enquanto elas deslizam</item>
         <item>No Início da TV, ao descer depois de apertar Voltar, você começa de novo pela primeira linha</item>

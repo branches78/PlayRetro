@@ -3,7 +3,7 @@
     <string-array name="news_1_2_0">
         <item>Ayarlar\'ın yeni tasarımı: üstte logo ve sürüm, her bölüm kendi simgesi ve açıklamasıyla</item>
         <item>Yenilikler ve Hakkında artık Ayarlar\'ın bir parçası</item>
-        <item>Telefonda her bölümün seçenekleri kartlar halinde gösteriliyor</item>
+        <item>Tüm Ayarlar ekranlarının seçenekleri telefonda ve TV\'de kartlar halinde gösterilir</item>
         <item>Yenilikler her sürüm için açılıp kapanan bir kart gösteriyor; en yenisi açık geliyor</item>
         <item>TV\'de ayar ekranlarının geri oku, ekranlar kayarak gelirken yerinde duruyor</item>
         <item>TV ana ekranında Geri\'ye bastıktan sonra aşağı inince yeniden ilk satırdan başlıyorsunuz</item>

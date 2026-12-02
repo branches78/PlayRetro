@@ -3,7 +3,7 @@
     <string-array name="news_1_2_0">
         <item>Nou disseny de Configuració: el logotip i la versió a dalt, i cada secció amb la seva icona i descripció</item>
         <item>Novetats i Quant a ara formen part de Configuració</item>
-        <item>Al telèfon, les opcions de cada secció es mostren en targetes</item>
+        <item>Les opcions de totes les pantalles de Configuració es mostren en targetes, al telèfon i a la TV</item>
         <item>Novetats mostra una targeta per versió que es desplega i es plega; la més nova apareix desplegada</item>
         <item>A la TV, la fletxa per tornar de les pantalles de Configuració queda fixa mentre entren lliscant</item>
         <item>A l\'Inici de la TV, en baixar després de prémer Enrere tornes a començar des de la primera fila</item>

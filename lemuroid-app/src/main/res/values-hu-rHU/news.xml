@@ -3,7 +3,7 @@
     <string-array name="news_1_2_0">
         <item>A Beállítások új megjelenése: fent a logó és a verzió, minden szakasz ikonnal és leírással</item>
         <item>Az Újdonságok és a Névjegy mostantól a Beállítások része</item>
-        <item>Telefonon az egyes szakaszok beállításai kártyákon jelennek meg</item>
+        <item>A Beállítások összes képernyőjének opciói kártyákként jelennek meg, a telefonon és a TV-n</item>
         <item>Az Újdonságok minden verzióhoz kinyitható és becsukható kártyát mutat; a legújabb nyitva van</item>
         <item>A tévén a Beállítások képernyőinek vissza nyila egy helyben marad, amíg a képernyők becsúsznak</item>
         <item>A tévé kezdőképernyőjén a Vissza után lefelé lépve újra az első sortól indulsz</item>

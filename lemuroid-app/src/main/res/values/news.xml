@@ -4,7 +4,7 @@
     <string-array name="news_1_2_0">
         <item>New Settings design: the logo and version at the top, and each section with its icon and description</item>
         <item>What\'s new and About are now part of Settings</item>
-        <item>On the phone, the options of each section are shown as cards</item>
+        <item>The options of every Settings screen are shown as cards, on the phone and on TV</item>
         <item>What\'s new shows a card for each version that expands and collapses; the newest one opens expanded</item>
         <item>On TV, the back arrow of the settings screens stays still while they slide in</item>
         <item>On TV Home, going down after pressing Back starts again from the first row</item>

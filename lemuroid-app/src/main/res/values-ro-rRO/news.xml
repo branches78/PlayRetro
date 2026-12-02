@@ -3,7 +3,7 @@
     <string-array name="news_1_2_0">
         <item>Design nou pentru Setări: logo-ul și versiunea sus, iar fiecare secțiune cu pictograma și descrierea ei</item>
         <item>Noutăți și Despre fac acum parte din Setări</item>
-        <item>Pe telefon, opțiunile fiecărei secțiuni sunt afișate ca carduri</item>
+        <item>Opțiunile tuturor ecranelor din Setări sunt afișate ca carduri, pe telefon și pe TV</item>
         <item>Noutăți afișează câte un card pentru fiecare versiune care se extinde și se restrânge; cea mai nouă apare extinsă</item>
         <item>Pe TV, săgeata de revenire a ecranelor din Setări rămâne fixă cât timp acestea alunecă</item>
         <item>Pe ecranul de pornire al TV-ului, coborând după ce apeși Înapoi pornești din nou de la primul rând</item>

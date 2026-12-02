@@ -3,7 +3,7 @@
     <string-array name="news_1_2_0">
         <item>Nuovo design delle Impostazioni: logo e versione in alto, e ogni sezione con la sua icona e descrizione</item>
         <item>Novità e Informazioni ora fanno parte delle Impostazioni</item>
-        <item>Sul telefono, le opzioni di ogni sezione sono mostrate come schede</item>
+        <item>Le opzioni di tutte le schermate delle Impostazioni sono mostrate come schede, sul telefono e sulla TV</item>
         <item>Novità mostra una scheda per versione che si espande e si comprime; la più recente si apre espansa</item>
         <item>Sulla TV, la freccia per tornare indietro dalle schermate delle Impostazioni resta ferma mentre scorrono</item>
         <item>Nella home della TV, scendendo dopo aver premuto Indietro si riparte dalla prima riga</item>

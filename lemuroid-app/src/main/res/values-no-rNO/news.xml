@@ -3,7 +3,7 @@
     <string-array name="news_1_2_0">
         <item>Nytt design i Innstillinger: logo og versjon øverst, og hver del med ikon og beskrivelse</item>
         <item>Nyheter og Om er nå en del av Innstillinger</item>
-        <item>På telefonen vises valgene i hver del som kort</item>
+        <item>Alternativene på alle skjermene i Innstillinger vises som kort, på telefonen og på TV</item>
         <item>Nyheter viser et kort for hver versjon som kan utvides og skjules; den nyeste er utvidet</item>
         <item>På TV-en står tilbakepilen på innstillingsskjermene stille mens de glir inn</item>
         <item>På TV-ens startside begynner du på nytt fra første rad når du går ned etter å ha trykket Tilbake</item>

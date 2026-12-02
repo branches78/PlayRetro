@@ -3,7 +3,7 @@
     <string-array name="news_1_2_0">
         <item>Nowy wygląd Ustawień: logo i wersja u góry, a każda sekcja z ikoną i opisem</item>
         <item>Nowości i O aplikacji są teraz częścią Ustawień</item>
-        <item>Na telefonie opcje każdej sekcji są wyświetlane jako karty</item>
+        <item>Opcje wszystkich ekranów Ustawień są wyświetlane jako karty, w telefonie i na TV</item>
         <item>Nowości pokazują kartę dla każdej wersji, którą można rozwinąć i zwinąć; najnowsza jest rozwinięta</item>
         <item>Na telewizorze strzałka powrotu ekranów Ustawień stoi w miejscu, gdy wsuwają się ekrany</item>
         <item>Na ekranie głównym telewizora przejście w dół po naciśnięciu Wstecz zaczyna znowu od pierwszego rzędu</item>

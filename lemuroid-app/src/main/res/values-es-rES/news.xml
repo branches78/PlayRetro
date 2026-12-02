@@ -3,7 +3,7 @@
     <string-array name="news_1_2_0">
         <item>Nuevo diseño de Ajustes: el logo y la versión arriba, y cada sección con su icono y descripción</item>
         <item>Novedades y Acerca de ahora están dentro de Ajustes</item>
-        <item>En el teléfono, las opciones de cada sección se muestran en tarjetas</item>
+        <item>Las opciones de todas las pantallas de Ajustes se muestran en tarjetas, en el teléfono y en la TV</item>
         <item>Novedades muestra una tarjeta por versión que se despliega y se pliega; la más nueva aparece desplegada</item>
         <item>En la TV, la flecha para volver de las pantallas de Ajustes queda fija mientras entran deslizándose</item>
         <item>En Inicio de la TV, al bajar después de pulsar Atrás vuelves a empezar desde la primera fila</item>

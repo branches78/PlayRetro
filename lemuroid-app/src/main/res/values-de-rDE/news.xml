@@ -3,7 +3,7 @@
     <string-array name="news_1_2_0">
         <item>Neues Design der Einstellungen: Logo und Version oben, jeder Bereich mit Symbol und Beschreibung</item>
         <item>Neuigkeiten und Über sind jetzt Teil der Einstellungen</item>
-        <item>Auf dem Handy werden die Optionen jedes Bereichs als Karten angezeigt</item>
+        <item>Die Optionen aller Einstellungsbildschirme werden als Karten angezeigt, auf dem Handy und auf dem TV</item>
         <item>Neuigkeiten zeigt für jede Version eine Karte, die sich auf- und zuklappen lässt; die neueste ist aufgeklappt</item>
         <item>Auf dem Fernseher bleibt der Zurück-Pfeil der Einstellungsseiten stehen, während sie hereingleiten</item>
         <item>Auf dem Startbildschirm des Fernsehers beginnt man nach Zurück beim Herunterscrollen wieder in der ersten Zeile</item>

@@ -3,7 +3,7 @@
     <string-array name="news_1_2_0">
         <item>Novo design das Configurações: o logótipo e a versão no topo, e cada secção com o seu ícone e descrição</item>
         <item>Novidades e Acerca de passam a fazer parte das Configurações</item>
-        <item>No telemóvel, as opções de cada secção são mostradas em cartões</item>
+        <item>As opções de todos os ecrãs das Definições aparecem em cartões, no telemóvel e na TV</item>
         <item>Novidades mostra um cartão por versão que expande e recolhe; a mais recente abre expandida</item>
         <item>Na TV, a seta para voltar dos ecrãs das Configurações fica parada enquanto eles deslizam</item>
         <item>No Início da TV, ao descer depois de premir Voltar, recomeça a partir da primeira fila</item>

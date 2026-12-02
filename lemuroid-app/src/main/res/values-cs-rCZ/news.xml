@@ -3,7 +3,7 @@
     <string-array name="news_1_2_0">
         <item>Nový vzhled Nastavení: logo a verze nahoře a každá sekce s ikonou a popisem</item>
         <item>Novinky a O aplikaci jsou nyní součástí Nastavení</item>
-        <item>V telefonu se volby každé sekce zobrazují jako karty</item>
+        <item>Možnosti všech obrazovek Nastavení se zobrazují jako karty, v telefonu i na TV</item>
         <item>Novinky zobrazují kartu pro každou verzi, kterou lze rozbalit a sbalit; nejnovější je rozbalená</item>
         <item>Na televizi zůstává šipka zpět na obrazovkách Nastavení na místě, zatímco se obrazovky vysouvají</item>
         <item>Na domovské obrazovce televize začnete po stisknutí Zpět při posunu dolů znovu od první řady</item>
