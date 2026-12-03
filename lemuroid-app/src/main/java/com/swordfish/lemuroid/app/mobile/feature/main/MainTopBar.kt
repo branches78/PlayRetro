@@ -12,12 +12,6 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardActions
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowBack
-import androidx.compose.material.icons.automirrored.outlined.ViewList
-import androidx.compose.material.icons.filled.Search
-import androidx.compose.material.icons.outlined.CloudSync
-import androidx.compose.material.icons.outlined.GridView
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -44,6 +38,7 @@ import androidx.navigation.NavController
 import androidx.navigation.NavHostController
 import com.swordfish.lemuroid.R
 import com.swordfish.lemuroid.app.shared.about.PlayRetroLogo
+import com.swordfish.lemuroid.app.shared.icons.PlayRetroIcons
 import com.swordfish.lemuroid.app.shared.savesync.SaveSyncChanges
 import com.swordfish.lemuroid.app.shared.savesync.SaveSyncWork
 
@@ -118,7 +113,7 @@ fun LemuroidTopAppBar(
             ) {
                 IconButton(onClick = { navController.popBackStack() }) {
                     Icon(
-                        Icons.AutoMirrored.Filled.ArrowBack,
+                        PlayRetroIcons.ArrowBack,
                         stringResource(id = R.string.back),
                     )
                 }
@@ -167,7 +162,7 @@ fun LemuroidTopBarActions(
                 onClick = { SaveSyncWork.enqueueManualWork(context.applicationContext) },
             ) {
                 Icon(
-                    Icons.Outlined.CloudSync,
+                    PlayRetroIcons.CloudSync,
                     stringResource(R.string.save_sync),
                 )
             }
@@ -177,7 +172,7 @@ fun LemuroidTopBarActions(
                 onClick = { onSearchPressed() },
             ) {
                 Icon(
-                    Icons.Filled.Search,
+                    PlayRetroIcons.Search,
                     stringResource(R.string.title_search),
                 )
             }
@@ -219,7 +214,7 @@ private fun LemuroidSearchView(
                     .fillMaxSize()
                     .focusRequester(focusRequester),
             textStyle = MaterialTheme.typography.bodyMedium,
-            leadingIcon = { Icon(Icons.Default.Search, contentDescription = null) },
+            leadingIcon = { Icon(PlayRetroIcons.Search, contentDescription = null) },
             onValueChange = { onUpdateQueryString(it) },
             singleLine = true,
             keyboardActions =
@@ -246,12 +241,12 @@ private fun ViewModeToggle(
     IconButton(onClick = onToggle) {
         if (gridMode) {
             Icon(
-                Icons.AutoMirrored.Outlined.ViewList,
+                PlayRetroIcons.ViewList,
                 stringResource(R.string.games_view_mode_list),
             )
         } else {
             Icon(
-                Icons.Outlined.GridView,
+                PlayRetroIcons.GridView,
                 stringResource(R.string.games_view_mode_grid),
             )
         }

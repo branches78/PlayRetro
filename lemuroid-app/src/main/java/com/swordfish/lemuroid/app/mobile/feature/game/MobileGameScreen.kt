@@ -16,10 +16,6 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.layout.wrapContentHeight
 import androidx.compose.foundation.layout.wrapContentSize
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Height
-import androidx.compose.material.icons.filled.OpenInFull
-import androidx.compose.material.icons.filled.RotateLeft
 import androidx.compose.material3.Card
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
@@ -51,6 +47,7 @@ import androidx.constraintlayout.compose.ConstraintLayout
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import com.swordfish.lemuroid.app.shared.game.BaseGameScreenViewModel
 import com.swordfish.lemuroid.app.shared.game.viewmodel.GameViewModelTouchControls.Companion.MENU_LOADING_ANIMATION_MILLIS
+import com.swordfish.lemuroid.app.shared.icons.PlayRetroIcons
 import com.swordfish.lemuroid.app.shared.settings.HapticFeedbackMode
 import com.swordfish.lemuroid.lib.controller.ControllerConfig
 import com.swordfish.touchinput.controller.R
@@ -279,7 +276,7 @@ private fun MenuEditTouchControls(
                         .padding(8.dp),
                 verticalArrangement = Arrangement.spacedBy(8.dp),
             ) {
-                MenuEditTouchControlRow(Icons.Default.OpenInFull, "Scale", 0f) {
+                MenuEditTouchControlRow(PlayRetroIcons.OpenInFull, "Scale", 0f) {
                     Slider(
                         value = touchControllerSettings.scale,
                         onValueChange = {
@@ -289,7 +286,7 @@ private fun MenuEditTouchControls(
                         },
                     )
                 }
-                MenuEditTouchControlRow(Icons.Default.Height, "Horizontal Margin", 90f) {
+                MenuEditTouchControlRow(PlayRetroIcons.Height, "Horizontal Margin", 90f) {
                     Slider(
                         value = touchControllerSettings.marginX,
                         onValueChange = {
@@ -299,7 +296,7 @@ private fun MenuEditTouchControls(
                         },
                     )
                 }
-                MenuEditTouchControlRow(Icons.Default.Height, "Vertical Margin", 0f) {
+                MenuEditTouchControlRow(PlayRetroIcons.Height, "Vertical Margin", 0f) {
                     Slider(
                         value = touchControllerSettings.marginY,
                         onValueChange = {
@@ -310,7 +307,7 @@ private fun MenuEditTouchControls(
                     )
                 }
                 if (controllerConfig.allowTouchRotation) {
-                    MenuEditTouchControlRow(Icons.Default.RotateLeft, "Rotate", 0f) {
+                    MenuEditTouchControlRow(PlayRetroIcons.RotateLeft, "Rotate", 0f) {
                         Slider(
                             value = touchControllerSettings.rotation,
                             onValueChange = {

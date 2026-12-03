@@ -7,17 +7,6 @@ import android.net.Uri
 import android.widget.Toast
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.AppShortcut
-import androidx.compose.material.icons.filled.Clear
-import androidx.compose.material.icons.filled.Edit
-import androidx.compose.material.icons.filled.Favorite
-import androidx.compose.material.icons.filled.FavoriteBorder
-import androidx.compose.material.icons.filled.Image
-import androidx.compose.material.icons.filled.Memory
-import androidx.compose.material.icons.filled.PlayArrow
-import androidx.compose.material.icons.filled.RestartAlt
-import androidx.compose.material.icons.filled.Tune
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -29,6 +18,7 @@ import androidx.compose.ui.res.stringResource
 import com.swordfish.lemuroid.R
 import com.swordfish.lemuroid.app.mobile.feature.main.CustomNameDialog
 import com.swordfish.lemuroid.app.shared.GameInteractor
+import com.swordfish.lemuroid.app.shared.icons.PlayRetroIcons
 import com.swordfish.lemuroid.lib.core.CoreOptionsCache
 import com.swordfish.lemuroid.lib.library.GameSystem
 import com.swordfish.lemuroid.lib.library.db.entity.Game
@@ -90,49 +80,49 @@ fun GameActionsHost(
         GameActions(
             play =
                 GameAction(
-                    Icons.Default.PlayArrow,
+                    PlayRetroIcons.PlayArrow,
                     stringResource(if (hasBeenPlayed) R.string.game_context_menu_resume else R.string.game_context_menu_start),
                 ) { gameInteractor.onGamePlay(game) },
             restart =
-                GameAction(Icons.Default.RestartAlt, stringResource(R.string.game_context_menu_restart)) {
+                GameAction(PlayRetroIcons.RestartAlt, stringResource(R.string.game_context_menu_restart)) {
                     gameInteractor.onGameRestart(game)
                 }.takeIf { hasBeenPlayed },
             coreOptions =
-                GameAction(Icons.Default.Tune, stringResource(R.string.game_context_menu_core_options)) {
+                GameAction(PlayRetroIcons.Tune, stringResource(R.string.game_context_menu_core_options)) {
                     onOpenCoreOptions(game)
                 }.takeIf { coreConfigurable },
             // Same screen as "Configure core" ("Only this game" selected), where the core is the only option yet.
             selectCore =
-                GameAction(Icons.Default.Memory, stringResource(R.string.game_context_menu_select_core)) {
+                GameAction(PlayRetroIcons.Memory, stringResource(R.string.game_context_menu_select_core)) {
                     onOpenCoreOptions(game)
                 }.takeIf { canSelectCore(game) },
             favorite =
                 if (game.isFavorite) {
-                    GameAction(Icons.Default.Favorite, stringResource(R.string.game_context_menu_remove_from_favorites)) {
+                    GameAction(PlayRetroIcons.Favorite, stringResource(R.string.game_context_menu_remove_from_favorites)) {
                         gameInteractor.onFavoriteToggle(game, false)
                     }
                 } else {
-                    GameAction(Icons.Default.FavoriteBorder, stringResource(R.string.game_context_menu_add_to_favorites)) {
+                    GameAction(PlayRetroIcons.FavoriteBorder, stringResource(R.string.game_context_menu_add_to_favorites)) {
                         gameInteractor.onFavoriteToggle(game, true)
                     }
                 },
             customName =
                 if (game.customName != null) {
-                    GameAction(Icons.Default.Clear, stringResource(R.string.game_context_menu_remove_custom_name)) {
+                    GameAction(PlayRetroIcons.Close, stringResource(R.string.game_context_menu_remove_custom_name)) {
                         gameInteractor.onClearCustomName(game)
                     }
                 } else {
-                    GameAction(Icons.Default.Edit, stringResource(R.string.game_context_menu_add_custom_name)) {
+                    GameAction(PlayRetroIcons.Edit, stringResource(R.string.game_context_menu_add_custom_name)) {
                         showCustomNameDialog = true
                     }
                 },
             customCover =
                 if (game.customCoverUri != null) {
-                    GameAction(Icons.Default.Clear, stringResource(R.string.game_context_menu_remove_custom_artwork)) {
+                    GameAction(PlayRetroIcons.Close, stringResource(R.string.game_context_menu_remove_custom_artwork)) {
                         gameInteractor.onClearCustomCoverUri(game)
                     }
                 } else {
-                    GameAction(Icons.Default.Image, stringResource(R.string.game_context_menu_add_custom_artwork)) {
+                    GameAction(PlayRetroIcons.Image, stringResource(R.string.game_context_menu_add_custom_artwork)) {
                         // Many TVs (and some phones) have no app to pick images.
                         try {
                             imagePickerLauncher.launch("image/*")
@@ -142,7 +132,7 @@ fun GameActionsHost(
                     }
                 },
             shortcut =
-                GameAction(Icons.Default.AppShortcut, stringResource(R.string.game_context_menu_create_shortcut)) {
+                GameAction(PlayRetroIcons.AppShortcut, stringResource(R.string.game_context_menu_create_shortcut)) {
                     gameInteractor.onCreateShortcut(game)
                 }.takeIf { gameInteractor.supportShortcuts() },
         )

@@ -9,10 +9,6 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.outlined.HelpOutline
-import androidx.compose.material.icons.outlined.Description
-import androidx.compose.material.icons.outlined.Info
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
@@ -34,6 +30,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.swordfish.lemuroid.R
+import com.swordfish.lemuroid.app.shared.icons.PlayRetroIcons
 import com.swordfish.lemuroid.app.utils.android.settings.LocalSettingsFocusMemory
 import com.swordfish.lemuroid.app.utils.android.settings.SETTINGS_ITEM_CARDS_SPACING
 import com.swordfish.lemuroid.app.utils.android.settings.SettingsFocusItem
@@ -80,13 +77,13 @@ fun AboutContent(modifier: Modifier = Modifier) {
     val helpHtml = remember { buildHelpHtml(context) }
 
     InfoCardsColumn(modifier = modifier) {
-        InfoCard(Icons.Outlined.Info, stringResource(R.string.about_what_is_title)) {
+        InfoCard(PlayRetroIcons.Info, stringResource(R.string.about_what_is_title)) {
             Text(text = stringResource(R.string.about_what_is_text), style = MaterialTheme.typography.bodyMedium)
         }
-        InfoCard(Icons.AutoMirrored.Outlined.HelpOutline, stringResource(R.string.about_help_title)) {
+        InfoCard(PlayRetroIcons.Help, stringResource(R.string.about_help_title)) {
             HtmlText(text = helpHtml)
         }
-        InfoCard(Icons.Outlined.Description, stringResource(R.string.about_license_title)) {
+        InfoCard(PlayRetroIcons.Description, stringResource(R.string.about_license_title)) {
             Text(text = stringResource(R.string.about_license_text), style = MaterialTheme.typography.bodyMedium)
         }
     }

@@ -6,14 +6,6 @@ import android.widget.Toast
 import androidx.annotation.StringRes
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.padding
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.outlined.VolumeUp
-import androidx.compose.material.icons.outlined.AutoAwesome
-import androidx.compose.material.icons.outlined.Folder
-import androidx.compose.material.icons.outlined.Info
-import androidx.compose.material.icons.outlined.SportsEsports
-import androidx.compose.material.icons.outlined.Tune
-import androidx.compose.material.icons.outlined.Tv
 import androidx.compose.material3.Icon
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Text
@@ -42,6 +34,7 @@ import com.swordfish.lemuroid.app.shared.GameInteractor
 import com.swordfish.lemuroid.app.shared.about.AboutContent
 import com.swordfish.lemuroid.app.shared.about.AppLogoHeader
 import com.swordfish.lemuroid.app.shared.about.NewsContent
+import com.swordfish.lemuroid.app.shared.icons.PlayRetroIcons
 import com.swordfish.lemuroid.app.shared.library.LibraryIndexScheduler
 import com.swordfish.lemuroid.app.shared.report.DiagnosticReport
 import com.swordfish.lemuroid.app.tv.shared.TVHelper
@@ -72,38 +65,38 @@ enum class SettingsSection(
     val icon: ImageVector,
     val route: MainRoute,
 ) {
-    ROMS(R.string.roms, R.string.settings_description_category_roms, Icons.Outlined.Folder, MainRoute.SETTINGS_ROMS),
+    ROMS(R.string.roms, R.string.settings_description_category_roms, PlayRetroIcons.Folder, MainRoute.SETTINGS_ROMS),
     DISPLAY(
         R.string.settings_category_display,
         R.string.settings_description_category_display,
-        Icons.Outlined.Tv,
+        PlayRetroIcons.Tv,
         MainRoute.SETTINGS_DISPLAY,
     ),
     SOUND(
         R.string.settings_category_sound,
         R.string.settings_description_category_sound,
-        Icons.AutoMirrored.Outlined.VolumeUp,
+        PlayRetroIcons.VolumeUp,
         MainRoute.SETTINGS_SOUND,
     ),
     INPUT(
         R.string.settings_category_input,
         R.string.settings_description_category_input,
-        Icons.Outlined.SportsEsports,
+        PlayRetroIcons.SportsEsports,
         MainRoute.SETTINGS_INPUT,
     ),
     MISC(
         R.string.settings_category_misc,
         R.string.settings_description_category_misc,
-        Icons.Outlined.Tune,
+        PlayRetroIcons.Tune,
         MainRoute.SETTINGS_MISC,
     ),
     NEWS(
         R.string.settings_category_news,
         R.string.settings_description_category_news,
-        Icons.Outlined.AutoAwesome,
+        PlayRetroIcons.AutoAwesome,
         MainRoute.SETTINGS_NEWS,
     ),
-    ABOUT(R.string.title_about, R.string.settings_description_category_about, Icons.Outlined.Info, MainRoute.SETTINGS_ABOUT),
+    ABOUT(R.string.title_about, R.string.settings_description_category_about, PlayRetroIcons.Info, MainRoute.SETTINGS_ABOUT),
 }
 
 /**

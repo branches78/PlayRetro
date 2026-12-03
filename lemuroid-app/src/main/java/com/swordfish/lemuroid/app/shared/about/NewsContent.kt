@@ -5,10 +5,6 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.padding
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.KeyboardArrowDown
-import androidx.compose.material.icons.filled.KeyboardArrowUp
-import androidx.compose.material.icons.outlined.NewReleases
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -22,6 +18,7 @@ import androidx.compose.ui.res.stringArrayResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.swordfish.lemuroid.R
+import com.swordfish.lemuroid.app.shared.icons.PlayRetroIcons
 import com.swordfish.lemuroid.app.utils.android.settings.LocalSettingsFocusMemory
 
 /** A version of the app and what it brought (res/values/news.xml). */
@@ -63,13 +60,13 @@ fun NewsContent(modifier: Modifier = Modifier) {
             cards.forEachIndexed { index, cardItems ->
                 val first = index == 0
                 InfoCard(
-                    icon = if (first) Icons.Outlined.NewReleases else null,
+                    icon = if (first) PlayRetroIcons.NewReleases else null,
                     title = if (first) title else null,
                     trailing =
                         if (first) {
                             {
                                 Icon(
-                                    imageVector = if (isExpanded) Icons.Filled.KeyboardArrowUp else Icons.Filled.KeyboardArrowDown,
+                                    imageVector = if (isExpanded) PlayRetroIcons.KeyboardArrowUp else PlayRetroIcons.KeyboardArrowDown,
                                     contentDescription = null,
                                 )
                             }

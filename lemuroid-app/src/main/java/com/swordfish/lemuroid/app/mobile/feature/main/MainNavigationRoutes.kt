@@ -6,13 +6,6 @@ import androidx.compose.foundation.layout.Box
 import androidx.annotation.StringRes
 import androidx.compose.animation.AnimatedContentScope
 import androidx.compose.foundation.layout.PaddingValues
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Home
-import androidx.compose.material.icons.filled.Settings
-import androidx.compose.material.icons.filled.VideogameAsset
-import androidx.compose.material.icons.outlined.Home
-import androidx.compose.material.icons.outlined.Settings
-import androidx.compose.material.icons.outlined.VideogameAsset
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -24,6 +17,7 @@ import androidx.navigation.NavType
 import androidx.navigation.compose.composable
 import androidx.navigation.navArgument
 import com.swordfish.lemuroid.R
+import com.swordfish.lemuroid.app.shared.icons.PlayRetroIcons
 import com.swordfish.lemuroid.lib.library.db.entity.Game
 
 fun NavGraphBuilder.composable(
@@ -263,7 +257,7 @@ enum class MainNavigationRoutes(
     val selectedIcon: ImageVector,
     val unselectedIcon: ImageVector,
 ) {
-    HOME(MainRoute.HOME, R.string.title_home, Icons.Filled.Home, Icons.Outlined.Home),
-    SYSTEMS(MainRoute.SYSTEMS, R.string.title_consoles, Icons.Filled.VideogameAsset, Icons.Outlined.VideogameAsset),
-    SETTINGS(MainRoute.SETTINGS, R.string.title_settings, Icons.Filled.Settings, Icons.Outlined.Settings),
+    HOME(MainRoute.HOME, R.string.title_home, PlayRetroIcons.HomeFilled, PlayRetroIcons.Home),
+    SYSTEMS(MainRoute.SYSTEMS, R.string.title_consoles, PlayRetroIcons.VideogameAssetFilled, PlayRetroIcons.VideogameAsset),
+    SETTINGS(MainRoute.SETTINGS, R.string.title_settings, PlayRetroIcons.SettingsFilled, PlayRetroIcons.Settings),
 }

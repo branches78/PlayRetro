@@ -16,8 +16,6 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.wrapContentHeight
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.ListItemColors
@@ -39,6 +37,7 @@ import com.alorma.compose.settings.ui.SettingsMenuLink
 import com.alorma.compose.settings.ui.SettingsSlider
 import com.alorma.compose.settings.ui.SettingsSwitch
 import com.swordfish.lemuroid.R
+import com.swordfish.lemuroid.app.shared.icons.PlayRetroIcons
 import kotlin.math.roundToInt
 
 /**
@@ -220,7 +219,7 @@ fun LemuroidCardSettingsGroup(
 @Composable
 fun SettingsOpenArrow() {
     Icon(
-        imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
+        imageVector = PlayRetroIcons.KeyboardArrowRight,
         contentDescription = null,
     )
 }

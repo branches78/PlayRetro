@@ -2,9 +2,6 @@ package com.swordfish.lemuroid.app.mobile.shared.compose.ui
 
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.size
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Favorite
-import androidx.compose.material.icons.filled.FavoriteBorder
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconToggleButton
 import androidx.compose.material3.MaterialTheme
@@ -13,6 +10,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.swordfish.lemuroid.R
+import com.swordfish.lemuroid.app.shared.icons.PlayRetroIcons
 
 @Composable
 fun FavoriteToggle(
@@ -26,9 +24,9 @@ fun FavoriteToggle(
     ) {
         val image =
             if (isToggled) {
-                Icons.Default.Favorite
+                PlayRetroIcons.Favorite
             } else {
-                Icons.Default.FavoriteBorder
+                PlayRetroIcons.FavoriteBorder
             }
         Icon(
             image,

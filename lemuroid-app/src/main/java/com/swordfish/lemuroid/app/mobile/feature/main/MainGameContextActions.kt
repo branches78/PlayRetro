@@ -21,18 +21,6 @@ import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.AppShortcut
-import androidx.compose.material.icons.filled.Clear
-import androidx.compose.material.icons.filled.Edit
-import androidx.compose.material.icons.filled.Favorite
-import androidx.compose.material.icons.filled.FavoriteBorder
-import androidx.compose.material.icons.filled.Image
-import androidx.compose.material.icons.filled.Info
-import androidx.compose.material.icons.filled.Memory
-import androidx.compose.material.icons.filled.PlayArrow
-import androidx.compose.material.icons.filled.RestartAlt
-import androidx.compose.material.icons.filled.Tune
 import androidx.compose.material3.Divider
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
@@ -63,6 +51,7 @@ import com.swordfish.lemuroid.app.mobile.shared.compose.ui.LemuroidGameTexts
 import com.swordfish.lemuroid.app.mobile.shared.compose.ui.LemuroidSmallGameImage
 import com.swordfish.lemuroid.app.shared.details.canConfigureCore
 import com.swordfish.lemuroid.app.shared.details.canSelectCore
+import com.swordfish.lemuroid.app.shared.icons.PlayRetroIcons
 import com.swordfish.lemuroid.lib.library.db.entity.Game
 import timber.log.Timber
 
@@ -177,7 +166,7 @@ fun GameContextMenuContent(
                 stringResource(
                     id = if (hasBeenPlayed) R.string.game_context_menu_resume else R.string.game_context_menu_start,
                 ),
-            icon = Icons.Default.PlayArrow,
+            icon = PlayRetroIcons.PlayArrow,
             onClick = {
                 onGamePlay(selectedGame)
                 onDismiss()
@@ -186,7 +175,7 @@ fun GameContextMenuContent(
         if (hasBeenPlayed) {
             ContextActionEntry(
                 label = stringResource(id = R.string.game_context_menu_restart),
-                icon = Icons.Default.RestartAlt,
+                icon = PlayRetroIcons.RestartAlt,
                 onClick = {
                     onGameRestart(selectedGame)
                     onDismiss()
@@ -197,7 +186,7 @@ fun GameContextMenuContent(
         if (selectedGame.isFavorite) {
             ContextActionEntry(
                 label = stringResource(id = R.string.game_context_menu_remove_from_favorites),
-                icon = Icons.Default.FavoriteBorder,
+                icon = PlayRetroIcons.FavoriteBorder,
                 onClick = {
                     onFavoriteToggle(selectedGame, false)
                     onDismiss()
@@ -206,7 +195,7 @@ fun GameContextMenuContent(
         } else {
             ContextActionEntry(
                 label = stringResource(id = R.string.game_context_menu_add_to_favorites),
-                icon = Icons.Default.Favorite,
+                icon = PlayRetroIcons.Favorite,
                 onClick = {
                     onFavoriteToggle(selectedGame, true)
                     onDismiss()
@@ -217,7 +206,7 @@ fun GameContextMenuContent(
         if (shortcutSupported) {
             ContextActionEntry(
                 label = stringResource(id = R.string.game_context_menu_create_shortcut),
-                icon = Icons.Default.AppShortcut,
+                icon = PlayRetroIcons.AppShortcut,
                 onClick = {
                     onCreateShortcut(selectedGame)
                     onDismiss()
@@ -228,7 +217,7 @@ fun GameContextMenuContent(
         if (selectedGame.customName != null) {
             ContextActionEntry(
                 label = stringResource(id = R.string.game_context_menu_remove_custom_name),
-                icon = Icons.Default.Clear,
+                icon = PlayRetroIcons.Close,
                 onClick = {
                     onClearCustomName(selectedGame)
                     onDismiss()
@@ -237,7 +226,7 @@ fun GameContextMenuContent(
         } else {
             ContextActionEntry(
                 label = stringResource(id = R.string.game_context_menu_add_custom_name),
-                icon = Icons.Default.Edit,
+                icon = PlayRetroIcons.Edit,
                 onClick = {
                     showCustomNameDialog = true
                 },
@@ -247,7 +236,7 @@ fun GameContextMenuContent(
         if (selectedGame.customCoverUri != null) {
             ContextActionEntry(
                 label = stringResource(id = R.string.game_context_menu_remove_custom_artwork),
-                icon = Icons.Default.Clear,
+                icon = PlayRetroIcons.Close,
                 onClick = {
                     onClearCustomCoverUri(selectedGame)
                     onDismiss()
@@ -256,7 +245,7 @@ fun GameContextMenuContent(
         } else {
             ContextActionEntry(
                 label = stringResource(id = R.string.game_context_menu_add_custom_artwork),
-                icon = Icons.Default.Image,
+                icon = PlayRetroIcons.Image,
                 onClick = {
                     // Many TVs (and some phones) have no app to pick images.
                     try {
@@ -274,7 +263,7 @@ fun GameContextMenuContent(
         if (coreConfigurable) {
             ContextActionEntry(
                 label = stringResource(id = R.string.game_context_menu_core_options),
-                icon = Icons.Default.Tune,
+                icon = PlayRetroIcons.Tune,
                 onClick = {
                     onOpenCoreOptions(selectedGame)
                     onDismiss()
@@ -286,7 +275,7 @@ fun GameContextMenuContent(
         if (canSelectCore(selectedGame)) {
             ContextActionEntry(
                 label = stringResource(id = R.string.game_context_menu_select_core),
-                icon = Icons.Default.Memory,
+                icon = PlayRetroIcons.Memory,
                 onClick = {
                     onOpenCoreOptions(selectedGame)
                     onDismiss()
@@ -297,7 +286,7 @@ fun GameContextMenuContent(
         if (onOpenDetails != null) {
             ContextActionEntry(
                 label = stringResource(id = R.string.game_context_menu_open_details),
-                icon = Icons.Default.Info,
+                icon = PlayRetroIcons.Info,
                 onClick = {
                     onOpenDetails(selectedGame)
                     onDismiss()

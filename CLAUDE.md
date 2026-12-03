@@ -57,7 +57,7 @@ No se sincroniza con Lemuroid: el código es propio y va por su cuenta.
   graphic 1024×500). **Icono del lanzador:** mando negro con botones blancos sobre verde #00C64E
   (`lemuroid_launcher_foreground.xml`, `lemuroid_launcher_background`, PNG de `mipmap-*` y canal de TV), el de la
   primera versión del fork.
-- `applicationId`: `com.playretro.tv` (debug: `com.playretro.tv.debug`), versión `1.2.0` (`versionCode` 15; Play ya había usado el 1 en un borrador descartado). Los launchers muestran `launcher_name` (resValue por tipo de compilación: "PlayRetro Debug" en debug, "PlayRetro" en release) como nombre de la app y de `MainActivity` y `MainTVActivity` (el launcher de Google TV toma el de la app, no el de la actividad); el resto de la app usa `lemuroid_name`.
+- `applicationId`: `com.playretro.tv` (debug: `com.playretro.tv.debug`), versión `1.2.0` (`versionCode` 16; Play ya había usado el 1 en un borrador descartado). Los launchers muestran `launcher_name` (resValue por tipo de compilación: "PlayRetro Debug" en debug, "PlayRetro" en release) como nombre de la app y de `MainActivity` y `MainTVActivity` (el launcher de Google TV toma el de la app, no el de la actividad); el resto de la app usa `lemuroid_name`.
   Antes era `com.gamestation.tv`: es una app distinta para Android, así que la antigua hay que desinstalarla aparte
   y sus datos (partidas, ajustes, biblioteca) no pasan a la nueva.
 - Variante que se compila: **freeDynamicDebug** (sin librerías de Google; los cores se descargan al usarlos).
@@ -185,6 +185,11 @@ No se sincroniza con Lemuroid: el código es propio y va por su cuenta.
 - **Frecuencia de pantalla (móvil):** mientras hay un juego abierto se pide el modo de 60 Hz
   (`GameActivity.preferGameRefreshRate`): el emulador avanza un fotograma por refresco y en pantallas de 90/120 Hz
   adaptables el juego se aceleraba al tocar la pantalla.
+- **Iconos de la interfaz:** Material Symbols Rounded (repositorio `google/material-design-icons`, Apache 2.0), en
+  contorno salvo la pestaña o sección elegida, el favorito marcado y Jugar (relleno). En Compose,
+  `shared/icons/PlayRetroIcons.kt` (rutas de los vectores, cuadrícula de 960); en vistas, los `ic_*` de `res/drawable`.
+  Ya no se usa `material-icons-extended`. Para un icono nuevo, bajar su XML de
+  `symbols/android/<nombre>/materialsymbolsrounded/<nombre>_24px.xml` (o `_fill1_24px.xml`).
 - **Iconos de sistemas:** PNG del tema "FlatUI" de RetroArch (`retroarch-assets`, CC BY 4.0, crédito en `README.md`)
   en `retrograde-app-shared/src/main/res/drawable-nodpi/game_system_*.png`, sobre fondo oscuro de tarjeta.
 - **Opciones de cores:** Ajustes → Otros → Cores lista todos los sistemas (`CoresSelectionScreen.kt`) y cada uno abre

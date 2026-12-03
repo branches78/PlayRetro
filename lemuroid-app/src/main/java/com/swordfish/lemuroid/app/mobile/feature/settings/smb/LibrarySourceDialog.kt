@@ -10,9 +10,6 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.Dns
-import androidx.compose.material.icons.outlined.Folder
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -34,6 +31,7 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.swordfish.lemuroid.R
+import com.swordfish.lemuroid.app.shared.icons.PlayRetroIcons
 import com.swordfish.lemuroid.app.utils.android.PlayRetroButton
 import com.swordfish.lemuroid.lib.storage.smb.SmbConfigStore
 
@@ -63,14 +61,14 @@ fun LibrarySourceDialog(
                 )
                 SourceOption(
                     modifier = Modifier.focusRequester(firstOption),
-                    icon = Icons.Outlined.Folder,
+                    icon = PlayRetroIcons.Folder,
                     title = stringResource(R.string.library_source_local),
                     subtitle = stringResource(R.string.library_source_local_description),
                     selected = currentSource == SmbConfigStore.LibrarySource.LOCAL,
                     onClick = onLocalFolder,
                 )
                 SourceOption(
-                    icon = Icons.Outlined.Dns,
+                    icon = PlayRetroIcons.Dns,
                     title = stringResource(R.string.library_source_smb),
                     subtitle =
                         smbLabel?.let { stringResource(R.string.library_source_smb_in_use, it) }

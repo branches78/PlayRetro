@@ -26,9 +26,6 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowBack
-import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.Button
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -72,6 +69,7 @@ import com.swordfish.lemuroid.app.shared.details.GameDetailsViewModel
 import com.swordfish.lemuroid.app.shared.details.gameCleanTitle
 import com.swordfish.lemuroid.app.shared.details.gameRegion
 import com.swordfish.lemuroid.app.shared.details.gameSystemName
+import com.swordfish.lemuroid.app.shared.icons.PlayRetroIcons
 import com.swordfish.lemuroid.app.utils.games.GameCardSubtitle
 import com.swordfish.lemuroid.lib.library.db.entity.Game
 
@@ -161,9 +159,9 @@ fun GameDetailsScreen(
 
         // Back and search over the screenshot, below the status bar.
         Row(modifier = Modifier.fillMaxWidth().statusBarsPadding().padding(8.dp)) {
-            OverlayIconButton(Icons.AutoMirrored.Filled.ArrowBack, stringResource(R.string.back), onBack)
+            OverlayIconButton(PlayRetroIcons.ArrowBack, stringResource(R.string.back), onBack)
             Spacer(modifier = Modifier.weight(1f))
-            OverlayIconButton(Icons.Filled.Search, stringResource(R.string.title_search), onSearch)
+            OverlayIconButton(PlayRetroIcons.Search, stringResource(R.string.title_search), onSearch)
         }
     }
 }

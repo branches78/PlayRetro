@@ -1,6 +1,7 @@
 package com.swordfish.lemuroid.app.tv.settings
 
 import androidx.compose.ui.platform.LocalDensity
+import com.swordfish.lemuroid.app.shared.icons.PlayRetroIcons
 import kotlin.math.abs
 import androidx.compose.foundation.gestures.BringIntoViewSpec
 import androidx.compose.foundation.ExperimentalFoundationApi
@@ -8,8 +9,6 @@ import com.swordfish.lemuroid.app.utils.android.settings.LocalSettingsBack
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.foundation.layout.size
 import androidx.compose.material3.Icon
-import androidx.compose.material.icons.automirrored.filled.KeyboardArrowLeft
-import androidx.compose.material.icons.Icons
 import android.view.KeyEvent
 import androidx.compose.foundation.background
 import androidx.compose.foundation.focusGroup
@@ -204,7 +203,7 @@ fun TVSettingsBackArrow(
         exit = fadeOut(tween(BACK_ARROW_FADE_MS)),
     ) {
         Icon(
-            imageVector = Icons.AutoMirrored.Filled.KeyboardArrowLeft,
+            imageVector = PlayRetroIcons.KeyboardArrowLeft,
             contentDescription = null,
             tint = MaterialTheme.colorScheme.onSurfaceVariant,
             modifier = Modifier.size(SUB_SCREEN_ARROW_SIZE),
