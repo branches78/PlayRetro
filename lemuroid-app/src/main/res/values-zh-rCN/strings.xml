@@ -136,6 +136,7 @@
     <string name="shortcut_binding_update_title">关联 \"快捷方式 %1$s\"</string>
     <string name="shortcut_binding_update_description">按第一个按钮，然后按第二个按钮将组合绑定到您的\"%1$s\"</string>
     <string name="tv_search_results">游戏</string>
+    <string name="search_no_results">没有结果</string>
     <string name="tv_game_message_missing_gamepad">需要手柄才能玩。 请连接手柄。</string>
     <string name="game_interactory_busy">正在检查同步，请稍候</string>
     <string name="lemuroid_help_content"><![CDATA[        <b>&#8226;我如何使用 PlayRetro？</b><br/>

@@ -1,9 +1,6 @@
 package com.swordfish.lemuroid.app.mobile.feature.main
 
 import android.content.Context
-import androidx.compose.animation.AnimatedVisibility
-import androidx.compose.animation.fadeIn
-import androidx.compose.animation.fadeOut
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
@@ -50,6 +47,10 @@ fun MainTopBar(
     // Title drawn instead of a text (e.g. the name of the option whose values are shown).
     titleOverride: (@Composable () -> Unit)? = null,
     navController: NavHostController,
+    // Search box instead of the title: on the search screen, and over the screen the search was opened from.
+    searchOpen: Boolean,
+    onOpenSearch: () -> Unit,
+    onCloseSearch: () -> Unit,
     onUpdateQueryString: (String) -> Unit,
     onToggleGamesViewMode: () -> Unit,
     onToggleSystemsViewMode: () -> Unit,
@@ -61,6 +62,9 @@ fun MainTopBar(
         titleOverride = titleOverride,
         navController = navController,
         mainUIState = mainUIState,
+        searchOpen = searchOpen,
+        onOpenSearch = onOpenSearch,
+        onCloseSearch = onCloseSearch,
         onUpdateQueryString = onUpdateQueryString,
         onToggleGamesViewMode = onToggleGamesViewMode,
         onToggleSystemsViewMode = onToggleSystemsViewMode,
@@ -75,6 +79,9 @@ fun LemuroidTopAppBar(
     titleOverride: (@Composable () -> Unit)? = null,
     navController: NavController,
     mainUIState: MainViewModel.UiState,
+    searchOpen: Boolean,
+    onOpenSearch: () -> Unit,
+    onCloseSearch: () -> Unit,
     onUpdateQueryString: (String) -> Unit,
     onToggleGamesViewMode: () -> Unit,
     onToggleSystemsViewMode: () -> Unit,
@@ -85,7 +92,7 @@ fun LemuroidTopAppBar(
 
     TopAppBar(
         title = {
-            if (route == MainRoute.SEARCH) {
+            if (searchOpen) {
                 LemuroidSearchView(
                     mainUIState = mainUIState,
                     onUpdateQueryString = onUpdateQueryString,
@@ -106,12 +113,9 @@ fun LemuroidTopAppBar(
                 containerColor = topBarColor,
             ),
         navigationIcon = {
-            AnimatedVisibility(
-                visible = route.hasBackButton,
-                enter = fadeIn(),
-                exit = fadeOut(),
-            ) {
-                IconButton(onClick = { navController.popBackStack() }) {
+            // Without fading: while it faded out the arrow kept its place, and the logo moved left only afterwards.
+            if (route.hasBackButton || searchOpen) {
+                IconButton(onClick = { if (searchOpen) onCloseSearch() else navController.popBackStack() }) {
                     Icon(
                         PlayRetroIcons.ArrowBack,
                         stringResource(id = R.string.back),
@@ -122,11 +126,10 @@ fun LemuroidTopAppBar(
         actions = {
             LemuroidTopBarActions(
                 route = route,
+                searchOpen = searchOpen,
                 context = context,
                 saveSyncEnabled = mainUIState.saveSyncEnabled,
-                onSearchPressed = {
-                    navController.navigate(MainRoute.SEARCH.route) { launchSingleTop = true }
-                },
+                onSearchPressed = onOpenSearch,
                 operationsInProgress = mainUIState.operationInProgress,
                 gamesGridMode = mainUIState.gamesGridMode,
                 onToggleGamesViewMode = onToggleGamesViewMode,
@@ -140,6 +143,7 @@ fun LemuroidTopAppBar(
 @Composable
 fun LemuroidTopBarActions(
     route: MainRoute,
+    searchOpen: Boolean,
     context: Context,
     saveSyncEnabled: Boolean,
     operationsInProgress: Boolean,
@@ -150,10 +154,11 @@ fun LemuroidTopBarActions(
     onToggleSystemsViewMode: () -> Unit,
 ) {
     Row {
-        when (route) {
-            MainRoute.SYSTEMS -> ViewModeToggle(systemsGridMode, onToggleSystemsViewMode)
-            MainRoute.SYSTEM_GAMES -> ViewModeToggle(gamesGridMode, onToggleGamesViewMode)
-            else -> { }
+        // While searching over a screen, its own actions are hidden.
+        when {
+            searchOpen -> { }
+            route == MainRoute.SYSTEMS -> ViewModeToggle(systemsGridMode, onToggleSystemsViewMode)
+            route == MainRoute.SYSTEM_GAMES -> ViewModeToggle(gamesGridMode, onToggleGamesViewMode)
         }
         // Left of the search button, and only when there is something to sync and nothing running.
         val hasChanges = SaveSyncChanges.hasChanges.collectAsState().value
@@ -167,7 +172,8 @@ fun LemuroidTopBarActions(
                 )
             }
         }
-        if (route != MainRoute.SEARCH) {
+        // Searching games has nothing to do with the settings: no magnifier anywhere in that tab.
+        if (!searchOpen && route.root != MainRoute.SETTINGS) {
             IconButton(
                 onClick = { onSearchPressed() },
             ) {
@@ -215,6 +221,12 @@ private fun LemuroidSearchView(
                     .focusRequester(focusRequester),
             textStyle = MaterialTheme.typography.bodyMedium,
             leadingIcon = { Icon(PlayRetroIcons.Search, contentDescription = null) },
+            placeholder = {
+                Text(
+                    text = stringResource(R.string.game_page_search_suggestion),
+                    style = MaterialTheme.typography.bodyMedium,
+                )
+            },
             onValueChange = { onUpdateQueryString(it) },
             singleLine = true,
             keyboardActions =

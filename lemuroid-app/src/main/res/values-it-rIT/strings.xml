@@ -137,6 +137,7 @@
     <string name="shortcut_binding_update_title">Associa \"Scorciatoia %1$s\"</string>
     <string name="shortcut_binding_update_description">Premi il primo, poi il secondo pulsante per associare una combinazione sul tuo \"%1$s\"</string>
     <string name="tv_search_results">Giochi</string>
+    <string name="search_no_results">Nessun risultato</string>
     <string name="tv_game_message_missing_gamepad">I controller sono necessari per giocare. Si prega di collegarne uno.</string>
     <string name="game_interactory_busy">Verifica della sincronizzazione, attendere prego</string>
     <string name="game_interactor_notification_permission_required">Abilita le notifiche da Home per continuare</string>

@@ -136,6 +136,7 @@
     <string name="shortcut_binding_update_title">Συσχετισμός \"Συντόμευση %1$s\"</string>
     <string name="shortcut_binding_update_description">Πάτησε πρώτα και δεύτερο κουμπί για να συνδέσεις ένα combo στο \"%1$s\"</string>
     <string name="tv_search_results">Παιχνίδια</string>
+    <string name="search_no_results">Δεν βρέθηκαν αποτελέσματα</string>
     <string name="tv_game_message_missing_gamepad">Aπαιτείται σύνδεση με Gamepads απαιτείται για να παίξετε. Παρακαλώ συνδέστε ένα.</string>
     <string name="game_interactory_busy">Έλεγχος συγχρονισμού, περίμενε</string>
     <string name="lemuroid_help_content"><![CDATA[        <b>&#8226;Πώς μπορώ να χρησιμοποιήσω το PlayRetro?</b><br/>

@@ -88,4 +88,5 @@
     <string name="settings_description_category_about">Wat PlayRetro is, hulp en lisensie</string>
     <string name="news_card_expanded">Uitgevou</string>
     <string name="news_card_collapsed">Ingevou</string>
+    <string name="search_no_results">Geen resultate</string>
 </resources>

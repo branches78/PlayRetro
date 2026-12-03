@@ -136,6 +136,7 @@
     <string name="shortcut_binding_update_title">Verknüpfen Sie \"Verknüpfung %1$s\"</string>
     <string name="shortcut_binding_update_description">Drücken Sie die erste, dann die zweite Taste, um eine Kombo auf Ihre \"%1$s \" zu binden</string>
     <string name="tv_search_results">Spiele</string>
+    <string name="search_no_results">Keine Ergebnisse</string>
     <string name="tv_game_message_missing_gamepad">Controller sind zum Spielen erforderlich. Bitte eines verbinden.</string>
     <string name="game_interactory_busy">Synchronisierung wird geprüft, bitte warten</string>
     <string name="lemuroid_help_content"><![CDATA[        <b>&#8226;Wie verwende ich PlayRetro?</b><br/>

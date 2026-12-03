@@ -74,6 +74,7 @@
     <string name="tv_home_section_favorites">Preferits</string>
     <string name="tv_home_section_recents">Continua jugant</string>
     <string name="tv_search_results">Jocs</string>
+    <string name="search_no_results">Sense resultats</string>
     <string name="settings_category_display">Pantalla</string>
     <string name="settings_category_sound">So</string>
     <string name="settings_title_viewport_alignment">Alineació de la imatge</string>

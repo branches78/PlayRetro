@@ -130,6 +130,7 @@
     <string name="shortcut_binding_update_title">Asociază \"Scurtătură %1$s\"</string>
     <string name="shortcut_binding_update_description">Apăsați primul, apoi al doilea buton pentru a lega o combinație pe \"%1$s</string>
     <string name="tv_search_results">Jocuri</string>
+    <string name="search_no_results">Niciun rezultat</string>
     <string name="tv_game_message_missing_gamepad">Jocurile sunt necesare pentru a juca. Vă rugăm să conectați unul.</string>
     <string name="game_interactory_busy">Se verifică sincronizarea, te rugăm să aștepți</string>
     <string name="lemuroid_help_content"><![CDATA[        <b>&#8226;Cum folosesc PlayRetro?</b><br/>

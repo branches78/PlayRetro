@@ -26,7 +26,6 @@ class MainViewModel(appContext: Context, private val saveSyncManager: SaveSyncMa
     data class UiState(
         val operationInProgress: Boolean = false,
         val saveSyncEnabled: Boolean = false,
-        val displaySearch: Boolean = false,
         val searchQuery: String = "",
         val gamesGridMode: Boolean = true,
         val systemsGridMode: Boolean = true,
@@ -34,7 +33,6 @@ class MainViewModel(appContext: Context, private val saveSyncManager: SaveSyncMa
 
     private val sharedPreferences = SharedPreferencesHelper.getSharedPreferences(appContext)
 
-    private val currentRouteFlow = MutableStateFlow(MainRoute.HOME)
     private val saveSyncEnabledFlow = MutableStateFlow(false)
     private val operationInProgressFlow = PendingOperationsMonitor(appContext).anyOperationInProgress()
     private val searchQueryFlow = MutableStateFlow("")
@@ -57,17 +55,15 @@ class MainViewModel(appContext: Context, private val saveSyncManager: SaveSyncMa
     private fun buildStateFlow(): StateFlow<UiState> {
         val combinedFlows =
             combine(
-                currentRouteFlow,
                 saveSyncEnabledFlow,
                 operationInProgressFlow,
                 searchQueryFlow,
-                // Both view modes in one flow: combine takes at most five typed flows.
-                combine(gamesGridModeFlow, systemsGridModeFlow) { games, systems -> games to systems },
-            ) { currentRoute, saveSyncEnabled, operationInProgress, searchQuery, (gamesGridMode, systemsGridMode) ->
+                gamesGridModeFlow,
+                systemsGridModeFlow,
+            ) { saveSyncEnabled, operationInProgress, searchQuery, gamesGridMode, systemsGridMode ->
                 UiState(
                     operationInProgress = operationInProgress,
                     saveSyncEnabled = saveSyncEnabled,
-                    displaySearch = currentRoute == MainRoute.SEARCH,
                     searchQuery = searchQuery,
                     gamesGridMode = gamesGridMode,
                     systemsGridMode = systemsGridMode,
@@ -82,11 +78,9 @@ class MainViewModel(appContext: Context, private val saveSyncManager: SaveSyncMa
             )
     }
 
-    fun changeRoute(currentRoute: MainRoute) {
-        val current = saveSyncManager.isSupported() && saveSyncManager.isConfigured()
-        saveSyncEnabledFlow.value = current
-
-        currentRouteFlow.value = currentRoute
+    // Checked again on every screen change: the sync can be configured in the settings.
+    fun refreshSaveSyncEnabled() {
+        saveSyncEnabledFlow.value = saveSyncManager.isSupported() && saveSyncManager.isConfigured()
     }
 
     fun changeQueryString(newSearchQuery: String) {

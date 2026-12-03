@@ -12,7 +12,7 @@ plugins {
 
 android {
     defaultConfig {
-        versionCode = 16
+        versionCode = 17
         // App version is independent from CORES_VERSION in CoreUpdaterImpl (LemuroidCores tag).
         versionName = "1.2.0"
         applicationId = "com.playretro.tv"

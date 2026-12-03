@@ -136,6 +136,7 @@
     <string name="shortcut_binding_update_title">Пов\'язати \"Shortcut %1$s\"</string>
     <string name="shortcut_binding_update_description">Натисніть першою, а потім другу кнопку, щоб пов\'язати комбо на вашому \"%1$s\"</string>
     <string name="tv_search_results">Ігри</string>
+    <string name="search_no_results">Немає результатів</string>
     <string name="tv_game_message_missing_gamepad">Для гри потрібен ґеймпад. Будь ласка, під\'єднайте його.</string>
     <string name="game_interactory_busy">Перевірка синхронізації, зачекайте</string>
     <string name="game_interactor_notification_permission_required">Будь ласка, увімкніть сповіщення з Головної, щоб продовжити</string>

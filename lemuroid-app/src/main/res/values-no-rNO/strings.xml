@@ -136,6 +136,7 @@
     <string name="shortcut_binding_update_title">Assosiert \"Snarvei %1$s\"</string>
     <string name="shortcut_binding_update_description">Trykk først og så andre-knappen for å binde en combo på din \"%1$s\"</string>
     <string name="tv_search_results">Spill</string>
+    <string name="search_no_results">Ingen resultater</string>
     <string name="tv_game_message_missing_gamepad">Spillkontroller er påkrevd for å spille. Vennligst koble til en.</string>
     <string name="game_interactory_busy">Kontrollerer synkronisering, vent litt</string>
     <string name="lemuroid_help_content"><![CDATA[        <b>&#8226;Hvordan bruker jeg PlayRetro?</b><br/>

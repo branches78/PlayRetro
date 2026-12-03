@@ -136,6 +136,7 @@
     <string name="shortcut_binding_update_title">\"Kısayol %1$s\" ile ilişkilendirilmiş</string>
     <string name="shortcut_binding_update_description">\"%1$s\" karakterinize bir kombo atamak için önce birinci, sonra ikinci düğmeye basın</string>
     <string name="tv_search_results">Oyunlar</string>
+    <string name="search_no_results">Sonuç bulunamadı</string>
     <string name="tv_game_message_missing_gamepad">Gamepad\'ler oynamak için gerekli. Lütfen birini bağlayın.</string>
     <string name="game_interactory_busy">Eşitleme denetleniyor, lütfen bekle</string>
     <string name="lemuroid_help_content"><![CDATA[        <b>&#8226;PlayRetro\'i nasıl kullanırım?</b><br/>

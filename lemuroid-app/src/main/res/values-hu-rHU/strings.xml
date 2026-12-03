@@ -151,4 +151,5 @@
     <string name="settings_description_category_about">Mi a PlayRetro, súgó és licenc</string>
     <string name="news_card_expanded">Kibontva</string>
     <string name="news_card_collapsed">Összecsukva</string>
+    <string name="search_no_results">Nincs találat</string>
 </resources>

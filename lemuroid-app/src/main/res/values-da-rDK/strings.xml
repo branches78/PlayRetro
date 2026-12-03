@@ -136,6 +136,7 @@
     <string name="shortcut_binding_update_title">Tilknyt \"Genvej %1$s\"</string>
     <string name="shortcut_binding_update_description">Tryk på den første, derefter anden knap for at binde en combo på din \"%1$s\"</string>
     <string name="tv_search_results">Spil</string>
+    <string name="search_no_results">Ingen resultater</string>
     <string name="tv_game_message_missing_gamepad">Gamepads er påkrævet for at spille. Tilslut venligst en.</string>
     <string name="game_interactory_busy">Kontrollerer synkronisering, vent venligst</string>
     <string name="lemuroid_help_content"><![CDATA[        <b>&#8226;Hvordan bruger jeg PlayRetro?</b><br/>

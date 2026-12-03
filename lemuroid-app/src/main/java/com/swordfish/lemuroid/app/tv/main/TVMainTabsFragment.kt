@@ -128,8 +128,12 @@ class TVMainTabsFragment : Fragment(R.layout.fragment_tv_main_tabs) {
         val searchOrb = view.findViewById<View>(R.id.tv_search_orb)
         val returningToContent = contentHadFocus
         contentHadFocus = false
+        val returningToSearchOrb = searchOrbHadFocus
+        searchOrbHadFocus = false
         view.post {
-            if (returningToContent) {
+            if (returningToSearchOrb) {
+                keepFocusOnSearchOrb(view, searchOrb)
+            } else if (returningToContent) {
                 focusContent()
                 view.postDelayed({ focusTabIfNothingFocused(searchOrb) }, CONTENT_FOCUS_WAIT_MS)
             } else {
@@ -218,17 +222,49 @@ class TVMainTabsFragment : Fragment(R.layout.fragment_tv_main_tabs) {
         }
     }
 
+    /**
+     * Back from the search, the search orb gets the focus back. Home is built again meanwhile and its rows took it, so
+     * for a moment the focus is put back on the orb whenever it goes to the content.
+     */
+    private fun keepFocusOnSearchOrb(
+        view: View,
+        searchOrb: View,
+    ) {
+        searchOrb.requestFocus()
+        val content = getContentView() ?: return
+        val listener =
+            ViewTreeObserver.OnGlobalFocusChangeListener { _, newFocus ->
+                if (newFocus != null && isDescendant(content, newFocus)) searchOrb.requestFocus()
+            }
+        searchOrbFocusKeeper = listener
+        view.viewTreeObserver.addOnGlobalFocusChangeListener(listener)
+        view.postDelayed({ stopKeepingFocusOnSearchOrb() }, CONTENT_FOCUS_WAIT_MS)
+    }
+
+    private var searchOrbFocusKeeper: ViewTreeObserver.OnGlobalFocusChangeListener? = null
+
+    private fun stopKeepingFocusOnSearchOrb() {
+        val listener = searchOrbFocusKeeper ?: return
+        searchOrbFocusKeeper = null
+        view?.viewTreeObserver?.removeOnGlobalFocusChangeListener(listener)
+    }
+
     /** Whether the content had the focus when this screen was covered by another one (e.g. the details of a game). */
     private var contentHadFocus = false
+
+    /** Whether the search orb had the focus when this screen was covered by the search. */
+    private var searchOrbHadFocus = false
 
     override fun onPause() {
         // Read here and not when the view is destroyed: by then the new screen has already taken the focus.
         contentHadFocus = getContentView()?.hasFocus() == true
+        searchOrbHadFocus = view?.findViewById<View>(R.id.tv_search_orb)?.hasFocus() == true
         super.onPause()
     }
 
     override fun onDestroyView() {
         view?.viewTreeObserver?.removeOnGlobalFocusChangeListener(settingsPreloadFocusListener)
+        stopKeepingFocusOnSearchOrb()
         pillAnimator?.cancel()
         pillAnimator = null
         tabPill = null

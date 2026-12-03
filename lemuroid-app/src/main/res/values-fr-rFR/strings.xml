@@ -136,6 +136,7 @@
     <string name="shortcut_binding_update_title">Associer \"Raccourci %1$s\"</string>
     <string name="shortcut_binding_update_description">Appuyez sur le premier, puis sur le deuxième bouton pour lier une combinaison sur votre «%1$s»</string>
     <string name="tv_search_results">Jeux</string>
+    <string name="search_no_results">Aucun résultat</string>
     <string name="tv_game_message_missing_gamepad">Les manettes sont nécessaires pour jouer. Veuillez en connecter une.</string>
     <string name="game_interactory_busy">Vérification de la synchronisation, veuillez patienter</string>
     <string name="lemuroid_help_content"><![CDATA[        <b>&#8226;Comment utiliser PlayRetro?</b><br/>

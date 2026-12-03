@@ -136,6 +136,7 @@
     <string name="shortcut_binding_update_title">Associera \"Genväg %1$s\"</string>
     <string name="shortcut_binding_update_description">Tryck på den första, och sedan på den andra knappen för att binda en combo på din \"%1$s\"</string>
     <string name="tv_search_results">Spel</string>
+    <string name="search_no_results">Inga resultat</string>
     <string name="tv_game_message_missing_gamepad">En handkontroll krävs för att spela. Vänligen anslut en.</string>
     <string name="game_interactory_busy">Kontrollerar synkronisering, vänta</string>
     <string name="game_interactor_notification_permission_required">Aktivera aviseringar från Hem för att fortsätta</string>

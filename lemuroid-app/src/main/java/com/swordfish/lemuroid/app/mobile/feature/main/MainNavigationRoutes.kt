@@ -236,9 +236,10 @@ enum class MainRoute(
 
     val root = root()
 
-    // Search and the details of a game have no tab of their own, so they go back to the screen they were opened from.
+    // The details of a game have no tab of their own, so they go back to the screen they were opened from. The search
+    // shows its back arrow by itself (see MainTopBar).
     val hasBackButton: Boolean
-        get() = parent != null || this == SEARCH || this == GAME_DETAILS
+        get() = parent != null || this == GAME_DETAILS
 
     private fun root(): MainRoute {
         return parent?.root() ?: this

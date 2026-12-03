@@ -227,4 +227,5 @@
     <string name="settings_description_category_about">מה זה PlayRetro, עזרה ורישיון</string>
     <string name="news_card_expanded">מורחב</string>
     <string name="news_card_collapsed">מכווץ</string>
+    <string name="search_no_results">אין תוצאות</string>
 </resources>

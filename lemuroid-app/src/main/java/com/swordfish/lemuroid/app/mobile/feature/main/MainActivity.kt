@@ -11,6 +11,7 @@ import android.content.Intent
 import android.graphics.Color
 import android.os.Bundle
 import androidx.activity.SystemBarStyle
+import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
@@ -25,6 +26,8 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
@@ -174,7 +177,7 @@ class MainActivity : RetrogradeComponentActivity(), BusyActivity {
             val choiceHost = remember(navController) { SettingsChoiceHost { navController.navigateToRoute(MainRoute.SETTINGS_CHOICE) } }
 
             LaunchedEffect(currentRoute) {
-                mainViewModel.changeRoute(currentRoute)
+                mainViewModel.refreshSaveSyncEnabled()
             }
 
             val selectedGameState =
@@ -214,17 +217,68 @@ class MainActivity : RetrogradeComponentActivity(), BusyActivity {
                     .collectAsState(MainViewModel.UiState())
                     .value
 
+            // The search opens over the current screen (the id of its back stack entry): the top bar shows the search
+            // box and the screen stays below it until the first results, which open the search screen. Emptying the
+            // box there goes back to that screen, still searching.
+            var searchOverEntryId by rememberSaveable { mutableStateOf<String?>(null) }
+            val currentEntryId = navBackStackEntry.value?.id
+            val searchOverScreen = searchOverEntryId != null && searchOverEntryId == currentEntryId
+            val searchOpen = searchOverScreen || currentRoute == MainRoute.SEARCH
+            // Of the activity, not of the search screen: the results are ready before that screen opens.
+            val searchViewModel: SearchViewModel = viewModel(factory = SearchViewModel.Factory(retrogradeDb))
+            val searchState = searchViewModel.searchState.collectAsState(SearchViewModel.UIState.Idle).value
+            val searchQuery = mainUIState.searchQuery
+            val openSearch = {
+                mainViewModel.changeQueryString("")
+                // At once: the text of the main state arrives a frame later, and the previous one could open the
+                // results of the last search.
+                searchViewModel.queryString.value = ""
+                searchOverEntryId = navController.currentBackStackEntry?.id
+            }
+            val closeSearch = {
+                searchOverEntryId = null
+                if (currentRoute == MainRoute.SEARCH) navController.popBackStack()
+            }
+
+            LaunchedEffect(searchQuery) {
+                searchViewModel.queryString.value = searchQuery
+            }
+            LaunchedEffect(searchOverScreen, searchState, searchQuery) {
+                val query = searchViewModel.queryString.value
+                if (searchOverScreen && query.isNotEmpty() && searchState == SearchViewModel.UIState.Ready) {
+                    navController.navigate(MainRoute.SEARCH.route) { launchSingleTop = true }
+                }
+            }
+            // Never an empty search screen: without text it goes back to the screen below (searching over it, if the
+            // search was opened from there).
+            LaunchedEffect(currentRoute, searchQuery) {
+                if (currentRoute == MainRoute.SEARCH && searchQuery.isEmpty()) {
+                    navController.popBackStack()
+                }
+            }
+            // Leaving the screen the search was opened over (e.g. another tab) closes it, but not the details of a
+            // game opened from the results.
+            LaunchedEffect(currentEntryId) {
+                val searchedEntryId = searchOverEntryId ?: return@LaunchedEffect
+                val searchInBackStack =
+                    runCatching { navController.getBackStackEntry(MainRoute.SEARCH.route) }.isSuccess
+                if (currentEntryId != searchedEntryId && !searchInBackStack) searchOverEntryId = null
+            }
+
             Scaffold(
                 topBar = {
                     // The details of a game are immersive: their screenshot goes up to the top of the screen and
-                    // they draw the back and search buttons over it.
-                    if (currentRoute == MainRoute.GAME_DETAILS) return@Scaffold
+                    // they draw the back and search buttons over it. The search box goes over them.
+                    if (currentRoute == MainRoute.GAME_DETAILS && !searchOverScreen) return@Scaffold
                     MainTopBar(
                         currentRoute = currentRoute,
                         titleOverrideId = currentSystemTitleId,
                         titleOverride = choiceHost.request?.title?.takeIf { currentRoute == MainRoute.SETTINGS_CHOICE },
                         navController = navController,
                         mainUIState = mainUIState,
+                        searchOpen = searchOpen,
+                        onOpenSearch = openSearch,
+                        onCloseSearch = closeSearch,
                         onUpdateQueryString = { mainViewModel.changeQueryString(it) },
                         onToggleGamesViewMode = { mainViewModel.toggleGamesViewMode() },
                         onToggleSystemsViewMode = { mainViewModel.toggleSystemsViewMode() },
@@ -287,7 +341,7 @@ class MainActivity : RetrogradeComponentActivity(), BusyActivity {
                                     ),
                                 gameInteractor = gameInteractor,
                                 onBack = { navController.popBackStack() },
-                                onSearch = { navController.navigate(MainRoute.SEARCH.route) { launchSingleTop = true } },
+                                onSearch = openSearch,
                                 onOpenCoreOptions = { game -> navController.navigateToCoreOptions(game.systemId, game.id) },
                                 onOpenGame = { game -> navController.navigateToGameDetails(game) },
                             )
@@ -303,15 +357,10 @@ class MainActivity : RetrogradeComponentActivity(), BusyActivity {
                         composable(MainRoute.SEARCH) { entry ->
                             SearchScreen(
                                 modifier = Modifier.padding(entry.stablePadding(padding, navBackStackEntry.value)),
-                                viewModel =
-                                    viewModel(
-                                        factory = SearchViewModel.Factory(retrogradeDb),
-                                    ),
-                                searchQuery = mainUIState.searchQuery,
+                                viewModel = searchViewModel,
                                 onGameClick = onGameClick,
                                 onGameLongClick = onGameLongClick,
                                 onGameFavoriteToggle = onGameFavoriteToggle,
-                                onResetSearchQuery = { mainViewModel.changeQueryString("") },
                             )
                         }
                         composable(MainRoute.SYSTEMS) {
@@ -469,6 +518,8 @@ class MainActivity : RetrogradeComponentActivity(), BusyActivity {
                             }
                         }
                     }
+                    // After the NavHost, so Back reaches them before the navigation.
+                    BackHandler(enabled = searchOpen) { closeSearch() }
                 }
             }
 

@@ -12,12 +12,7 @@ import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.saveable.rememberSaveable
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
@@ -32,41 +27,26 @@ import com.swordfish.lemuroid.lib.library.db.entity.Game
 @Composable
 fun SearchScreen(
     modifier: Modifier = Modifier,
+    // The one of the activity, which also gets the text of the search box (see MainActivity).
     viewModel: SearchViewModel,
-    searchQuery: String,
     onGameClick: (Game) -> Unit,
     onGameLongClick: (Game) -> Unit,
     onGameFavoriteToggle: (Game, Boolean) -> Unit,
-    onResetSearchQuery: () -> Unit,
 ) {
     val searchState = viewModel.searchState.collectAsState(SearchViewModel.UIState.Idle)
     val searchGames = viewModel.searchResults.collectAsLazyPagingItems()
     // Kept outside the results, which are not shown for a moment when coming back from the details of a game.
     val listState = rememberLazyListState()
 
-    // A new search starts empty, but back from the details of a game the search and its results are kept.
-    var queryReset by rememberSaveable { mutableStateOf(false) }
-    LaunchedEffect(Unit) {
-        if (!queryReset) {
-            onResetSearchQuery()
-            queryReset = true
-        }
-    }
-
-    LaunchedEffect(key1 = searchQuery) {
-        viewModel.queryString.value = searchQuery
-    }
-
     AnimatedContent(
         targetState = searchState.value,
         label = "SearchContent",
-        // The results replace the suggestion at once, without fading.
+        // The results replace each other at once, without fading.
         transitionSpec = { EnterTransition.None togetherWith ExitTransition.None },
     ) { state ->
         when {
-            state == SearchViewModel.UIState.Idle -> {
-                SearchEmptyView(modifier, stringResource(R.string.game_page_search_suggestion))
-            }
+            // Only for a moment: with an empty box the search goes back to the screen it was opened over.
+            state == SearchViewModel.UIState.Idle -> { }
 
             state == SearchViewModel.UIState.Loading -> {
                 SearchLoadingView(modifier)
@@ -74,7 +54,7 @@ fun SearchScreen(
 
             state == SearchViewModel.UIState.Ready && searchGames.itemCount == 0 &&
                 searchGames.loadState.refresh is LoadState.NotLoading -> {
-                SearchEmptyView(modifier, stringResource(id = R.string.empty_view_default))
+                SearchEmptyView(modifier, stringResource(id = R.string.search_no_results))
             }
 
             else -> {

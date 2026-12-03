@@ -136,6 +136,7 @@
     <string name="shortcut_binding_update_title">Vincular \"Atalho %1$s\"</string>
     <string name="shortcut_binding_update_description">Pressione o primeiro e depois o segundo botão para configurar um combo no seu \"%1$s\"</string>
     <string name="tv_search_results">Jogos</string>
+    <string name="search_no_results">Nenhum resultado</string>
     <string name="tv_game_message_missing_gamepad">Controles são necessários para jogar. Por favor, conecte um.</string>
     <string name="game_interactory_busy">Verificando sincronização, aguarde</string>
     <string name="lemuroid_help_content"><![CDATA[        <b>&#8226;Como eu uso o PlayRetro?</b><br/>

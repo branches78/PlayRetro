@@ -1,41 +1,40 @@
 package com.swordfish.lemuroid.app.utils.android.settings
 
-import androidx.compose.ui.focus.focusProperties
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.CompositionLocalProvider
-import androidx.compose.material3.LocalContentColor
-import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.wrapContentHeight
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Icon
+import androidx.compose.material3.ListItem
 import androidx.compose.material3.ListItemColors
 import androidx.compose.material3.ListItemDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedCard
 import androidx.compose.material3.ProvideTextStyle
 import androidx.compose.material3.Surface
+import androidx.compose.material3.Switch
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.colorResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.alorma.compose.settings.storage.base.SettingValueState
-import com.alorma.compose.settings.ui.SettingsMenuLink
 import com.alorma.compose.settings.ui.SettingsSlider
-import com.alorma.compose.settings.ui.SettingsSwitch
 import com.swordfish.lemuroid.R
 import com.swordfish.lemuroid.app.shared.icons.PlayRetroIcons
 import kotlin.math.roundToInt
@@ -78,18 +77,25 @@ fun LemuroidSettingsSwitch(
 ) {
     SettingsFocusItem(enabled) { onFocusItemClicked ->
         BrandGreenFills {
-            SettingsSwitch(
+            val update: (Boolean) -> Unit = {
+                onFocusItemClicked()
+                state.value = it
+                onCheckedChange(it)
+            }
+            // The whole row toggles; the switch only shows the value (it would be a second focus stop otherwise).
+            SettingsTile(
+                modifier =
+                    Modifier.toggleable(
+                        value = state.value,
+                        enabled = enabled,
+                        role = Role.Switch,
+                        onValueChange = update,
+                    ),
                 enabled = enabled,
-                state = state.value,
                 icon = icon,
                 title = title,
                 subtitle = subtitle,
-                onCheckedChange = {
-                    onFocusItemClicked()
-                    state.value = it
-                    onCheckedChange(it)
-                },
-                colors = lemuroidSettingsColor(enabled),
+                trailing = { Switch(checked = state.value, onCheckedChange = null, enabled = enabled) },
             )
         }
     }
@@ -110,51 +116,46 @@ fun LemuroidSettingsMenuLink(
             onFocusItemClicked()
             onClick()
         }
-        if (action == null) {
-            SettingsMenuLink(
-                enabled = enabled,
-                icon = icon,
-                title = title,
-                subtitle = subtitle,
-                onClick = click,
-                colors = lemuroidSettingsColor(enabled),
-            )
-            return@SettingsFocusItem
-        }
-        // The action goes outside the tile, centered: with three lines of text, the tile puts it at the top.
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            SettingsMenuLink(
-                modifier = Modifier.weight(1f),
-                enabled = enabled,
-                icon = icon,
-                title = title,
-                subtitle = subtitle,
-                onClick = click,
-                colors = lemuroidSettingsColor(enabled),
-            )
-            val colors = lemuroidSettingsColor(enabled)
-            Box(
-                modifier =
-                    Modifier
-                        // Only the tile takes the focus; tapping the action does the same.
-                        .focusProperties { canFocus = false }
-                        .clickable(
-                            enabled = enabled,
-                            interactionSource = remember { MutableInteractionSource() },
-                            indication = null,
-                            onClick = click,
-                        )
-                        .padding(end = ACTION_END_PADDING),
-            ) {
-                CompositionLocalProvider(
-                    LocalContentColor provides if (enabled) colors.trailingIconColor else colors.disabledTrailingIconColor,
-                ) { action() }
-            }
-        }
+        SettingsTile(
+            modifier = Modifier.clickable(enabled = enabled, onClick = click),
+            enabled = enabled,
+            icon = icon,
+            title = title,
+            subtitle = subtitle,
+            trailing = action,
+        )
     }
 }
 
-private val ACTION_END_PADDING = 24.dp
+/**
+ * Row of an option: a Material 3 list item with the icon and the trailing content (switch, arrow) vertically centered.
+ * With a description of two lines the list item becomes "three-line" and puts them at the top of the row instead.
+ */
+@Composable
+private fun SettingsTile(
+    modifier: Modifier,
+    enabled: Boolean,
+    icon: (@Composable () -> Unit)?,
+    title: @Composable () -> Unit,
+    subtitle: (@Composable () -> Unit)?,
+    trailing: (@Composable () -> Unit)? = null,
+) {
+    // As tall as its texts, so the icon and the trailing content can fill that height and center inside it.
+    val height = if (icon != null || trailing != null) Modifier.height(IntrinsicSize.Min) else Modifier
+    ListItem(
+        headlineContent = title,
+        modifier = Modifier.fillMaxWidth().then(height).then(modifier),
+        supportingContent = subtitle,
+        leadingContent = icon?.let { { CenteredSlot(it) } },
+        trailingContent = trailing?.let { { CenteredSlot(it) } },
+        colors = lemuroidSettingsColor(enabled),
+    )
+}
+
+@Composable
+private fun CenteredSlot(content: @Composable () -> Unit) {
+    Box(modifier = Modifier.fillMaxHeight(), contentAlignment = Alignment.Center) { content() }
+}
 
 @Composable
 fun LemuroidSettingsGroup(

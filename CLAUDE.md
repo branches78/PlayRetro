@@ -40,7 +40,7 @@ No se sincroniza con Lemuroid: el código es propio y va por su cuenta.
   - Compilar con `JAVA_HOME=C:\Users\Ricardo\.jdks\jbr-21.0.11` (el JDK de Android Studio es Java 25, demasiado nuevo
     para Gradle 8.10.2): `./gradlew --no-daemon :lemuroid-app:assembleFreeDynamicDebug`
   - SDK en `D:\Aplicaciones\AndroidSDK` (`local.properties`, no se sube al repositorio).
-  - Tras cada compilación autorizada, instalar **solo en la TV** (BuzzTV, `192.168.1.6:5555`) con
+  - Tras cada compilación autorizada, instalar **solo en la TV** (BuzzTV, modelo adb `G_Series`; su IP cambia con el router nuevo: buscarla con `..\Tools\find-tv.ps1 -LastIp <última>`, que la deja conectada e imprime `ip:5555`) con
     `adb install -r`, **sin abrir la app**. En el teléfono la instala el usuario.
 
 ## Datos del proyecto
@@ -57,7 +57,7 @@ No se sincroniza con Lemuroid: el código es propio y va por su cuenta.
   graphic 1024×500). **Icono del lanzador:** mando negro con botones blancos sobre verde #00C64E
   (`lemuroid_launcher_foreground.xml`, `lemuroid_launcher_background`, PNG de `mipmap-*` y canal de TV), el de la
   primera versión del fork.
-- `applicationId`: `com.playretro.tv` (debug: `com.playretro.tv.debug`), versión `1.2.0` (`versionCode` 16; Play ya había usado el 1 en un borrador descartado). Los launchers muestran `launcher_name` (resValue por tipo de compilación: "PlayRetro Debug" en debug, "PlayRetro" en release) como nombre de la app y de `MainActivity` y `MainTVActivity` (el launcher de Google TV toma el de la app, no el de la actividad); el resto de la app usa `lemuroid_name`.
+- `applicationId`: `com.playretro.tv` (debug: `com.playretro.tv.debug`), versión `1.2.0` (`versionCode` 17; Play ya había usado el 1 en un borrador descartado). Los launchers muestran `launcher_name` (resValue por tipo de compilación: "PlayRetro Debug" en debug, "PlayRetro" en release) como nombre de la app y de `MainActivity` y `MainTVActivity` (el launcher de Google TV toma el de la app, no el de la actividad); el resto de la app usa `lemuroid_name`.
   Antes era `com.gamestation.tv`: es una app distinta para Android, así que la antigua hay que desinstalarla aparte
   y sus datos (partidas, ajustes, biblioteca) no pasan a la nueva.
 - Variante que se compila: **freeDynamicDebug** (sin librerías de Google; los cores se descargan al usarlos).
@@ -181,7 +181,11 @@ No se sincroniza con Lemuroid: el código es propio y va por su cuenta.
 - **Botones de diálogos y formularios** (`utils/android/PlayRetroButton.kt`): píldora verde oscuro con texto blanco,
   blanca con texto oscuro al enfocar, como los de la ficha. Tarjetas de Ajustes con fondo `surfaceContainer`
   (filas transparentes); las opciones de las secciones, y las tarjetas de Novedades y Acerca de, son tarjetas sueltas
-  con ese relleno y sin borde, en el móvil y en la TV (`LocalSettingsItemCards`, `settingsItemCardModifier`).
+  con ese relleno y sin borde, en el móvil y en la TV (`LocalSettingsItemCards`, `settingsItemCardModifier`). Las
+  filas son `SettingsTile` (`Components.kt`, un `ListItem` de Material 3 en vez de las filas de compose-settings): con una
+  descripción de dos líneas el `ListItem` sube el icono, la flecha y el interruptor arriba, así que la fila mide lo de sus
+  textos (`IntrinsicSize.Min`) y esos elementos van centrados en ese alto. El interruptor solo muestra el valor: cambia
+  la fila entera (`toggleable`).
 - **Frecuencia de pantalla (móvil):** mientras hay un juego abierto se pide el modo de 60 Hz
   (`GameActivity.preferGameRefreshRate`): el emulador avanza un fotograma por refresco y en pantallas de 90/120 Hz
   adaptables el juego se aceleraba al tocar la pantalla.
@@ -366,7 +370,7 @@ No se sincroniza con Lemuroid: el código es propio y va por su cuenta.
   queda centrado entre el texto anterior y los botones, con `TEXTS_GAP` (28 dp, como el espacio bajo los botones) a
   cada lado; sin margen sobre el título "Más de…" (ya queda el espacio del nombre del botón enfocado). Al volver, Inicio, juegos de una consola, Favoritos y Búsqueda conservan su posición: Inicio lee su
   `StateFlow` sin estado vacío inicial, las listas paginadas van con `cachedIn`, su estado de desplazamiento se guarda
-  fuera de la lista y no se muestra "vacío" mientras cargan; Búsqueda solo borra el texto al entrar desde la lupa.
+  fuera de la lista y no se muestra "vacío" mientras cargan; Búsqueda solo borra el texto al abrirla con la lupa.
   Mientras se abre otra pantalla encima, la de atrás mantiene sus márgenes (`stablePadding` en
   `MainNavigationRoutes.kt`) para no crecer y perder posición.
   Dispositivos externos no dibuja sus opciones hasta tener los mandos (`State.isLoaded`); sin mandos activados, las
@@ -392,7 +396,17 @@ No se sincroniza con Lemuroid: el código es propio y va por su cuenta.
   se añade arriba en `NEWS_VERSIONS` y en el `news.xml` de todos los idiomas**. En la TV las tarjetas son elementos
   enfocables de Ajustes (`InfoCard`, con `SettingsFocusItem`).
 - **Búsqueda (móvil):** ya no es pestaña; se abre con la lupa de la barra superior (donde estaba el botón de ayuda,
-  que se quitó) y tiene flecha para volver (`MainRoute.hasBackButton`).
+  que se quitó; no aparece en la pestaña Ajustes) o de la ficha. El cuadro de búsqueda, con "Buscar juegos" de texto de
+  ayuda, aparece en la barra sobre la pantalla actual, que sigue visible (`searchOverEntryId` en `MainActivity`, también
+  sobre la ficha); la pantalla de resultados (`MainRoute.SEARCH`) se abre cuando están los primeros resultados
+  (`SearchViewModel` es de la actividad) y, si se vacía el cuadro, vuelve a la pantalla de abajo sin cerrar la búsqueda.
+  La flecha o Atrás la cierran. Sin juegos para el texto dice "Sin resultados" (`search_no_results`), también en la
+  TV (`tv/search/TVSearchFragment.kt`, mensaje centrado sobre la búsqueda de Leanback). En la TV el micrófono no se
+  activa solo al abrir la búsqueda: `setSearchQuery("", false)` cancela el reconocimiento automático de Leanback. Como era ese
+  reconocimiento el que enfocaba la barra, al abrir se enfoca el micrófono (`lb_search_bar_speech_orb`). La fila "Juegos"
+  solo está en los resultados mientras hay juegos (`createRowsAdapter`): vacía, Leanback le mandaba el foco al abrir y al
+  cerrar el teclado y el selector desaparecía. Al volver de la búsqueda, la lupa recupera el foco
+  (`TVMainTabsFragment.keepFocusOnSearchOrb`: durante 600 ms lo devuelve si Inicio, que se arma de nuevo, se lo quita).
 - **Favoritos (móvil):** ya no es pestaña. Con más de 10 favoritos, la fila de Inicio termina en una tarjeta
   "Mostrar todo" que abre `mobile/feature/favorites/FavoritesScreen.kt` (ruta `MainRoute.FAVORITES`), igual que en la TV.
   Cómo volver a hacerla pestaña: `saved-code/favorites-tab/RESTORE.md`.

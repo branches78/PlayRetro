@@ -125,6 +125,7 @@
     <string name="tv_home_section_recents">Tiếp tục chơi</string>
     <string name="gamepad_binding_update_description">Nhấn một nút trên \"%1$s\" của bạn</string>
     <string name="tv_search_results">Trò chơi</string>
+    <string name="search_no_results">Không có kết quả</string>
     <string name="tv_game_message_missing_gamepad">Yêu cầu có gamepad để chơi. Vui lòng kết nối một cái.</string>
     <string name="game_interactory_busy">Đang kiểm tra đồng bộ, vui lòng chờ</string>
     <string name="lemuroid_help_content"><![CDATA[        <b>&#8226;Tôi sử dụng PlayRetro như thế nào?</b><br/>

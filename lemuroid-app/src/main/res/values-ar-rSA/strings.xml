@@ -136,6 +136,7 @@
     <string name="shortcut_binding_update_title">ربط \"الاختصار %1$s\"</string>
     <string name="shortcut_binding_update_description">اضغط على الزر الأول، ثم ثانية لربط مجموعة على \"%1$s\"</string>
     <string name="tv_search_results">الأعاب</string>
+    <string name="search_no_results">لا توجد نتائج</string>
     <string name="tv_game_message_missing_gamepad">وحدة التحكم مطلوبة للعب. الرجاء توصيل واحدة منها.</string>
     <string name="game_interactory_busy">جارٍ التحقق من المزامنة، يُرجى الانتظار</string>
     <string name="lemuroid_help_content"><![CDATA[        <b>&#8226;كيف أستخدم PlayRetro؟</b><br/>

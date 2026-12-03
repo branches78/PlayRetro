@@ -136,6 +136,7 @@
     <string name="shortcut_binding_update_title">\"단축키 %1$s\" 연결하기</string>
     <string name="shortcut_binding_update_description">\"%1$s\"에서 첫 번째 버튼을 누른 뒤, 두 번째 버튼을 눌러 단축키를 설정하세요</string>
     <string name="tv_search_results">게임</string>
+    <string name="search_no_results">결과 없음</string>
     <string name="tv_game_message_missing_gamepad">게임패드가 필요합니다. 게임패드를 연결해주세요.</string>
     <string name="game_interactory_busy">동기화를 확인하는 중입니다. 잠시 기다려 주세요</string>
     <string name="game_interactor_notification_permission_required">계속하려면 홈에서 알림 사용을 허용해주세요</string>

@@ -136,6 +136,7 @@
     <string name="shortcut_binding_update_title">Přiřadit \"Zástupce %1$s\"</string>
     <string name="shortcut_binding_update_description">Stiskněte první, poté druhé tlačítko pro navázání kombinace na \"%1$s\"</string>
     <string name="tv_search_results">Hry</string>
+    <string name="search_no_results">Žádné výsledky</string>
     <string name="tv_game_message_missing_gamepad">Gamepad je zapotřebí k hraní. Prosím připojte nějaký.</string>
     <string name="game_interactory_busy">Kontrola synchronizace, čekejte prosím</string>
     <string name="lemuroid_help_content"><![CDATA[        <b>&#8226;Jak se používá PlayRetro</b><br/>
