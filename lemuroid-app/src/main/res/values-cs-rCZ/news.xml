@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="news_1_2_1">
+        <item>Všechny jazyky jsou nyní kompletně přeložené</item>
+        <item>Názvy řádků na domovské stránce se mění spolu s jazykem aplikace</item>
+        <item>Na televizi v arabštině a hebrejštině sledují snímek hry a karty rozvržení zprava doleva</item>
+    </string-array>
     <string-array name="news_1_2_0">
         <item>Nový vzhled Nastavení: logo a verze nahoře a každá sekce s ikonou a popisem</item>
         <item>Novinky a O aplikaci jsou nyní součástí Nastavení</item>

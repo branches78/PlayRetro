@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="news_1_2_1">
+        <item>所有语言现已完整翻译</item>
+        <item>首页各行的标题会随应用语言一起切换</item>
+        <item>在电视上，阿拉伯语和希伯来语下的游戏截图和标签页采用从右到左的布局</item>
+    </string-array>
     <string-array name="news_1_2_0">
         <item>全新设置设计：顶部显示标志和版本，每个分区都有图标和说明</item>
         <item>新功能和关于现已移至设置中</item>

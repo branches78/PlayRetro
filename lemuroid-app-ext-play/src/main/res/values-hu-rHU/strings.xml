@@ -18,4 +18,15 @@
   ~  along with this program.  If not, see <http://www.gnu.org/licenses/>.
   -->
 <resources>    <string name="gdrive_last_error">Legutóbbi hiba: %s</string>
+    <string name="game_loading_download_core">Mag letöltése…</string>
+    <string name="installing_core_notification_title">Magok frissítése a Playből</string>
+    <string name="installing_core_notification_message">Az aktuális állapotot a Google Play Áruház alkalmazásban láthatod</string>
+    <string name="game_loader_error_load_core">A Libretro mag nem töltődött be. Próbáld a következőket:\n\n\u2022 Kapcsold be az internetkapcsolatot, és olvasd be újra a játékokat\n\u2022 Ellenőrizd, hogy a Google Play Áruház telepítve van és fut\n\u2022 Várd meg, amíg a Google Play Áruház függőben lévő műveletei befejeződnek</string>
+    <string name="gdrive_sign_in_failed">Sikertelen Google-bejelentkezés: %s (%s)</string>
+    <string name="gdrive_sign_in_success">Bejelentkezve a Google-ba: %s</string>
+    <string name="gdrive_sign_out_success">Kijelentkezve a Google-ből</string>
+    <string name="gdrive_missing_play_services">A Google Drive-hoz Google Play-szolgáltatások kellenek, amelyeket az eszközöd nem támogat</string>
+    <string name="gdrive_connected_summary">Összekapcsolva: %s</string>
+    <string name="gdrive_connected_none_summary">Nincs beállítva</string>
+    <string name="gdrive_last_sync_completed">Utolsó szinkronizálás: %s</string>
 </resources>

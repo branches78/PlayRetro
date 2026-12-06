@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Right-to-left version: the end side is the left one. -->
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:duration="@integer/tv_tab_animation_duration"
+    android:interpolator="@android:interpolator/decelerate_cubic">
+    <translate
+        android:fromXDelta="-10%"
+        android:toXDelta="0" />
+    <alpha
+        android:fromAlpha="0"
+        android:toAlpha="1" />
+</set>

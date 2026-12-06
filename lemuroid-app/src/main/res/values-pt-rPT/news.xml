@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="news_1_2_1">
+        <item>Todos os idiomas estão agora totalmente traduzidos</item>
+        <item>Os títulos das filas do Início mudam juntamente com o idioma da app</item>
+        <item>Na TV, em árabe e hebraico, a captura do jogo e os separadores seguem a disposição da direita para a esquerda</item>
+    </string-array>
     <string-array name="news_1_2_0">
         <item>Novo design das Configurações: o logótipo e a versão no topo, e cada secção com o seu ícone e descrição</item>
         <item>Novidades e Acerca de passam a fazer parte das Configurações</item>

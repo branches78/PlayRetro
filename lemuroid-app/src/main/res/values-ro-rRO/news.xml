@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="news_1_2_1">
+        <item>Toate limbile sunt acum traduse complet</item>
+        <item>Titlurile rândurilor din Acasă se schimbă odată cu limba aplicației</item>
+        <item>Pe TV, în arabă și ebraică, captura jocului și filele urmează aranjarea de la dreapta la stânga</item>
+    </string-array>
     <string-array name="news_1_2_0">
         <item>Design nou pentru Setări: logo-ul și versiunea sus, iar fiecare secțiune cu pictograma și descrierea ei</item>
         <item>Noutăți și Despre fac acum parte din Setări</item>

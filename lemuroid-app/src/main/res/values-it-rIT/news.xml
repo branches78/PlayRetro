@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="news_1_2_1">
+        <item>Tutte le lingue ora sono tradotte completamente</item>
+        <item>I titoli delle righe della home cambiano insieme alla lingua dell\'app</item>
+        <item>Sulla TV, in arabo ed ebraico, lo screenshot del gioco e le schede seguono la disposizione da destra a sinistra</item>
+    </string-array>
     <string-array name="news_1_2_0">
         <item>Nuovo design delle Impostazioni: logo e versione in alto, e ogni sezione con la sua icona e descrizione</item>
         <item>Novità e Informazioni ora fanno parte delle Impostazioni</item>

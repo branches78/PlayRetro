@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="news_1_2_1">
+        <item>Elke taal is nou volledig vertaal</item>
+        <item>Die titels van die rye op Tuis verander saam met die taal van die app</item>
+        <item>Op die TV volg die speletjie se skermskoot en die oortjies in Arabies en Hebreeus die regs-na-links uitleg</item>
+    </string-array>
     <string-array name="news_1_2_0">
         <item>Nuwe ontwerp van Instellings: die logo en weergawe bo-aan, en elke afdeling met sy ikoon en beskrywing</item>
         <item>Wat\'s nuut en Oor is nou deel van Instellings</item>

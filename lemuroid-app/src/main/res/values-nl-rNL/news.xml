@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="news_1_2_1">
+        <item>Alle talen zijn nu volledig vertaald</item>
+        <item>De titels van de rijen op Start veranderen mee met de taal van de app</item>
+        <item>Op de tv volgen de schermafbeelding van de game en de tabbladen in het Arabisch en Hebreeuws de indeling van rechts naar links</item>
+    </string-array>
     <string-array name="news_1_2_0">
         <item>Nieuw ontwerp van Instellingen: het logo en de versie bovenaan, en elk onderdeel met een pictogram en beschrijving</item>
         <item>Nieuw en Over horen nu bij Instellingen</item>

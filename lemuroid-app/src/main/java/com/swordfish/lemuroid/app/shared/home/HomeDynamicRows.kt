@@ -1,6 +1,7 @@
 package com.swordfish.lemuroid.app.shared.home
 
 import android.content.Context
+import androidx.annotation.StringRes
 import com.swordfish.lemuroid.R
 import com.swordfish.lemuroid.lib.library.GameSystem
 import com.swordfish.lemuroid.lib.library.db.RetrogradeDatabase
@@ -20,17 +21,31 @@ import java.util.concurrent.TimeUnit
  * Rows without games are not emitted, so they stay hidden.
  */
 class HomeDynamicRows(
-    private val appContext: Context,
     private val retrogradeDb: RetrogradeDatabase,
 ) {
     enum class Placement { BEFORE_DISCOVER, AFTER_DISCOVER }
 
     data class Row(
         val key: String,
-        val title: String,
+        val title: Title,
         val games: List<Game>,
         val placement: Placement,
     )
+
+    /**
+     * Title of a row, kept as a string resource and resolved when the row is drawn: the rows outlive a change of
+     * the app language (the view models survive it), so a text resolved here would stay in the previous language.
+     */
+    data class Title(
+        @StringRes val resId: Int,
+        val arg: String? = null,
+        @StringRes val argResId: Int? = null,
+    ) {
+        fun resolve(context: Context): String {
+            val argument = argResId?.let { context.getString(it) } ?: arg
+            return if (argument != null) context.getString(resId, argument) else context.getString(resId)
+        }
+    }
 
     fun getRows(): Flow<List<Row>> {
         // Rows are shown in this order. "Recently added" always comes first, right after recents and favorites,
@@ -58,7 +73,7 @@ class HomeDynamicRows(
                     .map { games ->
                         Row(
                             KEY_BECAUSE_YOU_PLAYED,
-                            appContext.getString(R.string.home_row_because_you_played, lastPlayed.displayName()),
+                            Title(R.string.home_row_because_you_played, arg = lastPlayed.displayName()),
                             games,
                             Placement.BEFORE_DISCOVER,
                         )
@@ -71,7 +86,7 @@ class HomeDynamicRows(
             .map { games ->
                 Row(
                     KEY_RECENTLY_ADDED,
-                    appContext.getString(R.string.home_row_recently_added),
+                    Title(R.string.home_row_recently_added),
                     games,
                     Placement.BEFORE_DISCOVER,
                 )
@@ -84,7 +99,7 @@ class HomeDynamicRows(
             .map { games ->
                 Row(
                     KEY_PLAY_AGAIN,
-                    appContext.getString(R.string.home_row_play_again),
+                    Title(R.string.home_row_play_again),
                     games,
                     Placement.BEFORE_DISCOVER,
                 )
@@ -114,7 +129,7 @@ class HomeDynamicRows(
                     .map { games ->
                         Row(
                             KEY_SYSTEM_CLASSICS,
-                            appContext.getString(R.string.home_row_system_classics, appContext.getString(system.titleResId)),
+                            Title(R.string.home_row_system_classics, argResId = system.titleResId),
                             games,
                             Placement.AFTER_DISCOVER,
                         )
@@ -134,7 +149,7 @@ class HomeDynamicRows(
                     .map { games ->
                         Row(
                             KEY_MORE_FROM_DEVELOPER,
-                            appContext.getString(R.string.home_row_more_from_developer, developer),
+                            Title(R.string.home_row_more_from_developer, arg = developer),
                             games,
                             Placement.AFTER_DISCOVER,
                         )

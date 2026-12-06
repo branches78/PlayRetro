@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="title_home">Home</string>
+    <string name="title_home">Inizio</string>
     <string name="title_search">Cerca</string>
     <string name="title_consoles">Console</string>
     <string name="title_games">Giochi</string>
@@ -20,7 +20,7 @@
     <string name="show_all">Mostra Tutto</string>
     <string name="back">Indietro</string>
     <string name="game_page_search_suggestion">Cerca giochi</string>
-    <string name="settings_category_input">Input</string>
+    <string name="settings_category_input">Ingresso</string>
     <string name="settings_category_misc">Altro</string>
     <string name="settings_title_enable_autosave">Salvataggio automatico stato</string>
     <string name="settings_description_enable_autosave">Salva stato all\'uscita dal menu della partita</string>
@@ -80,8 +80,8 @@
     <string name="home_microphone_title">Abilita microfono</string>
     <string name="home_microphone_message">I giochi Nintendo DS possono utilizzare il microfono per fornire alcune funzionalità.</string>
     <string name="home_microphone_action">Abilita</string>
-    <string name="home_empty_title">Seleziona directory ROM</string>
-    <string name="home_empty_message">PlayRetro deve scansionare una directory contenente ROM.\nQuesto potrebbe richiedere alcuni minuti.</string>
+    <string name="home_empty_title">Seleziona la cartella delle ROM</string>
+    <string name="home_empty_message">PlayRetro deve scansionare una cartella contenente ROM.\nPotrebbe richiedere alcuni minuti.</string>
     <string name="home_empty_action">Seleziona Cartella</string>
     <string name="game_menu_save">Salva</string>
     <string name="game_menu_load">Carica</string>
@@ -121,7 +121,7 @@
     \n\u2022 Vai nelle impostazioni di PlayRetro e ripristina le impostazioni di fabbrica
     \n\n Se niente di tutto ciò ha funzionato, questo Gioco/Core potrebbero non essere supportati da questo dispositivo.
     </string>
-    <string name="game_loader_error_missing_bios">Sembra che manchi il BIOS richiesto, mettilo nella directory delle ROM e scansionala nuovamente. File necessari: %1$s</string>
+    <string name="game_loader_error_missing_bios">Sembra che manchi il BIOS richiesto: mettilo nella cartella delle ROM e ripeti la scansione. File necessari: %1$s</string>
     <string name="dialog_saf_not_found">Questo dispositivo non supporta il selettore di file StorageAccessFramework. Copiare manualmente i file ROM non compressi in %1$s e premere Scansiona.</string>
     <string name="system_grid_details">%1$s giochi</string>
     <string name="tv_folder_picker_title">Seleziona cartella ROM</string>
@@ -141,11 +141,7 @@
     <string name="tv_game_message_missing_gamepad">I controller sono necessari per giocare. Si prega di collegarne uno.</string>
     <string name="game_interactory_busy">Verifica della sincronizzazione, attendere prego</string>
     <string name="game_interactor_notification_permission_required">Abilita le notifiche da Home per continuare</string>
-    <string name="lemuroid_help_content"><![CDATA[        <b>&#8226;Come si usa PlayRetro?</b><br/>
-        Copia tutte le ROM in una cartella sul dispositivo e selezionala all\'interno di PlayRetro. Questa cartella può avere sotto-cartelle. Una volta completata la scansione, dovresti vedere i tuoi giochi.<br/><br/>
-        <b>&#8226;Perché non vedo i miei giochi?</b><br/>
-        Se i tuoi giochi sono compressi, prova a decomprimerli. Se questo non funziona, prova a mettere le ROM in directory separate, una per ogni sistema con i seguenti nomi: $SYSTEMS.
-    ]]></string>
+    <string name="lemuroid_help_content"><![CDATA[<b>&#8226;Come si usa PlayRetro?</b><br/>Copia tutte le ROM in una cartella sul dispositivo e selezionala all\'interno di PlayRetro. Questa cartella può avere sottocartelle. Una volta completata la scansione, dovresti vedere i tuoi giochi.<br/><br/><b>&#8226;Perché non vedo i miei giochi?</b><br/>Se i tuoi giochi sono compressi, prova a decomprimerli. Se non funziona, prova a mettere le ROM in cartelle separate, una per ogni sistema, con i seguenti nomi: $SYSTEMS.]]></string>
     <string name="lemuroid_crash_disclamer">Sembra che il Core Libretro si sia fermato. Se il problema persiste, prova quanto segue:\n
     \n\u2022 Disabilita il salvataggio automatico e riavvia il gioco
     \n\u2022 Vai nelle impostazioni di Android e cancella la cache di PlayRetro
@@ -174,7 +170,7 @@
     <string name="settings_category_display">Schermo</string>
     <string name="settings_category_sound">Audio</string>
     <string name="settings_description_viewport_alignment">Posizione dell\'immagine del gioco sullo schermo quando c\'è spazio libero, per lasciare posto ai controlli touch.</string>
-    <string name="core_options_category_core">Core</string>
+    <string name="core_options_category_core">Nucleo</string>
     <string name="core_options_category_options">Opzioni</string>
     <string name="core_options_category_advanced">Avanzate</string>
     <string name="core_options_single_core">%1$s (unico disponibile)</string>
@@ -277,4 +273,13 @@
     <string name="settings_description_category_about">Cos\'è PlayRetro, aiuto e licenza</string>
     <string name="news_card_expanded">Espansa</string>
     <string name="news_card_collapsed">Compressa</string>
+    <string name="game_process_another_game_running">Chiudi il gioco in corso prima di avviarne un altro</string>
+    <string name="games_view_mode_grid">Vista a griglia</string>
+    <string name="games_view_mode_list">Vista a elenco</string>
+    <string name="home_row_empty_discover">Nessun gioco non giocato. Aggiungi giochi alla tua cartella e ripeti la scansione.</string>
+    <string name="home_row_because_you_played">Perché hai giocato a %1$s</string>
+    <string name="home_row_recently_added">Aggiunti di recente</string>
+    <string name="home_row_play_again">Gioca di nuovo</string>
+    <string name="home_row_system_classics">Classici %1$s</string>
+    <string name="home_row_more_from_developer">Altro di %1$s</string>
 </resources>

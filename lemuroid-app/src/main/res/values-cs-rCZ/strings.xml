@@ -149,7 +149,7 @@
         \n\u2022 Přejděte do nastavení Androidu a vyčistěte mezipaměť aplikace
         \n\u2022 Přejděte do nastavení PlayRetrou a proveďte reset do továrního nastavení
         \n\u2022Pokud niz z výše uvedeného nepomůže, je možné, že tato hra/jádro není podporováno vaším zařízením.    </string>
-    <string name="error_message_incompatible_state">Tento save state není kompatibilní se současnou verzí jádra. Prosím načtěte nejnovější save nebo použijte předchozí verzi PlayRetrou.</string>
+    <string name="error_message_incompatible_state">Tento uložený stav není kompatibilní se současnou verzí jádra. Načtěte nejnovější uloženou pozici ve hře nebo použijte předchozí verzi PlayRetro.</string>
     <string name="shader_filter_names_auto">Automatický</string>
     <string name="shader_filter_names_sharp">Ostrý</string>
     <string name="shader_filter_names_smooth">Hladký (Vypnuto)</string>
@@ -275,4 +275,14 @@
     <string name="settings_description_category_about">Co je PlayRetro, nápověda a licence</string>
     <string name="news_card_expanded">Rozbaleno</string>
     <string name="news_card_collapsed">Sbaleno</string>
+    <string name="game_interactor_notification_permission_required">Pro pokračování povolte oznámení na domovské obrazovce</string>
+    <string name="game_process_another_game_running">Před spuštěním jiné hry zavřete aktuální hru</string>
+    <string name="games_view_mode_grid">Zobrazení mřížky</string>
+    <string name="games_view_mode_list">Zobrazení seznamu</string>
+    <string name="home_row_empty_discover">Žádné nehrané hry. Přidejte hry do složky a znovu ji prohledejte.</string>
+    <string name="home_row_because_you_played">Protože jste hráli %1$s</string>
+    <string name="home_row_recently_added">Nedávno přidané</string>
+    <string name="home_row_play_again">Hrát znovu</string>
+    <string name="home_row_system_classics">Klasiky %1$s</string>
+    <string name="home_row_more_from_developer">Další od %1$s</string>
 </resources>

@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="news_1_2_1">
+        <item>Toutes les langues sont maintenant entièrement traduites</item>
+        <item>Les titres des rangées de l\'accueil changent avec la langue de l\'application</item>
+        <item>Sur la TV, en arabe et en hébreu, la capture du jeu et les onglets suivent la disposition de droite à gauche</item>
+    </string-array>
     <string-array name="news_1_2_0">
         <item>Nouveau design des Paramètres : le logo et la version en haut, et chaque section avec son icône et sa description</item>
         <item>Nouveautés et À propos font désormais partie des Paramètres</item>

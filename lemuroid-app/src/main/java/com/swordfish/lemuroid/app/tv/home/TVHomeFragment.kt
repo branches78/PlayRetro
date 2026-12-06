@@ -457,7 +457,7 @@ class TVHomeFragment : RowsSupportFragment() {
     ): List<HomeRow> {
         return viewState.dynamicRows
             .filter { it.placement == placement }
-            .map { HomeRow(it.key, it.title, it.games) }
+            .map { HomeRow(it.key, it.title.resolve(requireContext()), it.games) }
     }
 
     private fun createAdapter(rows: List<HomeRow>) {

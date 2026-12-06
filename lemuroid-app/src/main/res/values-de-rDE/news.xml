@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="news_1_2_1">
+        <item>Alle Sprachen sind jetzt vollständig übersetzt</item>
+        <item>Die Titel der Reihen auf der Startseite wechseln mit der Sprache der App</item>
+        <item>Auf dem Fernseher folgen der Screenshot des Spiels und die Tabs auf Arabisch und Hebräisch der Anordnung von rechts nach links</item>
+    </string-array>
     <string-array name="news_1_2_0">
         <item>Neues Design der Einstellungen: Logo und Version oben, jeder Bereich mit Symbol und Beschreibung</item>
         <item>Neuigkeiten und Über sind jetzt Teil der Einstellungen</item>

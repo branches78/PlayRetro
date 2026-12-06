@@ -121,10 +121,10 @@
         \n\n Se nenhuma destas sugestões funcionar, é possível que este Jogo/Núcleo não seja suportado pelo seu dispositivo.
     </string>
     <string name="game_loader_error_missing_bios">Parece que falta a BIOS necessária, coloque-a no directório das suas ROMs e tente novamente. Arquivos necessários: %1$s</string>
-    <string name="dialog_saf_not_found">Este dispositivo não suporta o seleccionador de arquivo StorageAccessFramework. Por favor copie manualmente arquivos da ROM descomprimida para %1$s e faça o Rescan.</string>
+    <string name="dialog_saf_not_found">Este dispositivo não suporta o seletor de ficheiros StorageAccessFramework. Copia manualmente os ficheiros de ROM descomprimidos para %1$s e toca em Voltar a analisar.</string>
     <string name="system_grid_details">%1$s jogos</string>
     <string name="tv_folder_picker_title">Seleccionar directório de ROMs</string>
-    <string name="tv_folder_picker_action_choose">Seleccionar</string>
+    <string name="tv_folder_picker_action_choose">Selecionar</string>
     <string name="tv_folder_picker_action_cancel">Cancelar</string>
     <string name="tv_folder_storage_primary">Armazenamento principal</string>
     <string name="tv_folder_storage_secondary">Armazenamento secundário %1$s</string>
@@ -193,7 +193,7 @@
     <string name="game_context_menu_select_core">Selecionar núcleo</string>
     <string name="game_context_menu_open_details">Ir para a descrição do jogo</string>
     <string name="game_context_menu_no_image_picker">Não existe nenhuma aplicação para escolher imagens neste dispositivo.</string>
-    <string name="title_about">Acerca de</string>
+    <string name="title_about">Sobre</string>
     <string name="about_version">Versão %1$s</string>
     <string name="about_what_is_title">O que é o PlayRetro?</string>
     <string name="about_what_is_text">O PlayRetro é um emulador de consolas clássicas para telemóveis, tablets e Android TV. Organiza a tua coleção de jogos com capas e permite jogar com comando ou com controlos táteis, guardando o teu progresso automaticamente.\n\nNasceu como uma versão independente do Lemuroid, o emulador de código aberto de Filippo Scognamiglio, e usa os núcleos de emulação do libretro, os mesmos do RetroArch.</string>
@@ -276,4 +276,14 @@
     <string name="settings_description_category_about">O que é o PlayRetro, ajuda e licença</string>
     <string name="news_card_expanded">Expandida</string>
     <string name="news_card_collapsed">Recolhida</string>
+    <string name="game_interactor_notification_permission_required">Ativa as notificações a partir do Início para continuar</string>
+    <string name="game_process_another_game_running">Fecha o jogo atual antes de iniciar outro</string>
+    <string name="games_view_mode_grid">Vista em grelha</string>
+    <string name="games_view_mode_list">Vista em lista</string>
+    <string name="home_row_empty_discover">Não há jogos por jogar. Adiciona jogos à tua pasta e volta a analisar.</string>
+    <string name="home_row_because_you_played">Porque jogaste %1$s</string>
+    <string name="home_row_recently_added">Adicionados recentemente</string>
+    <string name="home_row_play_again">Jogar novamente</string>
+    <string name="home_row_system_classics">Clássicos de %1$s</string>
+    <string name="home_row_more_from_developer">Mais de %1$s</string>
 </resources>

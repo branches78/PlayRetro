@@ -23,11 +23,11 @@
     <string name="setting_genesis_plus_gx_no_sprite_limit">Sin límite de imagen</string>
     <string name="setting_gambatte_gb_colorization">Colorización</string>
     <string name="setting_gambatte_gb_internal_palette">Paleta interna</string>
-    <string name="setting_gambatte_mix_frames">Ghosting LCD</string>
+    <string name="setting_gambatte_mix_frames">Estela de LCD</string>
     <string name="setting_gambatte_dark_filter_level">Pantalla oscura</string>
     <string name="setting_gambatte_gbc_color_correction">Corrección de color</string>
     <string name="setting_mgba_solar_sensor_level">Nivel del sensor solar</string>
-    <string name="setting_mgba_interframe_blending">Ghosting LCD</string>
+    <string name="setting_mgba_interframe_blending">Estela de LCD</string>
     <string name="setting_mgba_frameskip">Salto de fotogramas</string>
     <string name="setting_mgba_color_correction">Corrección de color</string>
     <string name="setting_mupen64plus_43screensize">Tamaño de pantalla 4:3</string>
@@ -57,14 +57,14 @@
     <!-- Core settings values. Duplicated here to ease the translation process. -->
     <string name="value_gambatte_mix_frames_disabled">Desactivado</string>
     <string name="value_gambatte_mix_frames_mix">Simple</string>
-    <string name="value_gambatte_mix_frames_lcd_ghosting">Ghosting LCD (Preciso)</string>
-    <string name="value_gambatte_mix_frames_lcd_ghosting_fast">Ghosting LCD (Rápido)</string>
+    <string name="value_gambatte_mix_frames_lcd_ghosting">Estela de LCD (precisa)</string>
+    <string name="value_gambatte_mix_frames_lcd_ghosting_fast">Estela de LCD (rápida)</string>
     <string name="value_gambatte_gbc_color_correction_always">Habilitado</string>
     <string name="value_gambatte_gbc_color_correction_disabled">Deshabilitado</string>
     <string name="value_mgba_interframe_blending_off">Desactivado</string>
     <string name="value_mgba_interframe_blending_mix">Simple</string>
-    <string name="value_mgba_interframe_blending_lcd_ghosting">Ghosting LCD (Preciso)</string>
-    <string name="value_mgba_interframe_blending_lcd_ghosting_fast">Ghosting LCD (Rápido)</string>
+    <string name="value_mgba_interframe_blending_lcd_ghosting">Estela de LCD (precisa)</string>
+    <string name="value_mgba_interframe_blending_lcd_ghosting_fast">Estela de LCD (rápida)</string>
     <string name="value_mgba_frameskip_disabled">Desactivado</string>
     <string name="value_mgba_frameskip_auto">Automático</string>
     <string name="value_mgba_color_correction_off">Desactivado</string>
@@ -87,7 +87,7 @@
     <string name="value_mupen64plus_cpucore_pureinterpreter">Intérprete puro</string>
     <string name="value_mupen64plus_cpucore_cachedinterpreter">Intérprete en caché</string>
     <string name="value_mupen64plus_bilinearmode_standard">Estándar</string>
-    <string name="value_mupen64plus_bilinearmode_3point">3-Point</string>
+    <string name="value_mupen64plus_bilinearmode_3point">3 puntos</string>
     <string name="value_mupen64plus_mupen64plus_pak1_memory">Memoria</string>
     <string name="value_mupen64plus_mupen64plus_pak1_rumble">Vibración</string>
     <string name="value_mupen64plus_mupen64plus_pak1_none">Ninguno</string>

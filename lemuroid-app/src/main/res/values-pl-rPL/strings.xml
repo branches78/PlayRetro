@@ -276,4 +276,14 @@
     <string name="settings_description_category_about">Czym jest PlayRetro, pomoc i licencja</string>
     <string name="news_card_expanded">Rozwinięta</string>
     <string name="news_card_collapsed">Zwinięta</string>
+    <string name="game_interactor_notification_permission_required">Aby kontynuować, włącz powiadomienia na ekranie głównym</string>
+    <string name="game_process_another_game_running">Zamknij bieżącą grę przed uruchomieniem innej</string>
+    <string name="games_view_mode_grid">Widok siatki</string>
+    <string name="games_view_mode_list">Widok listy</string>
+    <string name="home_row_empty_discover">Brak nieuruchomionych gier. Dodaj gry do folderu i przeskanuj ponownie.</string>
+    <string name="home_row_because_you_played">Ponieważ grałeś w %1$s</string>
+    <string name="home_row_recently_added">Ostatnio dodane</string>
+    <string name="home_row_play_again">Zagraj ponownie</string>
+    <string name="home_row_system_classics">Klasyki %1$s</string>
+    <string name="home_row_more_from_developer">Więcej od %1$s</string>
 </resources>

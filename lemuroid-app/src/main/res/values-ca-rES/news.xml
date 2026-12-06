@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="news_1_2_1">
+        <item>Tots els idiomes estan traduïts del tot</item>
+        <item>Els títols de les files d\'Inici canvien amb l\'idioma de l\'aplicació</item>
+        <item>A la TV, en àrab i hebreu, la captura del joc i les pestanyes segueixen l\'ordre de dreta a esquerra</item>
+    </string-array>
     <string-array name="news_1_2_0">
         <item>Nou disseny de Configuració: el logotip i la versió a dalt, i cada secció amb la seva icona i descripció</item>
         <item>Novetats i Quant a ara formen part de Configuració</item>

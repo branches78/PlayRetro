@@ -3,4 +3,5 @@
     <string name="game_loading_download_core">מוריד ליבה…</string>
     <string name="installing_core_notification_title">מעדכן ליבות</string>
     <string name="installing_core_notification_message">פעולה זו עשויה להימשך כמה דקות</string>
+    <string name="game_loader_error_load_core">ליבת Libretro לא נטענה. ודא שהמכשיר מחובר לאינטרנט ונסה לסרוק מחדש את הספרייה. אם הבעיה נמשכת, ייתכן שהליבה אינה נתמכת במכשיר שלך.</string>
 </resources>

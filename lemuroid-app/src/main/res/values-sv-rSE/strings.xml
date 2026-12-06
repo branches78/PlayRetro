@@ -277,4 +277,13 @@
     <string name="settings_description_category_about">Vad PlayRetro är, hjälp och licens</string>
     <string name="news_card_expanded">Expanderad</string>
     <string name="news_card_collapsed">Komprimerad</string>
+    <string name="game_process_another_game_running">Stäng det aktuella spelet innan du startar ett annat</string>
+    <string name="games_view_mode_grid">Rutnätsvy</string>
+    <string name="games_view_mode_list">Listvy</string>
+    <string name="home_row_empty_discover">Inga ospelade spel. Lägg till spel i din mapp och skanna igen.</string>
+    <string name="home_row_because_you_played">Eftersom du spelade %1$s</string>
+    <string name="home_row_recently_added">Nyligen tillagda</string>
+    <string name="home_row_play_again">Spela igen</string>
+    <string name="home_row_system_classics">%1$s-klassiker</string>
+    <string name="home_row_more_from_developer">Mer från %1$s</string>
 </resources>

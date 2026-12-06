@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- What's new of each version, shown in Settings (NewsContent.kt). Newest first. -->
 <resources>
+    <string-array name="news_1_2_1">
+        <item>Every language is now fully translated</item>
+        <item>The titles of the Home rows change along with the language of the app</item>
+        <item>On TV, in Arabic and Hebrew, the game screenshot and the tabs follow the right-to-left layout</item>
+    </string-array>
     <string-array name="news_1_2_0">
         <item>New Settings design: the logo and version at the top, and each section with its icon and description</item>
         <item>What\'s new and About are now part of Settings</item>

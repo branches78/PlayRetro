@@ -87,7 +87,7 @@
     <string name="value_mupen64plus_cpucore_pureinterpreter">純粹解釋器</string>
     <string name="value_mupen64plus_cpucore_cachedinterpreter">緩存解釋器</string>
     <string name="value_mupen64plus_bilinearmode_standard">標準</string>
-    <string name="value_mupen64plus_bilinearmode_3point">3-Point</string>
+    <string name="value_mupen64plus_bilinearmode_3point">三點</string>
     <string name="value_mupen64plus_mupen64plus_pak1_memory">記憶體</string>
     <string name="value_mupen64plus_mupen64plus_pak1_rumble">震動</string>
     <string name="value_mupen64plus_mupen64plus_pak1_none">無</string>

@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="news_1_2_1">
+        <item>すべての言語が完全に翻訳されました</item>
+        <item>ホームの各行のタイトルがアプリの言語に合わせて切り替わるようになりました</item>
+        <item>テレビでは、アラビア語とヘブライ語でゲームのスクリーンショットとタブが右から左の配置になりました</item>
+    </string-array>
     <string-array name="news_1_2_0">
         <item>設定の新しいデザイン：上部にロゴとバージョン、各セクションにアイコンと説明</item>
         <item>新機能とこのアプリについてが設定の中に移動しました</item>

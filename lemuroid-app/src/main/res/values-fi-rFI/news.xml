@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="news_1_2_1">
+        <item>Kaikki kielet on nyt käännetty kokonaan</item>
+        <item>Kodin rivien otsikot vaihtuvat sovelluksen kielen mukana</item>
+        <item>Televisiossa pelin kuvakaappaus ja välilehdet noudattavat arabiaksi ja hepreaksi asettelua oikealta vasemmalle</item>
+    </string-array>
     <string-array name="news_1_2_0">
         <item>Asetusten uusi ulkoasu: logo ja versio ylhäällä, ja jokaisella osiolla kuvake ja kuvaus</item>
         <item>Uutta ja Tietoja ovat nyt osa Asetuksia</item>

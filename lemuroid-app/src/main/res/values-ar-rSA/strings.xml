@@ -49,7 +49,7 @@
     <string name="settings_description_reset_settings">إعادة تعيين PlayRetro إلى إعدادات المصنع</string>
     <string name="settings_title_low_latency_audio">تفضيل صوت مباشر</string>
     <string name="settings_description_low_latency_audio">تقليل تأخير الصوت على الأجهزة المدعومة. قد يؤدي ذلك إلى زيادة اخطاء في الصوت.</string>
-    <string name="settings_title_direct_game_load">Direct game load</string>
+    <string name="settings_title_direct_game_load">تحميل اللعبة مباشرة</string>
     <string name="settings_description_direct_game_load">(تجريبي) تقليل وقت التحميل واستخدام ذاكرة التخزين المؤقت على وحدات التحكم المدعومة.</string>
     <string name="settings_title_enable_rumble">الاهتزاز</string>
     <string name="settings_description_enable_rumble">تمكين الاهتزاز في الألعاب المدعومة والتحكم</string>
@@ -275,4 +275,14 @@
     <string name="settings_description_category_about">ما هو PlayRetro والمساعدة والترخيص</string>
     <string name="news_card_expanded">موسَّعة</string>
     <string name="news_card_collapsed">مطويّة</string>
+    <string name="game_interactor_notification_permission_required">يرجى تفعيل الإشعارات من الصفحة الرئيسية للمتابعة</string>
+    <string name="game_process_another_game_running">يرجى إغلاق اللعبة الحالية قبل بدء لعبة أخرى</string>
+    <string name="games_view_mode_grid">عرض شبكي</string>
+    <string name="games_view_mode_list">عرض قائمة</string>
+    <string name="home_row_empty_discover">لا توجد ألعاب لم تُلعب بعد. أضف ألعابًا إلى مجلدك وأعد الفحص.</string>
+    <string name="home_row_because_you_played">لأنك لعبت %1$s</string>
+    <string name="home_row_recently_added">المضافة حديثًا</string>
+    <string name="home_row_play_again">العب مجددًا</string>
+    <string name="home_row_system_classics">كلاسيكيات %1$s</string>
+    <string name="home_row_more_from_developer">المزيد من %1$s</string>
 </resources>

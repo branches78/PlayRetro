@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="news_1_2_1">
+        <item>Tất cả các ngôn ngữ giờ đã được dịch đầy đủ</item>
+        <item>Tiêu đề các hàng ở Trang chủ thay đổi theo ngôn ngữ của ứng dụng</item>
+        <item>Trên TV, với tiếng Ả Rập và tiếng Do Thái, ảnh chụp trò chơi và các thẻ theo bố cục từ phải sang trái</item>
+    </string-array>
     <string-array name="news_1_2_0">
         <item>Thiết kế mới cho Cài đặt: logo và phiên bản ở trên cùng, mỗi mục có biểu tượng và mô tả</item>
         <item>Có gì mới và Giới thiệu giờ nằm trong Cài đặt</item>

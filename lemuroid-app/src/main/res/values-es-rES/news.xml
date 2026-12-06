@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="news_1_2_1">
+        <item>Todos los idiomas están traducidos por completo</item>
+        <item>Los títulos de las filas de Inicio cambian junto con el idioma de la app</item>
+        <item>En la TV, en árabe y hebreo, la captura del juego y las pestañas siguen el orden de derecha a izquierda</item>
+    </string-array>
     <string-array name="news_1_2_0">
         <item>Nuevo diseño de Ajustes: el logo y la versión arriba, y cada sección con su icono y descripción</item>
         <item>Novedades y Acerca de ahora están dentro de Ajustes</item>

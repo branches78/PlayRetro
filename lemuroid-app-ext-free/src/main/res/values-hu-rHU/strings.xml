@@ -1,2 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources></resources>
+<resources>    <string name="game_loading_download_core">Mag letöltése…</string>
+    <string name="installing_core_notification_title">Magok frissítése</string>
+    <string name="installing_core_notification_message">Ez néhány percig is tarthat</string>
+    <string name="game_loader_error_load_core">A Libretro mag nem töltődött be. Ellenőrizd, hogy az eszközöd csatlakozik-e az internethez, és olvasd be újra a könyvtárat. Ha a probléma továbbra is fennáll, lehet, hogy az eszközöd nem támogatja ezt a magot.</string>
+</resources>

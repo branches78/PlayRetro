@@ -39,11 +39,11 @@
     <string name="settings_gamepad_category_enabled">Aktivierte Geräte</string>
     <string name="settings_gamepad_category_general">Allgemein</string>
     <string name="settings_gamepad_title_reset_bindings">Zuordnungen zurücksetzen</string>
-    <string name="settings_title_open_cores_selection">Cores</string>
+    <string name="settings_title_open_cores_selection">Kerne</string>
     <string name="settings_description_open_cores_selection">Wähle und konfiguriere den Core jedes Systems</string>
     <string name="settings_title_display_bios_info">BIOS</string>
     <string name="settings_description_display_bios_info">Zeige erkannte und unterstützte BIOS-Dateien</string>
-    <string name="settings_bios_category_detected">Detected</string>
+    <string name="settings_bios_category_detected">Erkannt</string>
     <string name="settings_bios_category_not_detected">Unterstützt</string>
     <string name="settings_title_reset_settings">Auf Werkseinstellungen zurücksetzen</string>
     <string name="settings_description_reset_settings">PlayRetro auf Werkseinstellungen zurücksetzen</string>
@@ -51,9 +51,9 @@
     <string name="settings_description_low_latency_audio">Reduziert die Audio-Latenz auf unterstützten Geräten. Erhöht möglicherweise Audiofehler.</string>
     <string name="settings_title_direct_game_load">Spiele sofort laden</string>
     <string name="settings_description_direct_game_load">(Experimentell) Reduziert Ladezeit und Cache-Nutzung auf unterstützten Konsolen.</string>
-    <string name="settings_title_enable_rumble">Rumble</string>
-    <string name="settings_description_enable_rumble">Rumble in unterstützten Spielen und Controllern aktivieren</string>
-    <string name="settings_title_enable_device_rumble">Gerät-Rumble</string>
+    <string name="settings_title_enable_rumble">Vibration</string>
+    <string name="settings_description_enable_rumble">Vibration in unterstützten Spielen und Controllern aktivieren</string>
+    <string name="settings_title_enable_device_rumble">Gerätevibration</string>
     <string name="settings_description_enable_device_rumble">Wenn kein Controller angeschlossen ist, stattdessen Gerät vibrieren lassen</string>
     <string name="reset_settings_warning_message_title">Bist du sicher?</string>
     <string name="reset_settings_warning_message_description">Dadurch wird PlayRetro auf seine Werkseinstellungen zurückgesetzt. Speicherstände und Zustände werden beibehalten.</string>
@@ -121,7 +121,7 @@
         \n\nWenn keine der oben genannten Möglichkeiten funktioniert, ist es möglich, dass dieses Game/Core von diesem Gerät nicht unterstützt wird.
     </string>
     <string name="game_loader_error_missing_bios">Es sieht so aus, als würde das benötigte BIOS fehlen, lege es in dein ROM-Verzeichnis und scanne erneut. Benötigte Dateien: %1$s</string>
-    <string name="dialog_saf_not_found">Dieses Gerät unterstützt nicht die \"StorageAccessFrame\"-Dateiauswahl. Kopieren Sie unkomprimierte ROM-Dateien manuell nach %1$s und drücken Sie \"Rescan\".</string>
+    <string name="dialog_saf_not_found">Dieses Gerät unterstützt die StorageAccessFramework-Dateiauswahl nicht. Kopiere unkomprimierte ROM-Dateien manuell nach %1$s und tippe auf \"Erneut scannen\".</string>
     <string name="system_grid_details">%1$s Spiele</string>
     <string name="tv_folder_picker_title">Wähle ROMs Verzeichnis</string>
     <string name="tv_folder_picker_action_choose">Auswählen</string>
@@ -173,7 +173,7 @@
     <string name="viewport_alignment_names_top">Oben</string>
     <string name="viewport_alignment_names_center">Mitte</string>
     <string name="viewport_alignment_names_bottom">Unten</string>
-    <string name="core_options_category_core">Core</string>
+    <string name="core_options_category_core">Kern</string>
     <string name="core_options_category_options">Optionen</string>
     <string name="core_options_category_advanced">Erweitert</string>
     <string name="core_options_single_core">%1$s (einziger verfügbarer)</string>
@@ -276,4 +276,14 @@
     <string name="settings_description_category_about">Was PlayRetro ist, Hilfe und Lizenz</string>
     <string name="news_card_expanded">Ausgeklappt</string>
     <string name="news_card_collapsed">Eingeklappt</string>
+    <string name="game_interactor_notification_permission_required">Bitte aktiviere Benachrichtigungen auf der Startseite, um fortzufahren</string>
+    <string name="game_process_another_game_running">Bitte schließe das aktuelle Spiel, bevor du ein anderes startest</string>
+    <string name="games_view_mode_grid">Rasteransicht</string>
+    <string name="games_view_mode_list">Listenansicht</string>
+    <string name="home_row_empty_discover">Keine ungespielten Spiele. Füge Spiele zu deinem Ordner hinzu und scanne erneut.</string>
+    <string name="home_row_because_you_played">Weil du %1$s gespielt hast</string>
+    <string name="home_row_recently_added">Kürzlich hinzugefügt</string>
+    <string name="home_row_play_again">Erneut spielen</string>
+    <string name="home_row_system_classics">%1$s-Klassiker</string>
+    <string name="home_row_more_from_developer">Mehr von %1$s</string>
 </resources>

@@ -87,7 +87,7 @@
     <string name="value_mupen64plus_cpucore_pureinterpreter">纯解释器</string>
     <string name="value_mupen64plus_cpucore_cachedinterpreter">带缓存的解释器</string>
     <string name="value_mupen64plus_bilinearmode_standard">标准</string>
-    <string name="value_mupen64plus_bilinearmode_3point">3-Point</string>
+    <string name="value_mupen64plus_bilinearmode_3point">三点</string>
     <string name="value_mupen64plus_mupen64plus_pak1_memory">玩家1记忆</string>
     <string name="value_mupen64plus_mupen64plus_pak1_rumble">玩家1振动</string>
     <string name="value_mupen64plus_mupen64plus_pak1_none">玩家1无</string>

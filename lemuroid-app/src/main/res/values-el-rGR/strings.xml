@@ -56,15 +56,15 @@
     <string name="settings_title_enable_device_rumble">Δόνηση συσκευής</string>
     <string name="settings_description_enable_device_rumble">Όταν κανένας controller δεν είναι συνδεδεμένος, δονείται η συσκευή</string>
     <string name="reset_settings_warning_message_title">Είστε σίγουρος/η;</string>
-    <string name="reset_settings_warning_message_description">Αυτό θα επαναφέρει το PlayRetro στις εργοστασιακές του ρυθμίσεις. Τα saves και τα states θα διατηρηθούν.</string>
-    <string name="settings_title_save_sync">Αποθηκευμένα στο Cloud</string>
-    <string name="settings_description_save_sync">Δημιουργία αντίγραφου ασφαλείας και συγχρονισμός των saves στο cloud</string>
+    <string name="reset_settings_warning_message_description">Αυτό θα επαναφέρει το PlayRetro στις εργοστασιακές του ρυθμίσεις. Οι αποθηκεύσεις και οι καταστάσεις θα διατηρηθούν.</string>
+    <string name="settings_title_save_sync">Αποθηκεύσεις στο νέφος</string>
+    <string name="settings_description_save_sync">Δημιουργία αντιγράφου ασφαλείας και συγχρονισμός των αποθηκεύσεών σας στο νέφος</string>
     <string name="settings_save_sync_refresh">Χειροκίνητος συγχρονισμός</string>
     <string name="settings_save_sync_refresh_description">Εκτέλεση χειροκίνητου συγχρονισμού τώρα.\n%1$s</string>
     <string name="settings_save_sync_enable_auto">Αυτόματος Συγχρονισμός</string>
     <string name="settings_save_sync_enable_auto_description">Αυτόματη εκτέλεση συγχρονισμού πριν και μετά από μια συνεδρία κατά τη σύνδεση με το Wifi</string>
     <string name="settings_save_sync_configure">Διαμόρφωση %1$s</string>
-    <string name="settings_save_sync_include_saves">Συγχρονισμός των saves εντός του παιχνιδιού</string>
+    <string name="settings_save_sync_include_saves">Συγχρονισμός αποθηκεύσεων εντός παιχνιδιού</string>
     <string name="settings_save_sync_include_saves_description">%1$s στη συσκευή</string>
     <string name="settings_save_sync_include_states">Συγχρονισμός καταστάσεων</string>
     <string name="settings_save_sync_include_states_description">Πιο βολικό, αλλά βαρύτερο και λιγότερο αξιόπιστο. Επιλέξτε ποιό πυρήνα/συστήματα θέλετε να συγχρονίσετε</string>
@@ -96,7 +96,7 @@
     <string name="game_menu_tilt_sensor">Αισθητήρας Κλίσης</string>
     <string name="game_loading_preparing_game">Προετοιμασία παιχνιδιού…</string>
     <string name="game_toast_settings_button_using_gamepad">Εντοπίστηκε Gamepad. Πρόσβαση στο μενού ρυθμίσεων με %1$s.</string>
-    <string name="game_toast_load_state_failed">Αδυναμία φόρτωσης αυτού του state</string>
+    <string name="game_toast_load_state_failed">Δεν είναι δυνατή η φόρτωση αυτής της κατάστασης</string>
     <string name="game_toast_quick_save_loaded">Γρήγορη φόρτωση</string>
     <string name="game_toast_quick_save_saved">Γρήγορη αποθήκευση</string>
     <string name="empty_view_default">Δεν υπάρχουν στοιχεία</string>
@@ -106,7 +106,7 @@
     <string name="notification_channel_name">Όλες οι ειδοποιήσεις</string>
     <string name="library_index_notification_title">Η Σάρωση των ROMs βρίσκεται σε εξέλιξη</string>
     <string name="library_index_notification_message">H διαδικασία ίσως διαρκέσει μερικά λεπτά</string>
-    <string name="save_sync_notification_title">Συγχρονισμός αποθήκευσης στο Cloud σε εξέλιξη</string>
+    <string name="save_sync_notification_title">Συγχρονισμός αποθηκεύσεων στο νέφος σε εξέλιξη</string>
     <string name="save_sync_notification_message">H διαδικασία ίσως διαρκέσει μερικά λεπτά</string>
     <string name="game_running_notification_title_alternative">Το παιχνίδι τρέχει</string>
     <string name="game_running_notification_message">Βεβαιωθείτε ότι αποθηκεύσατε την πρόοδό σας</string>
@@ -150,7 +150,7 @@
         \n\u2022 Πηγαίνετε στις ρυθμίσεις PlayRetro και εκτελέστε την Επαναφορά Εργοστασίων Ρυθμίσεων 
         \n\n Αν καμία από τις παραπάνω λειτουργίες δεν λειτουργήσει, τότε ενδεχομένως το παιχνίδι/πυρήνας δεν υποστηρίζεται από αυτήν τη συσκευή.
     </string>
-    <string name="error_message_incompatible_state">Αυτό το save state δεν είναι συμβατό με την τρέχουσα έκδοση του πυρήνα. Παρακαλώ φορτώστε προηγούμενο save του παιχνιδιού ή χρησιμοποιήστε μια προηγούμενη έκδοση PlayRetro.</string>
+    <string name="error_message_incompatible_state">Αυτή η αποθηκευμένη κατάσταση δεν είναι συμβατή με την τρέχουσα έκδοση του πυρήνα. Φορτώστε την πιο πρόσφατη αποθήκευση του παιχνιδιού ή χρησιμοποιήστε μια προηγούμενη έκδοση του PlayRetro.</string>
     <string name="shader_filter_names_auto">Αυτόματο</string>
     <string name="shader_filter_names_sharp">Κοφτερό</string>
     <string name="shader_filter_names_smooth">Ομαλό (Απενεργοποιημένο)</string>
@@ -276,4 +276,14 @@
     <string name="settings_description_category_about">Τι είναι το PlayRetro, βοήθεια και άδεια χρήσης</string>
     <string name="news_card_expanded">Αναπτυγμένη</string>
     <string name="news_card_collapsed">Συμπτυγμένη</string>
+    <string name="game_interactor_notification_permission_required">Ενεργοποιήστε τις ειδοποιήσεις από την Αρχική για να συνεχίσετε</string>
+    <string name="game_process_another_game_running">Κλείστε το τρέχον παιχνίδι πριν ξεκινήσετε άλλο</string>
+    <string name="games_view_mode_grid">Προβολή πλέγματος</string>
+    <string name="games_view_mode_list">Προβολή λίστας</string>
+    <string name="home_row_empty_discover">Δεν υπάρχουν παιχνίδια που δεν έχετε παίξει. Προσθέστε παιχνίδια στον φάκελό σας και σαρώστε ξανά.</string>
+    <string name="home_row_because_you_played">Επειδή παίξατε %1$s</string>
+    <string name="home_row_recently_added">Προστέθηκαν πρόσφατα</string>
+    <string name="home_row_play_again">Παίξτε ξανά</string>
+    <string name="home_row_system_classics">Κλασικά %1$s</string>
+    <string name="home_row_more_from_developer">Περισσότερα από %1$s</string>
 </resources>

@@ -39,7 +39,7 @@
     <string name="settings_gamepad_category_enabled">Dispositivos habilitados</string>
     <string name="settings_gamepad_category_general">General</string>
     <string name="settings_gamepad_title_reset_bindings">Restablecer asociaciones</string>
-    <string name="settings_title_open_cores_selection">Cores</string>
+    <string name="settings_title_open_cores_selection">Núcleos</string>
     <string name="settings_description_open_cores_selection">Elige y configura el core de cada sistema</string>
     <string name="settings_title_display_bios_info">BIOS</string>
     <string name="settings_description_display_bios_info">Mostrar archivos de BIOS detectados y admitidos</string>
@@ -182,7 +182,7 @@
     <string name="viewport_alignment_names_top">Arriba</string>
     <string name="viewport_alignment_names_center">Centro</string>
     <string name="viewport_alignment_names_bottom">Abajo</string>
-    <string name="core_options_category_core">Core</string>
+    <string name="core_options_category_core">Núcleo</string>
     <string name="core_options_category_options">Opciones</string>
     <string name="core_options_category_advanced">Avanzadas</string>
     <string name="core_options_single_core">%1$s (único disponible)</string>
@@ -285,4 +285,5 @@
     <string name="settings_description_category_about">Qué es PlayRetro, ayuda y licencia</string>
     <string name="news_card_expanded">Desplegada</string>
     <string name="news_card_collapsed">Plegada</string>
+    <string name="game_process_another_game_running">Cierra el juego actual antes de abrir otro</string>
 </resources>

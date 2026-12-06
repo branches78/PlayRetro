@@ -87,7 +87,7 @@
     <string name="value_mupen64plus_cpucore_pureinterpreter">Чист интерпретер</string>
     <string name="value_mupen64plus_cpucore_cachedinterpreter">Кеширани интерпретер</string>
     <string name="value_mupen64plus_bilinearmode_standard">Стандардно</string>
-    <string name="value_mupen64plus_bilinearmode_3point">3-Point</string>
+    <string name="value_mupen64plus_bilinearmode_3point">3 тачке</string>
     <string name="value_mupen64plus_mupen64plus_pak1_memory">Меморија</string>
     <string name="value_mupen64plus_mupen64plus_pak1_rumble">Тутњава</string>
     <string name="value_mupen64plus_mupen64plus_pak1_none">Ништа</string>

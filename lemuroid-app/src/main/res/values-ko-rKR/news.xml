@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="news_1_2_1">
+        <item>이제 모든 언어가 완전히 번역되었습니다</item>
+        <item>홈의 행 제목이 앱 언어에 맞춰 바뀝니다</item>
+        <item>TV에서 아랍어와 히브리어일 때 게임 스크린샷과 탭이 오른쪽에서 왼쪽 배치를 따릅니다</item>
+    </string-array>
     <string-array name="news_1_2_0">
         <item>새로운 설정 디자인: 상단에 로고와 버전, 각 섹션에 아이콘과 설명</item>
         <item>새로운 기능과 정보가 이제 설정 안에 있습니다</item>

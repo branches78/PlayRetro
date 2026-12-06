@@ -561,7 +561,7 @@ class TVMainTabsFragment : Fragment(R.layout.fragment_tv_main_tabs) {
         x: Float,
         width: Int,
         tab: View,
-    ): Boolean = x <= tab.left + tab.paddingStart && x + width >= tab.right - tab.paddingEnd
+    ): Boolean = x <= tab.left + tab.paddingLeft && x + width >= tab.right - tab.paddingRight
 
     /**
      * Like Google TV: while the tabs bar has the focus the pill is white with dark text, otherwise it is green.

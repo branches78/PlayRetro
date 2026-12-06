@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="news_1_2_1">
+        <item>Minden nyelv teljesen le van fordítva</item>
+        <item>A Kezdőlap sorainak címei az alkalmazás nyelvével együtt változnak</item>
+        <item>A tévén arab és héber nyelven a játék képernyőképe és a lapok a jobbról balra elrendezést követik</item>
+    </string-array>
     <string-array name="news_1_2_0">
         <item>A Beállítások új megjelenése: fent a logó és a verzió, minden szakasz ikonnal és leírással</item>
         <item>Az Újdonságok és a Névjegy mostantól a Beállítások része</item>

@@ -120,7 +120,7 @@
         \n\u2022 Allez dans les paramètres de PlayRetro et effectuez une réinitialisation aux réglages d\'origine
         \n\n Si aucun des éléments ci-dessus ne fonctionne, Il est possible que ce jeu/cœur n\'est pas pris en charge par votre appareil.
     </string>
-    <string name="game_loader_error_missing_bios">Il semble que vous n\'ayez pas le BIOS requis, mettez-les dans votre répertoire ROMs et effectuez un rescan. Fichiers requis : %1$s</string>
+    <string name="game_loader_error_missing_bios">Il semble qu\'il te manque le BIOS requis. Place-le dans ton dossier de ROMs et relance l\'analyse. Fichiers requis : %1$s</string>
     <string name="dialog_saf_not_found">Cet appareil ne supporte pas le sélecteur de fichiers StorageAccessFramework. Veuillez copier manuellement les fichiers ROM décompressés dans %1$s et appuyer sur Rescancer.</string>
     <string name="system_grid_details">%1$s jeux</string>
     <string name="tv_folder_picker_title">Sélectionnez le dossier contenant les ROMs</string>
@@ -276,4 +276,14 @@
     <string name="settings_description_category_about">Ce qu\'est PlayRetro, aide et licence</string>
     <string name="news_card_expanded">Développée</string>
     <string name="news_card_collapsed">Réduite</string>
+    <string name="game_interactor_notification_permission_required">Active les notifications depuis l\'Accueil pour continuer</string>
+    <string name="game_process_another_game_running">Ferme le jeu en cours avant d\'en lancer un autre</string>
+    <string name="games_view_mode_grid">Vue en grille</string>
+    <string name="games_view_mode_list">Vue en liste</string>
+    <string name="home_row_empty_discover">Aucun jeu non joué. Ajoute des jeux à ton dossier et relance l\'analyse.</string>
+    <string name="home_row_because_you_played">Parce que tu as joué à %1$s</string>
+    <string name="home_row_recently_added">Ajoutés récemment</string>
+    <string name="home_row_play_again">Rejouer</string>
+    <string name="home_row_system_classics">Classiques %1$s</string>
+    <string name="home_row_more_from_developer">Plus de %1$s</string>
 </resources>

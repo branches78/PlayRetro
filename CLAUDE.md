@@ -57,7 +57,7 @@ No se sincroniza con Lemuroid: el código es propio y va por su cuenta.
   graphic 1024×500). **Icono del lanzador:** mando negro con botones blancos sobre verde #00C64E
   (`lemuroid_launcher_foreground.xml`, `lemuroid_launcher_background`, PNG de `mipmap-*` y canal de TV), el de la
   primera versión del fork.
-- `applicationId`: `com.playretro.tv` (debug: `com.playretro.tv.debug`), versión `1.2.0` (`versionCode` 17; Play ya había usado el 1 en un borrador descartado). Los launchers muestran `launcher_name` (resValue por tipo de compilación: "PlayRetro Debug" en debug, "PlayRetro" en release) como nombre de la app y de `MainActivity` y `MainTVActivity` (el launcher de Google TV toma el de la app, no el de la actividad); el resto de la app usa `lemuroid_name`.
+- `applicationId`: `com.playretro.tv` (debug: `com.playretro.tv.debug`), versión `1.2.1` (`versionCode` 18; Play ya había usado el 1 en un borrador descartado). Los launchers muestran `launcher_name` (resValue por tipo de compilación: "PlayRetro Debug" en debug, "PlayRetro" en release) como nombre de la app y de `MainActivity` y `MainTVActivity` (el launcher de Google TV toma el de la app, no el de la actividad); el resto de la app usa `lemuroid_name`.
   Antes era `com.gamestation.tv`: es una app distinta para Android, así que la antigua hay que desinstalarla aparte
   y sus datos (partidas, ajustes, biblioteca) no pasan a la nueva.
 - Variante que se compila: **freeDynamicDebug** (sin librerías de Google; los cores se descargan al usarlos).
@@ -71,7 +71,7 @@ No se sincroniza con Lemuroid: el código es propio y va por su cuenta.
   (`BrandGreenFills` en `Components.kt`), en la pestaña seleccionada de TV cuando la barra no tiene el foco
   (`tv_tab_selected_background`) y en el botón seleccionado de la barra inferior del móvil (`MainNavigationBar.kt`). Colores en
   `lemuroid-app/src/main/java/.../mobile/shared/compose/ui/Color.kt` y `res/values/material-colors.xml` (deben coincidir). Solo hay tema oscuro (`AppTheme` siempre usa `DarkColorScheme`).
-- **Idioma (solo debug):** Ajustes → Otros tiene "Idioma" solo en la versión debug y con Android 13+ (`DebugLanguageSetting.kt`, idioma por app de `LocaleManager`), para tomar las capturas de la Play Store en todos los idiomas; la lista sale de las carpetas `res/values-*`.
+- **Idioma (solo debug):** Ajustes → Otros tiene "Idioma" solo en la versión debug y con Android 13+ (`DebugLanguageSetting.kt`, idioma por app de `LocaleManager`), para tomar las capturas de la Play Store en todos los idiomas; la lista está escrita a mano en `APP_LANGUAGES` y debe coincidir con las carpetas `res/values-*` (un idioma nuevo se añade ahí también).
 - Base de datos de la app (Room): versión 11 (`fileSize` y `fileLastModified` para detectar archivos cambiados al re-escanear).
 
 ## Piezas importantes
@@ -86,7 +86,8 @@ No se sincroniza con Lemuroid: el código es propio y va por su cuenta.
   (ver más abajo).
 - **Descubrir inmersivo (TV):** al enfocar un juego de la primera fila se muestran arriba su título, consola ·
   desarrollador · región y descripción, en el mismo orden que en la ficha (`tv_home_immersive_info.xml`, `TVHomeFragment.showImmersiveGame`), y detrás de la barra
-  de pestañas una captura del juego arriba a la derecha con degradado (`tv/home/TVBackdropView.kt`, en el layout de
+  de pestañas una captura del juego arriba a la derecha con degradado (en árabe y hebreo, arriba a la izquierda y con el
+  degradado lateral del lado derecho, el de los textos; también en la ficha) (`tv/home/TVBackdropView.kt`, en el layout de
   `TVMainTabsFragment`, `setHomeBackdrop`; la barra se vuelve transparente mientras se ve). Captura: `Named_Snaps` del
   servidor de carátulas, si no `Named_Titles` y si no la carátula difuminada. Descripción: Wikipedia en el idioma del
   dispositivo (o inglés), buscando el juego en Wikidata por título y consola (`shared/details/GameDescriptionProvider.kt`,

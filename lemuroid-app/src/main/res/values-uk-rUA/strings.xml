@@ -133,7 +133,7 @@
     <string name="tv_home_section_recents">Продовжити гру</string>
     <string name="gamepad_binding_update_title">Пов\'язати \"RetroPad %1$s\"</string>
     <string name="gamepad_binding_update_description">Натисніть кнопку на \"%1$s\"</string>
-    <string name="shortcut_binding_update_title">Пов\'язати \"Shortcut %1$s\"</string>
+    <string name="shortcut_binding_update_title">Призначити \"Комбінацію %1$s\"</string>
     <string name="shortcut_binding_update_description">Натисніть першою, а потім другу кнопку, щоб пов\'язати комбо на вашому \"%1$s\"</string>
     <string name="tv_search_results">Ігри</string>
     <string name="search_no_results">Немає результатів</string>
@@ -276,4 +276,13 @@
     <string name="settings_description_category_about">Що таке PlayRetro, довідка та ліцензія</string>
     <string name="news_card_expanded">Розгорнуто</string>
     <string name="news_card_collapsed">Згорнуто</string>
+    <string name="game_process_another_game_running">Закрийте поточну гру, перш ніж запускати іншу</string>
+    <string name="games_view_mode_grid">Сітка</string>
+    <string name="games_view_mode_list">Список</string>
+    <string name="home_row_empty_discover">Немає ігор, у які ви ще не грали. Додайте ігри до папки та проскануйте її знову.</string>
+    <string name="home_row_because_you_played">Тому що ви грали в %1$s</string>
+    <string name="home_row_recently_added">Нещодавно додані</string>
+    <string name="home_row_play_again">Зіграти знову</string>
+    <string name="home_row_system_classics">Класика %1$s</string>
+    <string name="home_row_more_from_developer">Більше від %1$s</string>
 </resources>

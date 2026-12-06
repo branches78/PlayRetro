@@ -278,4 +278,12 @@
     <string name="settings_description_category_about">PlayRetro 소개, 도움말, 라이선스</string>
     <string name="news_card_expanded">펼쳐짐</string>
     <string name="news_card_collapsed">접힘</string>
+    <string name="games_view_mode_grid">격자 보기</string>
+    <string name="games_view_mode_list">목록 보기</string>
+    <string name="home_row_empty_discover">플레이하지 않은 게임이 없습니다. 폴더에 게임을 추가하고 다시 검색하세요.</string>
+    <string name="home_row_because_you_played">%1$s을(를) 플레이했으므로</string>
+    <string name="home_row_recently_added">최근 추가됨</string>
+    <string name="home_row_play_again">다시 플레이</string>
+    <string name="home_row_system_classics">%1$s 명작</string>
+    <string name="home_row_more_from_developer">%1$s의 다른 게임</string>
 </resources>

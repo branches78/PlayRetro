@@ -88,7 +88,7 @@ class TVHomeViewModel(retrogradeDb: RetrogradeDatabase, appContext: Context) : V
                     availableSystems(retrogradeDb, appContext),
                     indexingInProgress(appContext),
                     directoryScanProgress(appContext),
-                    HomeDynamicRows(appContext, retrogradeDb).getRows(),
+                    HomeDynamicRows(retrogradeDb).getRows(),
                     ::buildViewState,
                 )
 

@@ -18,4 +18,15 @@
   ~  along with this program.  If not, see <http://www.gnu.org/licenses/>.
   -->
 <resources>    <string name="gdrive_last_error">Laaste fout: %s</string>
+    <string name="game_loading_download_core">Laai kern af…</string>
+    <string name="installing_core_notification_title">Kerne word vanaf Play opgedateer</string>
+    <string name="installing_core_notification_message">Kyk in die Google Play Winkel-app vir die huidige status</string>
+    <string name="game_loader_error_load_core">Die Libretro-kern is nie gelaai nie. Probeer die volgende:\n\n\u2022 Skakel die internetverbinding aan en skandeer jou speletjies weer\n\u2022 Maak seker dat Google Play Winkel geïnstalleer is en loop\n\u2022 Wag totdat hangende bewerkings in die Google Play Winkel-app klaar is</string>
+    <string name="gdrive_sign_in_failed">Google-aanmelding het misluk: %s (%s)</string>
+    <string name="gdrive_sign_in_success">By Google aangemeld as %s</string>
+    <string name="gdrive_sign_out_success">By Google afgemeld</string>
+    <string name="gdrive_missing_play_services">Google Drive het Google Play-dienste nodig, wat nie op jou toestel ondersteun word nie</string>
+    <string name="gdrive_connected_summary">Gekoppel aan %s</string>
+    <string name="gdrive_connected_none_summary">Nie opgestel nie</string>
+    <string name="gdrive_last_sync_completed">Laaste sinchronisering: %s</string>
 </resources>

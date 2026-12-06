@@ -27,6 +27,7 @@ private class NewsVersion(val name: String, @ArrayRes val itemsId: Int)
 // Newest first. Add each new version at the top, with its array in news.xml of every language.
 private val NEWS_VERSIONS =
     listOf(
+        NewsVersion("1.2.1", R.array.news_1_2_1),
         NewsVersion("1.2.0", R.array.news_1_2_0),
         NewsVersion("1.1.3", R.array.news_1_1_3),
         NewsVersion("1.1.2", R.array.news_1_1_2),

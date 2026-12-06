@@ -21,8 +21,8 @@ import com.swordfish.lemuroid.app.shared.covers.TrimBlackBordersTransformation
 import com.swordfish.lemuroid.lib.library.db.entity.Game
 
 /**
- * Background of the immersive list of the TV home screen: a screenshot of the focused game in the top right corner,
- * faded into the background color on the left and at the bottom so the texts and the tabs stay readable.
+ * Background of the immersive list of the TV home screen: a screenshot of the focused game in the top end corner,
+ * faded into the background color on the start side and at the bottom so the texts and the tabs stay readable.
  *
  * The screenshot comes from the libretro thumbnails server, like the covers. When a game has none, its title screen
  * is used, and then its cover (blurred where Android allows it).
@@ -34,7 +34,7 @@ class TVBackdropView
         attrs: AttributeSet? = null,
     ) : AppCompatImageView(context, attrs) {
         private val backgroundColor = ContextCompat.getColor(context, R.color.leanback_background)
-        private val leftScrim = Paint()
+        private val sideScrim = Paint()
         private val bottomScrim = Paint()
         private val topScrim = Paint()
 
@@ -107,9 +107,31 @@ class TVBackdropView
             oldh: Int,
         ) {
             super.onSizeChanged(w, h, oldw, oldh)
+            updateScrims(w, h)
+        }
+
+        override fun onRtlPropertiesChanged(layoutDirection: Int) {
+            super.onRtlPropertiesChanged(layoutDirection)
+            if (width > 0 && height > 0) {
+                updateScrims(width, height)
+                invalidate()
+            }
+        }
+
+        private fun updateScrims(
+            w: Int,
+            h: Int,
+        ) {
             // Eased fades (instead of linear ones) so the edges of the screenshot melt into the background
             // without a visible line where each fade starts.
-            leftScrim.shader = edgeFade(0f, 0f, w * LEFT_SCRIM_WIDTH, 0f, 1f, LEFT_SCRIM_SOLID)
+            // The side fade is on the side of the texts: the left one, or the right one in right-to-left languages,
+            // where the screenshot is in the top left corner.
+            sideScrim.shader =
+                if (layoutDirection == LAYOUT_DIRECTION_RTL) {
+                    edgeFade(w.toFloat(), 0f, w * (1 - SIDE_SCRIM_WIDTH), 0f, 1f, SIDE_SCRIM_SOLID)
+                } else {
+                    edgeFade(0f, 0f, w * SIDE_SCRIM_WIDTH, 0f, 1f, SIDE_SCRIM_SOLID)
+                }
             bottomScrim.shader = edgeFade(0f, h.toFloat(), 0f, h * (1 - BOTTOM_SCRIM_HEIGHT), 1f, BOTTOM_SCRIM_SOLID)
             topScrim.shader = edgeFade(0f, 0f, 0f, h * TOP_SCRIM_HEIGHT, TOP_SCRIM_ALPHA, 0f)
         }
@@ -150,7 +172,7 @@ class TVBackdropView
             canvas.save()
             canvas.clipRect(0f, 0f, w, h)
             super.onDraw(canvas)
-            canvas.drawRect(0f, 0f, w, h, leftScrim)
+            canvas.drawRect(0f, 0f, w, h, sideScrim)
             canvas.drawRect(0f, 0f, w, h, bottomScrim)
             canvas.drawRect(0f, 0f, w, h, topScrim)
             canvas.restore()
@@ -160,8 +182,8 @@ class TVBackdropView
             private const val FADE_DURATION_MS = 250L
             private const val CROSSFADE_DURATION_MS = 300
             private const val COVER_BLUR_RADIUS = 40f
-            private const val LEFT_SCRIM_WIDTH = 0.7f
-            private const val LEFT_SCRIM_SOLID = 0.1f
+            private const val SIDE_SCRIM_WIDTH = 0.7f
+            private const val SIDE_SCRIM_SOLID = 0.1f
             private const val BOTTOM_SCRIM_HEIGHT = 0.55f
             private const val BOTTOM_SCRIM_SOLID = 0.05f
             private const val TOP_SCRIM_HEIGHT = 0.3f

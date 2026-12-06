@@ -28,4 +28,6 @@
     <string name="game_loading_download_core">מוריד ליבה…</string>
     <string name="installing_core_notification_message">בדוק את אפליקציית גוגל פליי כדי לראות את המצב הקיים</string>
     <string name="gdrive_last_error">שגיאה אחרונה: %s</string>
+    <string name="installing_core_notification_title">מעדכן ליבות מ-Play</string>
+    <string name="game_loader_error_load_core">ליבת Libretro לא נטענה. נסה את הפעולות הבאות:\n\n\u2022 הפעל את החיבור לאינטרנט וסרוק מחדש את המשחקים\n\u2022 ודא ש-Google Play Store מותקנת ופועלת\n\u2022 המתן לסיום הפעולות הממתינות באפליקציית Google Play Store</string>
 </resources>

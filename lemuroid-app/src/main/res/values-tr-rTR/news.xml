@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="news_1_2_1">
+        <item>Tüm diller artık tamamen çevrildi</item>
+        <item>Ana sayfadaki satırların başlıkları uygulamanın diliyle birlikte değişir</item>
+        <item>TV\'de Arapça ve İbranicede oyunun ekran görüntüsü ve sekmeler sağdan sola düzeni izler</item>
+    </string-array>
     <string-array name="news_1_2_0">
         <item>Ayarlar\'ın yeni tasarımı: üstte logo ve sürüm, her bölüm kendi simgesi ve açıklamasıyla</item>
         <item>Yenilikler ve Hakkında artık Ayarlar\'ın bir parçası</item>

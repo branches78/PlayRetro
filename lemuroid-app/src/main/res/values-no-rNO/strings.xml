@@ -276,4 +276,14 @@
     <string name="settings_description_category_about">Hva PlayRetro er, hjelp og lisens</string>
     <string name="news_card_expanded">Utvidet</string>
     <string name="news_card_collapsed">Skjult</string>
+    <string name="game_interactor_notification_permission_required">Slå på varsler fra Hjem for å fortsette</string>
+    <string name="game_process_another_game_running">Lukk det gjeldende spillet før du starter et annet</string>
+    <string name="games_view_mode_grid">Rutenettvisning</string>
+    <string name="games_view_mode_list">Listevisning</string>
+    <string name="home_row_empty_discover">Ingen uspilte spill. Legg til spill i mappen din og skann på nytt.</string>
+    <string name="home_row_because_you_played">Fordi du spilte %1$s</string>
+    <string name="home_row_recently_added">Nylig lagt til</string>
+    <string name="home_row_play_again">Spill igjen</string>
+    <string name="home_row_system_classics">%1$s-klassikere</string>
+    <string name="home_row_more_from_developer">Mer fra %1$s</string>
 </resources>

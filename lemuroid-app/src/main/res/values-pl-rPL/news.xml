@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="news_1_2_1">
+        <item>Wszystkie języki są teraz w pełni przetłumaczone</item>
+        <item>Tytuły wierszy na ekranie Start zmieniają się razem z językiem aplikacji</item>
+        <item>Na telewizorze w języku arabskim i hebrajskim zrzut ekranu gry i karty mają układ od prawej do lewej</item>
+    </string-array>
     <string-array name="news_1_2_0">
         <item>Nowy wygląd Ustawień: logo i wersja u góry, a każda sekcja z ikoną i opisem</item>
         <item>Nowości i O aplikacji są teraz częścią Ustawień</item>

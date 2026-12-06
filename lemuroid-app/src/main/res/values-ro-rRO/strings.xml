@@ -115,7 +115,7 @@
     <string name="game_loader_error_save">Ceva rău s-a întâmplat cu fișierul de salvare. Dacă problema persistă, dezactivați salvarea automată.</string>
     <string name="game_loader_error_unsupported_architecture">Acest nucleu nu este acceptat de dispozitivul dvs.</string>
     <string name="game_loader_error_missing_bios">Se pare că nu ai BIOS necesar, pune-le în directorul ROM-uri și rescanează. Fișiere necesare: %1$s</string>
-    <string name="dialog_saf_not_found">Acest dispozitiv nu acceptă selectorul de fișiere StorageAccessFramework copiați manual fișierele ROM necomprimate în %1$s și apăsați Rescan.</string>
+    <string name="dialog_saf_not_found">Acest dispozitiv nu acceptă selectorul de fișiere StorageAccessFramework. Copiază manual fișierele ROM necomprimate în %1$s și apasă Scanează din nou.</string>
     <string name="system_grid_details">Partide %1$s</string>
     <string name="tv_folder_picker_title">Selectează directorul ROM-urilor</string>
     <string name="tv_folder_picker_action_choose">Selectați</string>
@@ -264,4 +264,16 @@
     <string name="settings_description_category_about">Ce este PlayRetro, ajutor și licență</string>
     <string name="news_card_expanded">Extinsă</string>
     <string name="news_card_collapsed">Restrânsă</string>
+    <string name="game_loader_error_generic">A apărut o problemă. Încearcă următoarele:\n\n\u2022 Dezactivează salvarea automată și repornește jocul\n\u2022 Mergi în setările Android și golește memoria cache a aplicației\n\u2022 Mergi în setările PlayRetro și resetează la setările din fabrică\n\nDacă nimic din cele de mai sus nu funcționează, este posibil ca acest joc sau nucleu să nu fie compatibil cu acest dispozitiv.</string>
+    <string name="game_interactor_notification_permission_required">Activează notificările din ecranul Acasă pentru a continua</string>
+    <string name="game_process_another_game_running">Închide jocul curent înainte de a porni altul</string>
+    <string name="lemuroid_crash_disclamer">Se pare că nucleul Libretro a întâmpinat o problemă neașteptată. Dacă problema persistă, încearcă următoarele:\n\n\u2022 Dezactivează salvarea automată și repornește jocul\n\u2022 Mergi în setările Android și golește memoria cache a aplicației\n\u2022 Mergi în setările PlayRetro și resetează la setările din fabrică\n\nDacă nimic din cele de mai sus nu funcționează, este posibil ca acest joc sau nucleu să nu fie compatibil cu acest dispozitiv.</string>
+    <string name="games_view_mode_grid">Vizualizare grilă</string>
+    <string name="games_view_mode_list">Vizualizare listă</string>
+    <string name="home_row_empty_discover">Nu există jocuri nejucate. Adaugă jocuri în dosar și scanează din nou.</string>
+    <string name="home_row_because_you_played">Pentru că ai jucat %1$s</string>
+    <string name="home_row_recently_added">Adăugate recent</string>
+    <string name="home_row_play_again">Joacă din nou</string>
+    <string name="home_row_system_classics">Clasice %1$s</string>
+    <string name="home_row_more_from_developer">Mai multe de la %1$s</string>
 </resources>

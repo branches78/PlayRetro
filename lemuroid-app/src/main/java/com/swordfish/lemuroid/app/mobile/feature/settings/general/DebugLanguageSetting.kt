@@ -62,6 +62,6 @@ fun DebugLanguageSetting() {
 private val APP_LANGUAGES =
     listOf(
         "en", "af-ZA", "ar-SA", "ca-ES", "cs-CZ", "da-DK", "de-DE", "el-GR", "es-ES", "fi-FI", "fr-FR", "hu-HU",
-        "it-IT", "iw-IL", "ja-JP", "ko-KR", "nl-NL", "no-NO", "pl-PL", "pt-BR", "pt-PT", "ro-RO", "ru-RU", "sr-SP",
+        "it-IT", "iw-IL", "ja-JP", "ko-KR", "nl-NL", "no-NO", "pl-PL", "pt-PT", "ro-RO", "ru-RU", "sr-SP",
         "sv-SE", "tr-TR", "uk-UA", "vi-VN", "zh-CN", "zh-TW",
     )

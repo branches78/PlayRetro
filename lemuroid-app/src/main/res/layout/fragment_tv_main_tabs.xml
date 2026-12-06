@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.leanback.widget.BrowseFrameLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/tv_tabs_root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -70,11 +71,15 @@
             android:layout_height="wrap_content"
             android:layout_gravity="center">
 
+            <!-- Always laid out at the left edge, also in right-to-left languages: TVMainTabsFragment moves it with
+                 translationX to the left of the selected tab. -->
             <View
                 android:id="@+id/tv_tab_pill"
                 android:layout_width="0dp"
                 android:layout_height="0dp"
-                android:background="@drawable/tv_tab_pill" />
+                android:layout_gravity="left|top"
+                android:background="@drawable/tv_tab_pill"
+                tools:ignore="RtlHardcoded" />
 
             <LinearLayout
                 android:id="@+id/tv_tabs"

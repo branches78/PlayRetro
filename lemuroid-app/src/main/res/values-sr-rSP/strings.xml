@@ -276,4 +276,14 @@
     <string name="settings_description_category_about">Шта је PlayRetro, помоћ и лиценца</string>
     <string name="news_card_expanded">Проширено</string>
     <string name="news_card_collapsed">Скупљено</string>
+    <string name="game_interactor_notification_permission_required">Омогућите обавештења са почетног екрана да бисте наставили</string>
+    <string name="game_process_another_game_running">Затворите тренутну игру пре покретања друге</string>
+    <string name="games_view_mode_grid">Приказ мреже</string>
+    <string name="games_view_mode_list">Приказ листе</string>
+    <string name="home_row_empty_discover">Нема неодиграних игара. Додајте игре у фасциклу и поново скенирајте.</string>
+    <string name="home_row_because_you_played">Зато што сте играли %1$s</string>
+    <string name="home_row_recently_added">Недавно додато</string>
+    <string name="home_row_play_again">Играј поново</string>
+    <string name="home_row_system_classics">Класици за %1$s</string>
+    <string name="home_row_more_from_developer">Још од %1$s</string>
 </resources>

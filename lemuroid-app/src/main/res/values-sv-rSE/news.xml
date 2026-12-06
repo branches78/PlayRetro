@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="news_1_2_1">
+        <item>Alla språk är nu helt översatta</item>
+        <item>Rubrikerna för raderna på Hem byts tillsammans med appens språk</item>
+        <item>På tv följer spelets skärmbild och flikarna layouten från höger till vänster på arabiska och hebreiska</item>
+    </string-array>
     <string-array name="news_1_2_0">
         <item>Ny design av Inställningar: logotyp och version överst, och varje avsnitt med ikon och beskrivning</item>
         <item>Nyheter och Om är nu en del av Inställningar</item>

@@ -1,2 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources></resources>
+<resources>    <string name="game_loading_download_core">Laai kern af…</string>
+    <string name="installing_core_notification_title">Kerne word opgedateer</string>
+    <string name="installing_core_notification_message">Dit kan ’n paar minute neem</string>
+    <string name="game_loader_error_load_core">Die Libretro-kern is nie gelaai nie. Maak seker dat jou toestel aan die internet gekoppel is en skandeer jou biblioteek weer. As die probleem voortduur, word hierdie kern dalk nie op jou toestel ondersteun nie.</string>
+</resources>

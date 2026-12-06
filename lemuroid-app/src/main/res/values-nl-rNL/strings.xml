@@ -16,7 +16,7 @@
     <string name="ok">OK</string>
     <string name="cancel">Annuleren</string>
     <string name="settings">Instellingen</string>
-    <string name="save_sync">Save-synchronisatie</string>
+    <string name="save_sync">Opslagsynchronisatie</string>
     <string name="show_all">Alles tonen</string>
     <string name="back">Terug</string>
     <string name="game_page_search_suggestion">Spellen zoeken</string>
@@ -39,7 +39,7 @@
     <string name="settings_gamepad_category_enabled">Ingeschakelde apparaten</string>
     <string name="settings_gamepad_category_general">Algemeen</string>
     <string name="settings_gamepad_title_reset_bindings">Toetsencombinaties herstellen</string>
-    <string name="settings_title_open_cores_selection">Cores</string>
+    <string name="settings_title_open_cores_selection">Kernen</string>
     <string name="settings_description_open_cores_selection">Kies en configureer de core van elk systeem</string>
     <string name="settings_title_display_bios_info">BIOS</string>
     <string name="settings_description_display_bios_info">Gedetecteerde en ondersteunde BIOS-bestanden</string>
@@ -56,17 +56,17 @@
     <string name="settings_title_enable_device_rumble">Trilling van apparaat</string>
     <string name="settings_description_enable_device_rumble">Gebruik apparaattrilling indien er geen controller is aangesloten</string>
     <string name="reset_settings_warning_message_title">Weet u het zeker?</string>
-    <string name="reset_settings_warning_message_description">Dit zal PlayRetro terugzetten naar de fabrieksinstellingen. Saves en states zullen behouden blijven.</string>
-    <string name="settings_title_save_sync">Cloud-saves</string>
-    <string name="settings_description_save_sync">Maak een back-up en synchroniseer uw saves in de cloud</string>
+    <string name="reset_settings_warning_message_description">Dit zet PlayRetro terug naar de fabrieksinstellingen. Opgeslagen spellen en statussen blijven behouden.</string>
+    <string name="settings_title_save_sync">Opslag in de cloud</string>
+    <string name="settings_description_save_sync">Maak een reservekopie van je opgeslagen spellen en synchroniseer ze in de cloud</string>
     <string name="settings_save_sync_refresh">Handmatig synchroniseren</string>
     <string name="settings_save_sync_refresh_description">Voer nu een handmatige synchronisatie uit.\n%1$s</string>
     <string name="settings_save_sync_enable_auto">Auto-sync</string>
     <string name="settings_save_sync_enable_auto_description">Automatisch een synchronisatie uitvoeren voor en na een spelsessie wanneer verbonden met Wifi</string>
     <string name="settings_save_sync_configure">Configureer %1$s</string>
-    <string name="settings_save_sync_include_saves">Synchroniseer in-game saves</string>
+    <string name="settings_save_sync_include_saves">Opgeslagen spellen synchroniseren</string>
     <string name="settings_save_sync_include_saves_description">%1$s op apparaat</string>
-    <string name="settings_save_sync_include_states">States synchroniseren</string>
+    <string name="settings_save_sync_include_states">Statussen synchroniseren</string>
     <string name="settings_save_sync_include_states_description">Handiger, maar zwaarder en minder stabiel. Kies welke cores/systemen je wil synchroniseren</string>
     <string name="game_context_menu_add_to_favorites">Toevoegen aan favorieten</string>
     <string name="game_context_menu_remove_from_favorites">Verwijderen uit favorieten</string>
@@ -87,7 +87,7 @@
     <string name="game_menu_restart">Herstarten</string>
     <string name="game_menu_quit">Spel afsluiten</string>
     <string name="game_menu_settings">Instellingen</string>
-    <string name="game_menu_state">State %1$s</string>
+    <string name="game_menu_state">Status %1$s</string>
     <string name="game_menu_change_disk_button">Schijf wisselen</string>
     <string name="game_menu_edit_touch_controls">Bediening bewerken</string>
     <string name="game_menu_mute_audio">Dempen</string>
@@ -111,8 +111,8 @@
     <string name="game_running_notification_title_alternative">Game is actief</string>
     <string name="game_running_notification_message">Zorg ervoor dat je je voortgang opslaat</string>
     <string name="game_loader_error_gl_incompatible">Deze Core heeft een OpenGL ES versie nodig die je apparaat niet ondersteund.</string>
-    <string name="game_loader_error_load_game">Er is iets misgegaan tijdens het laden van je spel. Zorg ervoor dat de ROM wordt ondersteund door PlayRetro en rescan je games.</string>
-    <string name="game_loader_error_save">Er is iets misgegaan met je opslagbestand. Als het probleem zich blijft voordoen, probeer dan auto-save uit te schakelen.</string>
+    <string name="game_loader_error_load_game">Er is iets misgegaan tijdens het laden van je spel. Controleer of PlayRetro de ROM ondersteunt en scan je games opnieuw.</string>
+    <string name="game_loader_error_save">Er is iets misgegaan met je opslagbestand. Als het probleem blijft, schakel dan automatisch opslaan uit.</string>
     <string name="game_loader_error_unsupported_architecture">Deze core wordt niet ondersteund door uw apparaat.</string>
     <string name="game_loader_error_generic">Er is iets misgegaan. Probeer het volgende:\n
         \n\u2022 Schakel automatisch opslaan uit en herstart het spel
@@ -121,7 +121,7 @@
         \n\nals geen van de bovenstaande werkt kan het zijn dat dit Spel/Core niet wordt ondersteund door dit apparaat.
     </string>
     <string name="game_loader_error_missing_bios">Het lijkt erop dat u de vereiste BIOS mist, plaats deze in uw ROM-map en herscan. Vereiste bestanden: %1$s</string>
-    <string name="dialog_saf_not_found">Dit apparaat ondersteunt de StorageAccessFramework bestandskiezer niet. Kopieer handmatig ongecomprimeerde ROM bestanden in %1$s en druk op Rescan.</string>
+    <string name="dialog_saf_not_found">Dit apparaat ondersteunt de StorageAccessFramework-bestandskiezer niet. Kopieer ongecomprimeerde ROM-bestanden handmatig naar %1$s en tik op Opnieuw scannen.</string>
     <string name="system_grid_details">%1$s games</string>
     <string name="tv_folder_picker_title">Selecteer ROM-map</string>
     <string name="tv_folder_picker_action_choose">Selecteer</string>
@@ -152,7 +152,7 @@
         \n\u2022 Ga naar PlayRetro instellingen en voer een reset uit
         \n\nals geen van de bovenstaande werkt kan het zijn dat dit Spel/Core niet wordt ondersteund door dit apparaat.
     </string>
-    <string name="error_message_incompatible_state">Deze save state is niet compatibel met de huidige core-versie. Laad de laatste versie van het spel of gebruik een eerdere versie van PlayRetro.</string>
+    <string name="error_message_incompatible_state">Deze opgeslagen status is niet compatibel met de huidige versie van de kern. Laad de laatste opslag in het spel of gebruik een eerdere versie van PlayRetro.</string>
     <string name="shader_filter_names_auto">Automatisch</string>
     <string name="shader_filter_names_sharp">Scherp</string>
     <string name="shader_filter_names_smooth">Vloeiend (Uit)</string>
@@ -175,7 +175,7 @@
     <string name="viewport_alignment_names_top">Boven</string>
     <string name="viewport_alignment_names_center">Midden</string>
     <string name="viewport_alignment_names_bottom">Onder</string>
-    <string name="core_options_category_core">Core</string>
+    <string name="core_options_category_core">Kern</string>
     <string name="core_options_category_options">Opties</string>
     <string name="core_options_category_advanced">Geavanceerd</string>
     <string name="core_options_single_core">%1$s (enige beschikbare)</string>
@@ -278,4 +278,12 @@
     <string name="settings_description_category_about">Wat PlayRetro is, hulp en licentie</string>
     <string name="news_card_expanded">Uitgevouwen</string>
     <string name="news_card_collapsed">Samengevouwen</string>
+    <string name="games_view_mode_grid">Rasterweergave</string>
+    <string name="games_view_mode_list">Lijstweergave</string>
+    <string name="home_row_empty_discover">Geen ongespeelde games. Voeg games toe aan je map en scan opnieuw.</string>
+    <string name="home_row_because_you_played">Omdat je %1$s speelde</string>
+    <string name="home_row_recently_added">Recent toegevoegd</string>
+    <string name="home_row_play_again">Opnieuw spelen</string>
+    <string name="home_row_system_classics">%1$s-klassiekers</string>
+    <string name="home_row_more_from_developer">Meer van %1$s</string>
 </resources>

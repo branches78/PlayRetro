@@ -149,7 +149,7 @@ class HomeViewModel(
                     indexingInProgress(appContext),
                     notificationsPermissionEnabledState,
                     microphoneNotification(retrogradeDb),
-                    HomeDynamicRows(appContext, retrogradeDb).getRows(),
+                    HomeDynamicRows(retrogradeDb).getRows(),
                     ::buildViewState,
                 )
 

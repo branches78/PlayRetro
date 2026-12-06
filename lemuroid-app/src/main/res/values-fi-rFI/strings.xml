@@ -20,9 +20,9 @@
     <string name="show_all">Näytä Kaikki</string>
     <string name="back">Takaisin</string>
     <string name="game_page_search_suggestion">Etsi pelejä</string>
-    <string name="settings_category_input">Input</string>
+    <string name="settings_category_input">Syöttö</string>
     <string name="settings_category_misc">Sekalaiset</string>
-    <string name="settings_title_enable_autosave">Autosave state</string>
+    <string name="settings_title_enable_autosave">Tilan automaattinen tallennus</string>
     <string name="settings_description_enable_autosave">Tallenna tila poistuttaessa pelivalikosta</string>
     <string name="settings_title_enable_touch_feedback">Värinä kosketettaessa</string>
     <string name="settings_title_tilt_sensitivity">Kallistusanturin herkkyys</string>
@@ -31,7 +31,7 @@
     <string name="settings_title_hd_mode">HD-tila</string>
     <string name="settings_description_hd_mode">Käytä jälkikäsittelyn suotimia</string>
     <string name="settings_description_hd_quality">Säädä HD-tilan laatua</string>
-    <string name="settings_title_immersive_mode">Immersive mode</string>
+    <string name="settings_title_immersive_mode">Mukaansatempaava tila</string>
     <string name="settings_description_immersive_mode">Dynaamisesti värittää pelin visuaalisiin kuviin perustuvan taustan</string>
     <string name="settings_title_gamepad_settings">Ulkoiset laitteet</string>
     <string name="settings_description_gamepad_settings">Määritä ulkoiset peliohjaimet ja näppäimistöt</string>
@@ -52,8 +52,8 @@
     <string name="settings_title_direct_game_load">Suora peli kuormitus</string>
     <string name="settings_description_direct_game_load">(Experimental) Vähentää latausaikaa ja välimuistin käyttöä tuetuilla konsoleilla.</string>
     <string name="settings_title_enable_rumble">Kelaa</string>
-    <string name="settings_description_enable_rumble">Ota rumble käyttöön tuetuissa peleissä ja ohjaimissa</string>
-    <string name="settings_title_enable_device_rumble">Laitteen rumble</string>
+    <string name="settings_description_enable_rumble">Ota tärinä käyttöön tuetuissa peleissä ja ohjaimissa</string>
+    <string name="settings_title_enable_device_rumble">Laitteen tärinä</string>
     <string name="settings_description_enable_device_rumble">Kun ohjainta ei ole kytketty, värise laite sen sijaan</string>
     <string name="reset_settings_warning_message_title">Oletko varma?</string>
     <string name="reset_settings_warning_message_description">Tämä palauttaa PlayRetroin tehdasasetuksiinsa. Tallennukset ja valtiot säilyvät.</string>
@@ -119,7 +119,7 @@
         \n\u2022 Mene PlayRetroin asetuksiin ja suorita tehdaspalautus
         \n\nJos mikään yllämainituista ei toimi, saattaa olla mahdollista, että tämä laite ei tue tätä peliä/ydintä.
     </string>
-    <string name="game_loader_error_missing_bios">Näyttää siltä, että sinulta puuttuu tarvittava BIOS, laita ne ROM-hakemistoosi ja rescan. Vaaditut tiedostot: %1$s</string>
+    <string name="game_loader_error_missing_bios">Näyttää siltä, että tarvittava BIOS puuttuu. Laita tiedostot ROM-kansioosi ja hae pelit uudelleen. Vaaditut tiedostot: %1$s</string>
     <string name="dialog_saf_not_found">Tämä laite ei tue StorageAccessFramework tiedostojen poimintaa. Kopioi manuaalisesti pakkaamattomat ROM tiedostot %1$s ja paina Rescania.</string>
     <string name="system_grid_details">%1$s peliä</string>
     <string name="tv_folder_picker_title">Valitse ROMien Hakemisto</string>
@@ -270,4 +270,16 @@
     <string name="settings_description_category_about">Mikä PlayRetro on, ohje ja lisenssi</string>
     <string name="news_card_expanded">Laajennettu</string>
     <string name="news_card_collapsed">Tiivistetty</string>
+    <string name="game_loading_preparing_game">Valmistellaan peliä…</string>
+    <string name="game_interactor_notification_permission_required">Ota ilmoitukset käyttöön aloitusnäkymästä jatkaaksesi</string>
+    <string name="game_process_another_game_running">Sulje nykyinen peli ennen toisen aloittamista</string>
+    <string name="lemuroid_help_content"><![CDATA[<b>&#8226;Miten PlayRetroa käytetään?</b><br/>Kopioi kaikki ROM-tiedostosi laitteesi kansioon ja valitse se PlayRetrossa. Kansiossa saa olla alikansioita. Kun haku on valmis, näet pelisi.<br/><br/><b>&#8226;Miksi pelejäni ei tunnisteta?</b><br/>Jos pelisi on pakattu, kokeile purkaa ne. Jos se ei auta, laita ROMit erillisiin kansioihin, yksi kullekin järjestelmälle seuraavilla nimillä: $SYSTEMS.]]></string>
+    <string name="games_view_mode_grid">Ruudukkonäkymä</string>
+    <string name="games_view_mode_list">Luettelonäkymä</string>
+    <string name="home_row_empty_discover">Ei pelaamattomia pelejä. Lisää pelejä kansioosi ja hae uudelleen.</string>
+    <string name="home_row_because_you_played">Koska pelasit peliä %1$s</string>
+    <string name="home_row_recently_added">Äskettäin lisätyt</string>
+    <string name="home_row_play_again">Pelaa uudelleen</string>
+    <string name="home_row_system_classics">%1$s-klassikot</string>
+    <string name="home_row_more_from_developer">Lisää tekijältä %1$s</string>
 </resources>

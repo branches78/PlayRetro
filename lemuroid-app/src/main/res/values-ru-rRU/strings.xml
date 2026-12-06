@@ -278,4 +278,12 @@
     <string name="settings_description_category_about">Что такое PlayRetro, справка и лицензия</string>
     <string name="news_card_expanded">Развёрнуто</string>
     <string name="news_card_collapsed">Свёрнуто</string>
+    <string name="games_view_mode_grid">Сетка</string>
+    <string name="games_view_mode_list">Список</string>
+    <string name="home_row_empty_discover">Нет непройденных игр. Добавьте игры в папку и выполните повторное сканирование.</string>
+    <string name="home_row_because_you_played">Потому что вы играли в %1$s</string>
+    <string name="home_row_recently_added">Недавно добавленные</string>
+    <string name="home_row_play_again">Сыграть снова</string>
+    <string name="home_row_system_classics">Классика %1$s</string>
+    <string name="home_row_more_from_developer">Ещё от %1$s</string>
 </resources>

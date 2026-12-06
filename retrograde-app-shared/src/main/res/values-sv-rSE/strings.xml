@@ -89,10 +89,10 @@
     <string name="value_mupen64plus_bilinearmode_standard">Standard</string>
     <string name="value_mupen64plus_bilinearmode_3point">3-punkt</string>
     <string name="value_mupen64plus_mupen64plus_pak1_memory">Minne</string>
-    <string name="value_mupen64plus_mupen64plus_pak1_rumble">Rumble</string>
+    <string name="value_mupen64plus_mupen64plus_pak1_rumble">Vibration</string>
     <string name="value_mupen64plus_mupen64plus_pak1_none">Ingen</string>
     <string name="value_mupen64plus_mupen64plus_pak2_none">Ingen</string>
-    <string name="value_mupen64plus_mupen64plus_pak2_rumble">Rumble</string>
+    <string name="value_mupen64plus_mupen64plus_pak2_rumble">Vibration</string>
     <string name="value_melonds_screen_layout_topbottom">Topp - botten</string>
     <string name="value_melonds_screen_layout_leftright">Vänster - höger</string>
     <string name="value_melonds_mic_input_microphone">Riktig mikrofon</string>

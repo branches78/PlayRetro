@@ -35,6 +35,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
@@ -208,9 +209,17 @@ private fun DynamicHomeRows(
 ) {
     rows.filter { it.placement == placement }.forEach { row ->
         key(row.key) {
-            HomeRow(row.title, row.games, null, onGameClicked, onGameLongClick)
+            HomeRow(rowTitle(row.title), row.games, null, onGameClicked, onGameLongClick)
         }
     }
+}
+
+// Resolved while composing, so the title follows the current app language: reading the configuration recomposes it
+// when the language changes, like stringResource does.
+@Composable
+private fun rowTitle(title: HomeDynamicRows.Title): String {
+    LocalConfiguration.current
+    return title.resolve(LocalContext.current)
 }
 
 @Composable
